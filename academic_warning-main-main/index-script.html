@@ -1,0 +1,229 @@
+<script>
+	// ================================================================
+	//  KIỂM TRA QUYỀN ADMIN
+	// ================================================================
+	async function checkAdmin() {
+		const token = localStorage.getItem("token");
+		if (!token) {
+			alert("Chưa đăng nhập!");
+			window.location.href = "login.html";
+			return;
+		}
+		try {
+			const res = await fetch("http://127.0.0.1:8000/api/auth/me", {
+				headers: { "Authorization": "Bearer " + token }
+			});
+			if (!res.ok) throw new Error("Token không hợp lệ");
+			const user = await res.json();
+			if (user.data.role !== "admin") {
+				alert("Bạn không có quyền admin!");
+				window.location.href = "login.html";
+			}
+		} catch (err) {
+			console.error(err);
+			alert("Phiên đăng nhập hết hạn!");
+			window.location.href = "login.html";
+		}
+	}
+
+	checkAdmin();
+</script>
+
+<!-- Required vendors -->
+<script src="vendor/global/global.min.js"></script>
+<script src="vendor/chart.js/Chart.bundle.min.js"></script>
+<script src="vendor/bootstrap-select/dist/js/bootstrap-select.min.js"></script>
+<script src="vendor/apexchart/apexchart.js"></script>
+<script src="vendor/peity/jquery.peity.min.js"></script>
+<script src="vendor/jquery-nice-select/js/jquery.nice-select.min.js"></script>
+<script src="vendor/swiper/js/swiper-bundle.min.js"></script>
+<script src="vendor/datatables/js/jquery.dataTables.min.js"></script>
+<script src="js/plugins-init/datatables.init.js"></script>
+<script src="js/dashboard/dashboard-1.js"></script>
+<script src="vendor/wow-master/dist/wow.min.js"></script>
+<script src="vendor/bootstrap-datetimepicker/js/moment.js"></script>
+<script src="vendor/datepicker/js/bootstrap-datepicker.min.js"></script>
+<script src="vendor/bootstrap-select-country/js/bootstrap-select-country.min.js"></script>
+<script src="js/dlabnav-init.js"></script>
+<script src="js/custom.min.js"></script>
+<script src="js/styleSwitcher.js"></script>
+
+<script>
+	const BASE_URL = "http://127.0.0.1:8000";
+
+	// ================================================================
+	//  DỮ LIỆU BIỂU ĐỒ (static)
+	// ================================================================
+	const rawData = {
+		by_semester: [
+			{ semester_name: "HK1", academic_year: "2018-2019", warnings: 768 },
+			{ semester_name: "HK2", academic_year: "2018-2019", warnings: 227 },
+			{ semester_name: "HK1", academic_year: "2019-2020", warnings: 89  },
+			{ semester_name: "HK1", academic_year: "2020-2021", warnings: 79  },
+			{ semester_name: "HK1", academic_year: "2021-2022", warnings: 74  }
+		],
+		by_faculty: [
+			{ faculty_name: "Khoa Công nghệ",      warnings: 96  },
+			{ faculty_name: "Khoa CNTT",            warnings: 240 },
+			{ faculty_name: "Khoa Kinh tế - Q trị", warnings: 636 },
+			{ faculty_name: "Khoa Ngoại ngữ",       warnings: 265 }
+		],
+		by_class: [
+			{ class_code: "18DĐD1", warnings: 96  },
+			{ class_code: "18DTH1", warnings: 49  },
+			{ class_code: "18DTH2", warnings: 51  },
+			{ class_code: "18DTH3", warnings: 48  },
+			{ class_code: "18DTH4", warnings: 46  },
+			{ class_code: "18DTH5", warnings: 46  },
+			{ class_code: "19DKT1", warnings: 333 },
+			{ class_code: "19DKT2", warnings: 303 },
+			{ class_code: "19DTA1", warnings: 53  },
+			{ class_code: "19DTA2", warnings: 52  },
+			{ class_code: "19DTA3", warnings: 53  },
+			{ class_code: "19DTA4", warnings: 52  },
+			{ class_code: "19DTA5", warnings: 55  }
+		]
+	};
+
+	// ================================================================
+	//  KHỞI TẠO BIỂU ĐỒ + LOAD BẢNG KHI DOM SẴN SÀNG
+	// ================================================================
+	document.addEventListener("DOMContentLoaded", function () {
+
+		// ── 1. Biểu đồ học kỳ ─────────────────────────────────────
+		new ApexCharts(document.querySelector("#semesterChart"), {
+			series: [{ name: "Số lượng cảnh báo", data: rawData.by_semester.map(i => i.warnings) }],
+			chart: { type: "area", height: 350, toolbar: { show: false }, zoom: { enabled: false } },
+			colors: ["#FF5E5E"],
+			stroke: { curve: "smooth", width: 3 },
+			fill: {
+				type: "gradient",
+				gradient: { shadeIntensity: 1, opacityFrom: 0.5, opacityTo: 0.1, stops: [0, 90, 100] }
+			},
+			dataLabels: {
+				enabled: true,
+				style: { fontSize: "12px", colors: ["#FF5E5E"] },
+				background: { enabled: true, foreColor: "#fff", padding: 4, borderRadius: 2, borderColor: "#FF5E5E", opacity: 0.9 },
+				offsetY: -10
+			},
+			markers: { size: 5, colors: ["#FF5E5E"], strokeColors: "#fff", strokeWidth: 2, hover: { size: 7 } },
+			xaxis: {
+				categories: rawData.by_semester.map(i => i.semester_name + "\n(" + i.academic_year + ")"),
+				axisBorder: { show: false },
+				labels: { style: { colors: "#787878", fontSize: "12px" } }
+			},
+			yaxis: { min: 0, labels: { style: { colors: "#787878" } } },
+			grid: { borderColor: "#f1f1f1", strokeDashArray: 3 },
+			tooltip: { x: { show: true } }
+		}).render();
+
+		// ── 2. Biểu đồ khoa ───────────────────────────────────────
+		new ApexCharts(document.querySelector("#facultyChart"), {
+			series: rawData.by_faculty.map(i => i.warnings),
+			chart: { type: "donut", height: 320 },
+			labels: rawData.by_faculty.map(i => i.faculty_name),
+			colors: ["#34C38F", "#556EE6", "#F1B44C", "#F46A6A"],
+			legend: { position: "bottom" }
+		}).render();
+
+		// ── 3. Biểu đồ lớp ───────────────────────────────────────
+		const sortedClasses = [...rawData.by_class].sort((a, b) => b.warnings - a.warnings);
+		new ApexCharts(document.querySelector("#classChart"), {
+			series: [{ name: "Số lượng cảnh báo", data: sortedClasses.map(i => i.warnings) }],
+			chart: { type: "bar", height: 600, toolbar: { show: true } },
+			plotOptions: {
+				bar: { borderRadius: 4, horizontal: true, barHeight: "70%", distributed: true, dataLabels: { position: "top" } }
+			},
+			colors: ["#556EE6","#34C38F","#F1B44C","#F46A6A","#9b59b6","#34495e","#16a085","#27ae60","#2980b9","#8e44ad","#2c3e50","#f39c12","#d35400"],
+			dataLabels: {
+				enabled: true,
+				textAnchor: "start",
+				style: { colors: ["#333"], fontSize: "12px" },
+				offsetX: 10,
+				formatter: val => val
+			},
+			xaxis: { categories: sortedClasses.map(i => i.class_code), labels: { style: { colors: "#787878" } } },
+			yaxis: { labels: { style: { colors: "#787878" } } },
+			legend: { show: false }
+		}).render();
+
+		// ── 4. Load bảng sinh viên bị cảnh báo ───────────────────
+		loadWarningList();
+	});
+
+	// ================================================================
+	//  LOAD BẢNG CẢNH BÁO TỪ API
+	// ================================================================
+	async function loadWarningList() {
+		const token = localStorage.getItem("token");
+		const tbody = document.querySelector("#example-1 tbody");
+		if (!tbody) return;
+
+		// Hiện loading
+		tbody.innerHTML = "<tr><td colspan='7' class='text-center py-3'>" +
+			"<div class='spinner-border spinner-border-sm text-primary me-2'></div>Đang tải...</td></tr>";
+
+		try {
+			const res = await fetch(BASE_URL + "/api/warnings", {
+				method: "GET",
+				headers: {
+					"Authorization": "Bearer " + token,
+					"Accept": "application/json"
+				}
+			});
+
+			if (res.status === 401) {
+				tbody.innerHTML = "<tr><td colspan='7' class='text-center text-warning py-3'>Phiên đăng nhập hết hạn</td></tr>";
+				return;
+			}
+
+			if (!res.ok) {
+				const e = await res.json().catch(() => ({}));
+				tbody.innerHTML = "<tr><td colspan='7' class='text-center text-danger py-3'>" +
+					(e.detail || "Lỗi server: " + res.status) + "</td></tr>";
+				return;
+			}
+
+			const result = await res.json();
+
+			// Hỗ trợ nhiều dạng response
+			const students = Array.isArray(result)             ? result
+			               : Array.isArray(result.data)        ? result.data
+			               : Array.isArray(result.data?.items) ? result.data.items
+			               : [];
+
+			tbody.innerHTML = "";
+
+			if (!students.length) {
+				tbody.innerHTML = "<tr><td colspan='7' class='text-center text-muted py-3'>Không có sinh viên bị cảnh báo</td></tr>";
+				return;
+			}
+
+			students.forEach((s, i) => {
+				const tr = document.createElement("tr");
+				tr.innerHTML =
+					"<td>" + (i + 1) + "</td>" +
+					"<td>" + (s.last_name  || "") + "</td>" +
+					"<td>" + (s.first_name || "") + "</td>" +
+					"<td><span class='text-primary font-w600'>" + (s.student_code || "") + "</span></td>" +
+					"<td>" + (s.class_name || s.class_code || "") + "</td>" +
+					"<td><span class='badge " + getWarningBadge(s.level) + "'>Mức " + (s.level || "?") + "</span></td>" +
+					"<td><span class='text-primary'>" + (s.status_text || "Đang xử lý") + "</span></td>";
+				tbody.appendChild(tr);
+			});
+
+		} catch (err) {
+			console.error("Lỗi loadWarningList:", err);
+			tbody.innerHTML = "<tr><td colspan='7' class='text-center text-danger py-3'>Không thể kết nối server</td></tr>";
+		}
+	}
+
+	// ================================================================
+	//  TIỆN ÍCH
+	// ================================================================
+	function getWarningBadge(level) {
+		if (level >= 3) return "bg-danger";
+		if (level === 2) return "bg-warning text-dark";
+		return "bg-info text-dark";
+	}
+</script>

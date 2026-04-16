@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="author" content="DexignLab">
+	<meta name="robots" content="">
+	<meta name="keywords" content="Dự đoán cảnh báo học vụ">
+	<meta name="description" content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+	<meta property="og:title" content="Edu-GVVP University">
+	<meta property="og:description" content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+	<meta property="og:image" content="social-image.png">
+	<meta name="format-detection" content="telephone=no">
+
+	<!-- Mobile Specific -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Page Title Here -->
+	<title>Edu-GVVP University</title>
+
+	<!-- FAVICONS ICON -->
+	<link rel="shortcut icon" type="image/png" href="images/favicon.png">
+	<link href="vendor/wow-master/css/libs/animate.css" rel="stylesheet">
+	<link href="vendor/bootstrap-select/dist/css/bootstrap-select.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="vendor/bootstrap-select-country/css/bootstrap-select-country.min.css">
+	<link rel="stylesheet" href="vendor/jquery-nice-select/css/nice-select.css">
+	<link href="vendor/datepicker/css/bootstrap-datepicker.min.css" rel="stylesheet">
+
+	<link href="vendor/datatables/css/jquery.dataTables.min.css" rel="stylesheet">
+	<!--swiper-slider-->
+	<link rel="stylesheet" href="vendor/swiper/css/swiper-bundle.min.css">
+	<!-- Style css -->
+	<link href="https://fonts.googleapis.com/css2?family=Material+Icons" rel="stylesheet">
+	<link href="css/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+	<!--*******************
+        Preloader start
+    ********************-->
+	<div id="preloader">
+		<div class="loader">
+			<div class="dots">
+				<div class="dot mainDot"></div>
+				<div class="dot"></div>
+				<div class="dot"></div>
+				<div class="dot"></div>
+				<div class="dot"></div>
+			</div>
+
+		</div>
+	</div>
+	<!--*******************
+        Preloader end
+    ********************-->
+	<!--**********************************
+        Main wrapper start
+    ***********************************-->
+	<div id="main-wrapper">
+
+		<!--**********************************
+            Nav header start
+        ***********************************-->
+		<div class="nav-header">
+			<a href="index.html" class="brand-logo" title="Edu-GVVP University">
+				<img class="logo-abbr" src="assets/images/logo.png" alt="Edu-GVVP University">
+			</a>
+
+			<div class="nav-control">
+				<div class="hamburger">
+					<span class="line"></span><span class="line"></span><span class="line"></span>
+					<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<rect x="22" y="11" width="4" height="4" rx="2" fill="#2A353A" />
+						<rect x="11" width="4" height="4" rx="2" fill="#2A353A" />
+						<rect x="22" width="4" height="4" rx="2" fill="#2A353A" />
+						<rect x="11" y="11" width="4" height="4" rx="2" fill="#2A353A" />
+						<rect x="11" y="22" width="4" height="4" rx="2" fill="#2A353A" />
+						<rect width="4" height="4" rx="2" fill="#2A353A" />
+						<rect y="11" width="4" height="4" rx="2" fill="#2A353A" />
+						<rect x="22" y="22" width="4" height="4" rx="2" fill="#2A353A" />
+						<rect y="22" width="4" height="4" rx="2" fill="#2A353A" />
+					</svg>
+				</div>
+			</div>
+		</div>
+		<!--**********************************
+            Nav header end
+        ***********************************-->
+
+		<!--**********************************
+            Header start
+        ***********************************-->
+		<div class="header">
+			<div class="header-content">
+				<nav class="navbar navbar-expand">
+					<div class="collapse navbar-collapse justify-content-between">
+						<div class="header-left">
+							<div class="dashboard_bar">
+								Dashboard
+							</div>
+						</div>
+						<ul class="navbar-nav header-right">
+							<li class="nav-item dropdown notification_dropdown all">
+								<a class="nav-link" href="javascript:void(0);" role="button" data-bs-toggle="dropdown">
+									<svg height="24" class="svg-main-icon" viewBox="0 0 32 32" width="24"
+										xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+										<clipPath id="clip_1">
+											<path id="artboard_1" clip-rule="evenodd" d="m0 0h32v32h-32z" />
+										</clipPath>
+										<g id="select" clip-path="url(#clip_1)">
+											<path id="Vector"
+												d="m4.70222 7.16834-.12871-.2574c-.0593-.11861-.13904-.22136-.23922-.30824-.10018-.08689-.21317-.1513-.33898-.19323-.1258-.04194-.25484-.0582-.38711-.0488-.13228.0094-.25772.04375-.37633.10306-.24699.12349-.41414.31622-.50147.5782-.08732.26197-.06923.51645.05426.76344l1.32093 2.64183c.0593.1186.13904.2214.23922.3083.10018.0868.21317.1512.33898.1932.1258.0419.25484.0582.38711.0488.13228-.0094.25772-.0438.37633-.1031.01854-.0092.03678-.0191.05471-.0295s.03552-.0214.05277-.0329l5.99999-3.99995c.1104-.07356.2024-.16543.2762-.27561s.1237-.23029.1497-.36032c.026-.13004.0261-.2601.0004-.39019-.0257-.13008-.0754-.25029-.1489-.36063-.1532-.22977-.3652-.37173-.636-.42588-.2707-.05416-.521-.00465-.7508.14853l-1.94316 1.29545-3.1143 2.07619zm11.29778-1.16834c-.2761 0-.5118.09763-.7071.29289s-.2929.43097-.2929.70711.0976.51184.2929.70711c.1953.19526.431.29289.7071.29289h14c.2761 0 .5118-.09763.7071-.29289.1953-.19527.2929-.43097.2929-.70711s-.0976-.51185-.2929-.70711-.431-.29289-.7071-.29289zm-11.27691 9.1683-.12871-.2574c-.12349-.2469-.31622-.4141-.5782-.5014-.26197-.0874-.51645-.0693-.76344.0542-.11861.0593-.22135.1391-.30824.2393-.08688.1001-.15129.2131-.19323.3389-.04193.1258-.0582.2549-.0488.3871.0094.1323.04376.2578.10306.3764l1.32092 2.6418c.1235.247.31623.4142.5782.5015.26198.0873.51646.0692.76345-.0543.01854-.0092.03678-.0191.05471-.0295s.03552-.0214.05277-.0329l6.00002-3.9999c.2298-.1532.3717-.3652.4259-.636.0541-.2708.0046-.521-.1486-.7508-.1531-.2298-.3651-.3717-.6359-.4259-.2708-.0541-.521-.0046-.7508.1485l-5.05749 3.3717zm11.27691-.1683c-.2761 0-.5118.0976-.7071.2929s-.2929.431-.2929.7071.0976.5118.2929.7071.431.2929.7071.2929h14c.2761 0 .5118-.0976.7071-.2929s.2929-.431.2929-.7071-.0976-.5118-.2929-.7071-.431-.2929-.7071-.2929zm-11.27691 8.1683-.12871-.2574c-.12349-.247-.31622-.4141-.5782-.5014-.26197-.0874-.51645-.0693-.76344.0542-.11861.0593-.22135.1391-.30824.2393-.08688.1001-.15129.2131-.19323.3389-.04193.1258-.0582.2549-.0488.3871.0094.1323.04376.2578.10306.3764l1.32092 2.6418c.1235.247.31623.4142.5782.5015.26198.0873.51646.0692.76345-.0543.01854-.0092.03678-.0191.05471-.0295s.03552-.0214.05277-.0329l6.00002-4c.1103-.0735.2024-.1654.2762-.2756.0738-.1101.1237-.2303.1497-.3603s.0261-.2601.0004-.3902c-.0258-.1301-.0754-.2503-.149-.3606-.1531-.2298-.3651-.3717-.6359-.4259-.2708-.0541-.521-.0046-.7508.1485l-1.94319 1.2955-3.1143 2.0762zm11.27691.8317c-.2761 0-.5118.0976-.7071.2929s-.2929.431-.2929.7071.0976.5118.2929.7071.431.2929.7071.2929h14c.2761 0 .5118-.0976.7071-.2929s.2929-.431.2929-.7071-.0976-.5118-.2929-.7071-.431-.2929-.7071-.2929z"
+												fill-rule="evenodd" />
+										</g>
+									</svg>
+								</a>
+								<div class="dropdown-menu dropdown-menu-end p-0">
+									<div class="card mb-0">
+										<div class="card-header border-0 d-block h-auto">
+											<ul class="d-flex align-items-center justify-content-around">
+												<li class="nav-item dropdown notification_dropdown">
+													<a class="nav-link  menu-wallet" href="javascript:void(0);">
+														<svg id="Layer_1" enable-background="new 0 0 512 512"
+															height="18" viewBox="0 0 512 512" width="18"
+															xmlns="http://www.w3.org/2000/svg">
+															<g>
+																<path
+																	d="m174 240h-108c-36.393 0-66-29.607-66-66v-108c0-36.393 29.607-66 66-66h108c36.393 0 66 29.607 66 66v108c0 36.393-29.607 66-66 66zm-108-208c-18.748 0-34 15.252-34 34v108c0 18.748 15.252 34 34 34h108c18.748 0 34-15.252 34-34v-108c0-18.748-15.252-34-34-34z" />
+																<path
+																	d="m446 240h-108c-36.393 0-66-29.607-66-66v-108c0-36.393 29.607-66 66-66h108c36.393 0 66 29.607 66 66v108c0 36.393-29.607 66-66 66zm-108-208c-18.748 0-34 15.252-34 34v108c0 18.748 15.252 34 34 34h108c18.748 0 34-15.252 34-34v-108c0-18.748-15.252-34-34-34z" />
+																<path
+																	d="m392 512c-66.168 0-120-53.832-120-120s53.832-120 120-120 120 53.832 120 120-53.832 120-120 120zm0-208c-48.523 0-88 39.477-88 88s39.477 88 88 88 88-39.477 88-88-39.477-88-88-88z" />
+																<path
+																	d="m174 512h-108c-36.393 0-66-29.607-66-66v-108c0-36.393 29.607-66 66-66h108c36.393 0 66 29.607 66 66v108c0 36.393-29.607 66-66 66zm-108-208c-18.748 0-34 15.252-34 34v108c0 18.748 15.252 34 34 34h108c18.748 0 34-15.252 34-34v-108c0-18.748-15.252-34-34-34z" />
+															</g>
+														</svg>
+													</a>
+												</li>
+												<li class="nav-item dropdown notification_dropdown">
+													<a class="nav-link bell dz-theme-mode" href="javascript:void(0);">
+														<svg id="icon-light" xmlns="http://www.w3.org/2000/svg"
+															width="24" height="24" viewBox="0 0 24 24" fill="none"
+															stroke="currentColor" stroke-width="1"
+															stroke-linecap="round" stroke-linejoin="round"
+															class="feather feather-sun">
+															<circle cx="12" cy="12" r="5"></circle>
+															<line x1="12" y1="1" x2="12" y2="3"></line>
+															<line x1="12" y1="21" x2="12" y2="23"></line>
+															<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+															<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+															<line x1="1" y1="12" x2="3" y2="12"></line>
+															<line x1="21" y1="12" x2="23" y2="12"></line>
+															<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+															<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+														</svg>
+														<svg id="icon-dark" xmlns="http://www.w3.org/2000/svg"
+															width="24" height="24" viewBox="0 0 24 24" fill="none"
+															stroke="currentColor" stroke-width="1"
+															stroke-linecap="round" stroke-linejoin="round"
+															class="feather feather-moon">
+															<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z">
+															</path>
+														</svg>
+													</a>
+												</li>
+												<li class="nav-item dropdown notification_dropdown">
+													<a class="nav-link bell dz-fullscreen" href="javascript:void(0);">
+														<svg id="icon-full" viewBox="0 0 24 24" width="20" height="20"
+															stroke="currentColor" stroke-width="2" fill="none"
+															stroke-linecap="round" stroke-linejoin="round"
+															class="css-i6dzq1">
+															<path
+																d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"
+																style="stroke-dasharray: 37, 57; stroke-dashoffset: 0;">
+															</path>
+														</svg>
+														<svg id="icon-minimize" width="20" height="20"
+															viewBox="0 0 24 24" fill="none" stroke="A098AE"
+															stroke-width="2" stroke-linecap="round"
+															stroke-linejoin="round" class="feather feather-minimize">
+															<path
+																d="M8 3v3a2 2 0 0 1-2 2H3m18 0h-3a2 2 0 0 1-2-2V3m0 18v-3a2 2 0 0 1 2-2h3M3 16h3a2 2 0 0 1 2 2v3"
+																style="stroke-dasharray: 37, 57; stroke-dashoffset: 0;">
+															</path>
+														</svg>
+													</a>
+												</li>
+
+											</ul>
+										</div>
+									</div>
+
+								</div>
+							</li>
+							<li class="nav-item dropdown notification_dropdown search-area-header">
+								<a class="nav-link" href="javascript:void(0);" role="button" data-bs-toggle="dropdown">
+									<svg width="24" height="24" viewBox="0 0 32 32" fill="none"
+										xmlns="http://www.w3.org/2000/svg">
+										<path
+											d="M27.6 25.8L22 20.2C23.3 18.5 24.1 16.4 24.1 14.1C24.1 8.60001 19.6 4.10001 14.1 4.10001C8.6 4.10001 4 8.60001 4 14.1C4 19.6 8.5 24.1 14 24.1C16.3 24.1 18.5 23.3 20.2 21.9L25.8 27.5C26 27.7 26.4 27.9 26.7 27.9C27 27.9 27.3 27.8 27.6 27.5C28.1 27.1 28.1 26.3 27.6 25.8ZM6.5 14.1C6.5 10 9.9 6.60001 14 6.60001C18.1 6.60001 21.5 10 21.5 14.1C21.5 18.2 18.1 21.6 14 21.6C9.9 21.6 6.5 18.3 6.5 14.1Z"
+											fill="#A098AE" />
+									</svg>
+
+								</a>
+								<div class="dropdown-menu dropdown-menu-end p-0 rounded">
+									<div class="card mb-0">
+										<div class="card-body px-0">
+											<div class="px-3">
+												<div class="input-group search-area w-100">
+													<input type="text" class="form-control"
+														placeholder="Search here...">
+													<span class="input-group-text"><a href="javascript:void(0)">
+															<svg width="15" height="15" viewBox="0 0 18 18" fill="none"
+																xmlns="http://www.w3.org/2000/svg">
+																<path
+																	d="M17.5605 15.4395L13.7527 11.6317C14.5395 10.446 15 9.02625 15 7.5C15 3.3645 11.6355 0 7.5 0C3.3645 0 0 3.3645 0 7.5C0 11.6355 3.3645 15 7.5 15C9.02625 15 10.446 14.5395 11.6317 13.7527L15.4395 17.5605C16.0245 18.1462 16.9755 18.1462 17.5605 17.5605C18.1462 16.9747 18.1462 16.0252 17.5605 15.4395V15.4395ZM2.25 7.5C2.25 4.605 4.605 2.25 7.5 2.25C10.395 2.25 12.75 4.605 12.75 7.5C12.75 10.395 10.395 12.75 7.5 12.75C4.605 12.75 2.25 10.395 2.25 7.5V7.5Z"
+																	fill="#01A3FF"></path>
+															</svg>
+														</a></span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</li>
+							<!-- <li class="nav-item dropdown notification_dropdown">
+                                <a class="nav-link  menu-wallet" href="javascript:void(0);">
+									<svg id="Layer_2" enable-background="new 0 0 512 512" height="18" viewBox="0 0 512 512" width="18" xmlns="http://www.w3.org/2000/svg"><g><path d="m174 240h-108c-36.393 0-66-29.607-66-66v-108c0-36.393 29.607-66 66-66h108c36.393 0 66 29.607 66 66v108c0 36.393-29.607 66-66 66zm-108-208c-18.748 0-34 15.252-34 34v108c0 18.748 15.252 34 34 34h108c18.748 0 34-15.252 34-34v-108c0-18.748-15.252-34-34-34z"/><path d="m446 240h-108c-36.393 0-66-29.607-66-66v-108c0-36.393 29.607-66 66-66h108c36.393 0 66 29.607 66 66v108c0 36.393-29.607 66-66 66zm-108-208c-18.748 0-34 15.252-34 34v108c0 18.748 15.252 34 34 34h108c18.748 0 34-15.252 34-34v-108c0-18.748-15.252-34-34-34z"/><path d="m392 512c-66.168 0-120-53.832-120-120s53.832-120 120-120 120 53.832 120 120-53.832 120-120 120zm0-208c-48.523 0-88 39.477-88 88s39.477 88 88 88 88-39.477 88-88-39.477-88-88-88z"/><path d="m174 512h-108c-36.393 0-66-29.607-66-66v-108c0-36.393 29.607-66 66-66h108c36.393 0 66 29.607 66 66v108c0 36.393-29.607 66-66 66zm-108-208c-18.748 0-34 15.252-34 34v108c0 18.748 15.252 34 34 34h108c18.748 0 34-15.252 34-34v-108c0-18.748-15.252-34-34-34z"/></g></svg>
+                                </a>
+							</li> -->
+							<li class="nav-item dropdown notification_dropdown">
+								<a class="nav-link bell dz-theme-mode" href="javascript:void(0);">
+									<i id="icon-light-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+											viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+											stroke-linecap="round" stroke-linejoin="round" class="feather feather-sun">
+											<circle cx="12" cy="12" r="5"></circle>
+											<line x1="12" y1="1" x2="12" y2="3"></line>
+											<line x1="12" y1="21" x2="12" y2="23"></line>
+											<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+											<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+											<line x1="1" y1="12" x2="3" y2="12"></line>
+											<line x1="21" y1="12" x2="23" y2="12"></line>
+											<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+											<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+										</svg></i>
+									<i id="icon-dark-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+											viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+											stroke-linecap="round" stroke-linejoin="round" class="feather feather-moon">
+											<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+										</svg></i>
+								</a>
+							</li>
+
+							<!--  -->
+							<li class="nav-item">
+								<div class="dropdown header-profile2">
+									<a class="nav-link ms-0" href="javascript:void(0);" role="button"
+										data-bs-toggle="dropdown" aria-expanded="false">
+										<div class="header-info2 d-flex align-items-center">
+											<div class="d-flex align-items-center sidebar-info">
+
+											</div>
+											<img src="images/avatar.jpg" alt="">
+										</div>
+									</a>
+									<div class="dropdown-menu dropdown-menu-end pb-0">
+										<div class="card mb-0">
+											<div class="card-header p-3">
+												<ul class="d-flex align-items-center">
+													<li>
+														<img src="images/avatar.jpg" class="ms-0" alt="">
+													</li>
+													<li class="ms-2">
+														<h4 class="mb-0">Nella Vita</h4>
+														<span>Admin</span>
+													</li>
+												</ul>
+
+											</div>
+											<div class="card-body p-3">
+												<a href="edit-profile.html" class="dropdown-item ai-icon ">
+													<svg xmlns="http://www.w3.org/2000/svg"
+														xmlns:xlink="http://www.w3.org/1999/xlink" width="24px"
+														height="24px" viewBox="0 0 24 24" version="1.1"
+														class="svg-main-icon">
+														<g stroke="none" stroke-width="1" fill="none"
+															fill-rule="evenodd">
+															<polygon points="0 0 24 0 24 24 0 24" />
+															<path
+																d="M12,11 C9.790861,11 8,9.209139 8,7 C8,4.790861 9.790861,3 12,3 C14.209139,3 16,4.790861 16,7 C16,9.209139 14.209139,11 12,11 Z"
+																fill="#000000" fill-rule="nonzero" opacity="0.3" />
+															<path
+																d="M3.00065168,20.1992055 C3.38825852,15.4265159 7.26191235,13 11.9833413,13 C16.7712164,13 20.7048837,15.2931929 20.9979143,20.2 C21.0095879,20.3954741 20.9979143,21 20.2466999,21 C16.541124,21 11.0347247,21 3.72750223,21 C3.47671215,21 2.97953825,20.45918 3.00065168,20.1992055 Z"
+																fill="var(--primary)" fill-rule="nonzero" />
+														</g>
+													</svg>
+													<span class="ms-2">Hồ sơ </span>
+												</a>
+												<a href="chat.html" class="dropdown-item ai-icon ">
+													<svg xmlns="http://www.w3.org/2000/svg"
+														xmlns:xlink="http://www.w3.org/1999/xlink" width="24px"
+														height="24px" viewBox="0 0 24 24" version="1.1"
+														class="svg-main-icon">
+														<g stroke="none" stroke-width="1" fill="none"
+															fill-rule="evenodd">
+															<rect x="0" y="0" width="24" height="24" />
+															<path
+																d="M21.9999843,15.009808 L22.0249378,15 L22.0249378,19.5857864 C22.0249378,20.1380712 21.5772226,20.5857864 21.0249378,20.5857864 C20.7597213,20.5857864 20.5053674,20.4804296 20.317831,20.2928932 L18.0249378,18 L5,18 C3.34314575,18 2,16.6568542 2,15 L2,6 C2,4.34314575 3.34314575,3 5,3 L19,3 C20.6568542,3 22,4.34314575 22,6 L22,15 C22,15.0032706 21.9999948,15.0065399 21.9999843,15.009808 Z M6.16794971,10.5547002 C7.67758127,12.8191475 9.64566871,14 12,14 C14.3543313,14 16.3224187,12.8191475 17.8320503,10.5547002 C18.1384028,10.0951715 18.0142289,9.47430216 17.5547002,9.16794971 C17.0951715,8.86159725 16.4743022,8.98577112 16.1679497,9.4452998 C15.0109146,11.1808525 13.6456687,12 12,12 C10.3543313,12 8.9890854,11.1808525 7.83205029,9.4452998 C7.52569784,8.98577112 6.90482849,8.86159725 6.4452998,9.16794971 C5.98577112,9.47430216 5.86159725,10.0951715 6.16794971,10.5547002 Z"
+																fill="var(--primary)" />
+														</g>
+													</svg>
+													<span class="ms-2">Tin nhắn </span>
+												</a>
+											</div>
+											<div class="card-footer text-center p-3">
+												<a href="login.html"
+													class="dropdown-item ai-icon btn btn-primary light">
+													<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+														viewBox="0 0 24 24" fill="none" stroke="var(--primary)"
+														stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+														<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+														<polyline points="16 17 21 12 16 7"></polyline>
+														<line x1="21" y1="12" x2="9" y2="12"></line>
+													</svg>
+													<span class="ms-2 text-primary">Đăng xuất </span>
+												</a>
+
+											</div>
+										</div>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</nav>
+			</div>
+
+		</div>
+		<!--**********************************
+            Header end ti-comment-alt
+        ***********************************-->
+
+		<!--**********************************
+            Sidebar start
+        ***********************************-->
+		<div class="dlabnav">
+			<div class="dlabnav-scroll">
+				<ul class="metismenu" id="menu">
+					<li><a href="index.html">
+							<i class="material-symbols-outlined">home</i>
+							<span class="nav-text">Trang chủ</span>
+						</a>
+					</li>
+					<li><a class="has-arrow " href="javascript:void(0);" aria-expanded="false">
+							<i class="material-symbols-outlined">school</i>
+							<span class="nav-text">Sinh viên</span>
+						</a>
+						<ul aria-expanded="false">
+							<li><a href="student.html">Sinh viên</a></li>
+							<li><a href="student-detail.html">Thông tin sinh viên</a></li>
+							<li><a href="add-student.html">Thêm sinh viên mới</a></li>
+
+						</ul>
+
+					</li>
+					<li><a href="user.html">
+							<i class="material-symbols-outlined">person</i>
+							<span class="nav-text">Người dùng</span>
+						</a>
+
+					</li>
+					<li><a href="file-manager.html">
+							<i class="material-icons">folder</i>
+							<span class="nav-text">Cài đặt</span>
+						</a>
+					</li>
+					<!-- <li><a href="edit-profile.html">
+						<i class="material-icons"> app_registration </i>
+						<span class="nav-text">Thông tin cá nhân</span>
+						</a>
+					</li> -->
+				</ul>
+			</div>
+		</div>
+		<!--**********************************
+            Sidebar end
+        ***********************************-->
+
+
+		<!--**********************************
+            Content body start
+        ***********************************-->
+		<div class="content-body">
+			<!-- row -->
+			<div class="container-fluid">
+				<div class="row">
+					<div class="col-xl-12">
+						<div class="card">
+							<div class="card-body pb-xl-4 pb-sm-3 pb-0">
+								<div class="row">
+									<div class="col-xl-6 col-6">
+										<div class="content-box">
+											<div class="icon-box icon-box-xl std-data">
+												<svg width="25" height="25" viewBox="0 0 30 38" fill="none"
+													xmlns="http://www.w3.org/2000/svg">
+													<path fill-rule="evenodd" clip-rule="evenodd"
+														d="M12.9288 37.75H3.75C1.67875 37.75 0 36.0713 0 34V23.5863C0 21.7738 1.29625 20.2213 3.07875 19.8975C5.72125 19.4163 10.2775 18.5875 12.855 18.12C14.2737 17.8612 15.7263 17.8612 17.145 18.12C19.7225 18.5875 24.2788 19.4163 26.9213 19.8975C28.7038 20.2213 30 21.7738 30 23.5863C30 26.3125 30 31.0825 30 34C30 36.0713 28.3212 37.75 26.25 37.75H12.9288ZM24.785 22.05L24.79 22.0563C25.0088 22.3838 25.06 22.795 24.9287 23.1662L24.0462 25.6662C23.9312 25.9925 23.685 26.2575 23.3675 26.3963L21.7075 27.12L22.3675 28.4412C22.5525 28.81 22.5425 29.2462 22.3425 29.6075L19.2075 35.25H26.25C26.94 35.25 27.5 34.69 27.5 34C27.5 31.0825 27.5 26.3125 27.5 23.5863C27.5 22.9825 27.0675 22.465 26.4738 22.3562L24.785 22.05ZM21.3663 21.4275L16.6975 20.5788C15.575 20.375 14.425 20.375 13.3025 20.5788L8.63375 21.4275L7.63625 22.9238L8.13 24.3213L10.5 25.3537C10.8138 25.4912 11.0575 25.7512 11.175 26.0737C11.2925 26.3962 11.2712 26.7525 11.1175 27.0588L10.1625 28.9688L13.6525 35.25H16.3475L19.8375 28.9688L18.8825 27.0588C18.7288 26.7525 18.7075 26.3962 18.825 26.0737C18.9425 25.7512 19.1862 25.4912 19.5 25.3537L21.87 24.3213L22.3638 22.9238L21.3663 21.4275ZM5.215 22.05L3.52625 22.3562C2.9325 22.465 2.5 22.9825 2.5 23.5863V34C2.5 34.69 3.06 35.25 3.75 35.25H10.7925L7.6575 29.6075C7.4575 29.2462 7.4475 28.81 7.6325 28.4412L8.2925 27.12L6.6325 26.3963C6.315 26.2575 6.06875 25.9925 5.95375 25.6662L5.07125 23.1662C4.94 22.795 4.99125 22.3838 5.21 22.0563L5.215 22.05ZM23.75 29V31.5C23.75 32.19 24.31 32.75 25 32.75C25.69 32.75 26.25 32.19 26.25 31.5V29C26.25 28.31 25.69 27.75 25 27.75C24.31 27.75 23.75 28.31 23.75 29ZM15 0.25C10.5163 0.25 6.875 3.89125 6.875 8.375C6.875 12.8587 10.5163 16.5 15 16.5C19.4837 16.5 23.125 12.8587 23.125 8.375C23.125 3.89125 19.4837 0.25 15 0.25ZM15 2.75C18.105 2.75 20.625 5.27 20.625 8.375C20.625 11.48 18.105 14 15 14C11.895 14 9.375 11.48 9.375 8.375C9.375 5.27 11.895 2.75 15 2.75Z"
+														fill="white" />
+												</svg>
+											</div>
+											<div class="chart-num">
+												<p>Students</p>
+												<h2 class="font-w700 mb-0">932</h2>
+											</div>
+										</div>
+									</div>
+									<div class="col-xl-6 col-6">
+										<div class="content-box">
+											<div class="teach-data icon-box icon-box-xl">
+												<svg width="25" height="25" viewBox="0 0 30 38" fill="none"
+													xmlns="http://www.w3.org/2000/svg">
+													<path fill-rule="evenodd" clip-rule="evenodd"
+														d="M0 34C0 36.0713 1.67875 37.75 3.75 37.75H26.25C28.3212 37.75 30 36.0713 30 34C30 31.0825 30 26.3125 30 23.5863C30 21.7738 28.7038 20.2213 26.9213 19.8975C24.2788 19.4163 19.7225 18.5875 17.145 18.12C15.7263 17.8612 14.2737 17.8612 12.855 18.12C10.2775 18.5875 5.72125 19.4163 3.07875 19.8975C1.29625 20.2213 0 21.7738 0 23.5863V34ZM17.885 20.795L19.7612 27.9288C20.0075 28.865 19.6775 29.8588 18.92 30.4638C18.28 30.9738 17.2713 31.7788 16.5713 32.3388C15.6525 33.0713 14.3475 33.0713 13.4287 32.3388C12.7287 31.7788 11.72 30.9738 11.08 30.4638C10.3225 29.8588 9.9925 28.865 10.2388 27.9288L12.115 20.795L3.52625 22.3562C2.9325 22.465 2.5 22.9825 2.5 23.5863V34C2.5 34.69 3.06 35.25 3.75 35.25C8.98 35.25 21.02 35.25 26.25 35.25C26.94 35.25 27.5 34.69 27.5 34C27.5 31.0825 27.5 26.3125 27.5 23.5863C27.5 22.9825 27.0675 22.465 26.4738 22.3562L17.885 20.795ZM15.2038 20.4288C15.0675 20.425 14.9325 20.425 14.7962 20.4288L12.6663 28.5312L14.9887 30.3837C14.995 30.39 15.005 30.39 15.0113 30.3837L17.3337 28.5312L15.2038 20.4288ZM15 0.25C10.5163 0.25 6.875 3.89125 6.875 8.375C6.875 12.8587 10.5163 16.5 15 16.5C19.4837 16.5 23.125 12.8587 23.125 8.375C23.125 3.89125 19.4837 0.25 15 0.25ZM15 2.75C18.105 2.75 20.625 5.27 20.625 8.375C20.625 11.48 18.105 14 15 14C11.895 14 9.375 11.48 9.375 8.375C9.375 5.27 11.895 2.75 15 2.75Z"
+														fill="white" />
+												</svg>
+											</div>
+											<div class="chart-num">
+												<p>Teachers</p>
+												<h2 class="font-w700 mb-0">754</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Row -->
+				<div class="row">
+					<div class="col-xl-4" data-wow-delay="1.5s">
+						<div class="card">
+							<div class="card-header pb-0 border-0 flex-wrap">
+								<div>
+									<div class="mb-3">
+										<h2 class="heading mb-0">Lịch</h2>
+									</div>
+								</div>
+							</div>
+							<div class="card-body text-center event-calender  py-0 px-1">
+								<input type='text' class="form-control d-none" id='datetimepicker1'>
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-8">
+						<div class="card">
+							<div class="card-header border-0 pb-0">
+								<h4 class="card-title">Thống kê cảnh báo theo Lớp</h4>
+							</div>
+							<div class="card-body">
+								<div id="classChart"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-xl-6 col-lg-6">
+						<div class="card">
+							<div class="card-header border-0 pb-0">
+								<h4 class="card-title">Cảnh báo học vụ theo kỳ</h4>
+							</div>
+							<div class="card-body">
+								<div id="semesterChart"></div>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-xl-6 col-lg-6">
+						<div class="card">
+							<div class="card-header border-0 pb-0">
+								<h4 class="card-title">Tỉ lệ cảnh báo theo Khoa</h4>
+							</div>
+							<div class="card-body">
+								<div id="facultyChart"></div>
+							</div>
+						</div>
+					</div>
+
+
+				</div>
+				<!-- column-->
+				<div class="col-xl-12">
+					<div class="card">
+						<div class="card-header border-0 p-3">
+							<h4 class="heading mb-0">Thông tin sinh viên bị cảnh báo học vụ</h4>
+						</div>
+						<div class="card-body p-0">
+							<div class="table-responsive basic-tbl">
+								<table id="example-1" class="display" style="min-width: 845px">
+									<thead>
+										<tr>
+											<th>STT</th>
+											<th>Họ tên</th>
+											<th>Mã số sinh viên</th>
+											<th>Lớp</th>
+											<th>Mức độ</th>
+											<th>Tình trạng</th>
+										</tr>
+									</thead>
+									<tbody>
+								
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!--**********************************
+            Content body end
+        ***********************************-->
+		<!--**********************************
+			Footer start
+		***********************************-->
+		<div class="footer out-footer style-2">
+			<div class="copyright">
+				<p>Copyright © | 2026 Được phát triển bởi Nhóm GVVP - Trường Đại học công nghệ Đồng Nai</p>
+			</div>
+		</div>
+
+	</div>
+
+
+	<!--**********************************
+        Main wrapper end
+    ***********************************-->
+
+	<!--***********************************-->
+	<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-center">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h5 class="modal-title" id="exampleModalLabel">Recent Student title</h5>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="modal-body">
+					<div class="row">
+						<div class="col-xl-6">
+							<div class="mb-3">
+								<label for="exampleFormControlInput1" class="form-label mb-2">Tên sinh viên</label>
+								<input type="text" class="form-control" id="exampleFormControlInput1"
+									placeholder="James">
+							</div>
+							<div class="mb-3">
+								<label for="exampleFormControlInput2" class="form-label mb-2">Email</label>
+								<input type="email" class="form-control" id="exampleFormControlInput2"
+									placeholder="hello@example.com">
+							</div>
+							<div class="mb-3">
+								<label class="form-label mb-2">Giới tính</label>
+								<select class="default-select wide" aria-label="Default select example">
+									<option selected>-- Chọn --</option>
+									<option value="1">Nam</option>
+									<option value="2">Nữ</option>
+									<option value="3">Khác</option>
+								</select>
+							</div>
+						</div>
+						<div class="col-xl-6">
+							<div class="mb-3">
+								<label for="exampleFormControlInput4" class="form-label mb-2">Năm</label>
+								<input type="number" class="form-control" id="exampleFormControlInput4"
+									placeholder="EX: 2023">
+							</div>
+							<div class="mb-3">
+								<label for="exampleFormControlInput5" class="form-label mb-2">Mã số sinh viên</label>
+								<input type="number" class="form-control" id="exampleFormControlInput5"
+									placeholder="14EMHEE092">
+							</div>
+							<div class="mb-3">
+								<label for="exampleFormControlInput6" class="form-label mb-2">Số điện thoại</label>
+								<input type="number" class="form-control" id="exampleFormControlInput6"
+									placeholder="+123456">
+							</div>
+						</div>
+					</div>
+
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-danger light" data-bs-dismiss="modal">Đóng</button>
+					<button type="button" class="btn btn-primary">Lưu thay đổi</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<!--**********************************
+		Modal
+	***********************************-->
+	<script>
+	// ================================================================
+	//  KIỂM TRA QUYỀN ADMIN
+	// ================================================================
+	async function checkAdmin() {
+		const token = localStorage.getItem("token");
+		if (!token) {
+			alert("Chưa đăng nhập!");
+			window.location.href = "login.html";
+			return;
+		}
+		try {
+			const res = await fetch("http://127.0.0.1:8000/api/auth/me", {
+				headers: { "Authorization": "Bearer " + token }
+			});
+			if (!res.ok) throw new Error("Token không hợp lệ");
+			const user = await res.json();
+			if (user.data.role !== "admin") {
+				alert("Bạn không có quyền admin!");
+				window.location.href = "login.html";
+			}
+		} catch (err) {
+			console.error(err);
+			alert("Phiên đăng nhập hết hạn!");
+			window.location.href = "login.html";
+		}
+	}
+
+	checkAdmin();
+</script>
+
+<!-- Required vendors -->
+<script src="vendor/global/global.min.js"></script>
+<script src="vendor/chart.js/Chart.bundle.min.js"></script>
+<script src="vendor/bootstrap-select/dist/js/bootstrap-select.min.js"></script>
+<script src="vendor/apexchart/apexchart.js"></script>
+<script src="vendor/peity/jquery.peity.min.js"></script>
+<script src="vendor/jquery-nice-select/js/jquery.nice-select.min.js"></script>
+<script src="vendor/swiper/js/swiper-bundle.min.js"></script>
+<script src="vendor/datatables/js/jquery.dataTables.min.js"></script>
+<script src="js/plugins-init/datatables.init.js"></script>
+<script src="js/dashboard/dashboard-1.js"></script>
+<script src="vendor/wow-master/dist/wow.min.js"></script>
+<script src="vendor/bootstrap-datetimepicker/js/moment.js"></script>
+<script src="vendor/datepicker/js/bootstrap-datepicker.min.js"></script>
+<script src="vendor/bootstrap-select-country/js/bootstrap-select-country.min.js"></script>
+<script src="js/dlabnav-init.js"></script>
+<script src="js/custom.min.js"></script>
+<script src="js/styleSwitcher.js"></script>
+
+<script>
+	const BASE_URL = "http://127.0.0.1:8000";
+
+	// ================================================================
+	//  DỮ LIỆU BIỂU ĐỒ (static)
+	// ================================================================
+	const rawData = {
+		by_semester: [
+			{ semester_name: "HK1", academic_year: "2018-2019", warnings: 768 },
+			{ semester_name: "HK2", academic_year: "2018-2019", warnings: 227 },
+			{ semester_name: "HK1", academic_year: "2019-2020", warnings: 89  },
+			{ semester_name: "HK1", academic_year: "2020-2021", warnings: 79  },
+			{ semester_name: "HK1", academic_year: "2021-2022", warnings: 74  }
+		],
+		by_faculty: [
+			{ faculty_name: "Khoa Công nghệ",      warnings: 96  },
+			{ faculty_name: "Khoa CNTT",            warnings: 240 },
+			{ faculty_name: "Khoa Kinh tế - Q trị", warnings: 636 },
+			{ faculty_name: "Khoa Ngoại ngữ",       warnings: 265 }
+		],
+		by_class: [
+			{ class_code: "18DĐD1", warnings: 96  },
+			{ class_code: "18DTH1", warnings: 49  },
+			{ class_code: "18DTH2", warnings: 51  },
+			{ class_code: "18DTH3", warnings: 48  },
+			{ class_code: "18DTH4", warnings: 46  },
+			{ class_code: "18DTH5", warnings: 46  },
+			{ class_code: "19DKT1", warnings: 333 },
+			{ class_code: "19DKT2", warnings: 303 },
+			{ class_code: "19DTA1", warnings: 53  },
+			{ class_code: "19DTA2", warnings: 52  },
+			{ class_code: "19DTA3", warnings: 53  },
+			{ class_code: "19DTA4", warnings: 52  },
+			{ class_code: "19DTA5", warnings: 55  }
+		]
+	};
+
+	// ================================================================
+	//  KHỞI TẠO BIỂU ĐỒ + LOAD BẢNG KHI DOM SẴN SÀNG
+	// ================================================================
+	document.addEventListener("DOMContentLoaded", function () {
+
+		// ── 1. Biểu đồ học kỳ ─────────────────────────────────────
+		new ApexCharts(document.querySelector("#semesterChart"), {
+			series: [{ name: "Số lượng cảnh báo", data: rawData.by_semester.map(i => i.warnings) }],
+			chart: { type: "area", height: 350, toolbar: { show: false }, zoom: { enabled: false } },
+			colors: ["#FF5E5E"],
+			stroke: { curve: "smooth", width: 3 },
+			fill: {
+				type: "gradient",
+				gradient: { shadeIntensity: 1, opacityFrom: 0.5, opacityTo: 0.1, stops: [0, 90, 100] }
+			},
+			dataLabels: {
+				enabled: true,
+				style: { fontSize: "12px", colors: ["#FF5E5E"] },
+				background: { enabled: true, foreColor: "#fff", padding: 4, borderRadius: 2, borderColor: "#FF5E5E", opacity: 0.9 },
+				offsetY: -10
+			},
+			markers: { size: 5, colors: ["#FF5E5E"], strokeColors: "#fff", strokeWidth: 2, hover: { size: 7 } },
+			xaxis: {
+				categories: rawData.by_semester.map(i => i.semester_name + "\n(" + i.academic_year + ")"),
+				axisBorder: { show: false },
+				labels: { style: { colors: "#787878", fontSize: "12px" } }
+			},
+			yaxis: { min: 0, labels: { style: { colors: "#787878" } } },
+			grid: { borderColor: "#f1f1f1", strokeDashArray: 3 },
+			tooltip: { x: { show: true } }
+		}).render();
+
+		// ── 2. Biểu đồ khoa ───────────────────────────────────────
+		new ApexCharts(document.querySelector("#facultyChart"), {
+			series: rawData.by_faculty.map(i => i.warnings),
+			chart: { type: "donut", height: 320 },
+			labels: rawData.by_faculty.map(i => i.faculty_name),
+			colors: ["#34C38F", "#556EE6", "#F1B44C", "#F46A6A"],
+			legend: { position: "bottom" }
+		}).render();
+
+		// ── 3. Biểu đồ lớp ───────────────────────────────────────
+		const sortedClasses = [...rawData.by_class].sort((a, b) => b.warnings - a.warnings);
+		new ApexCharts(document.querySelector("#classChart"), {
+			series: [{ name: "Số lượng cảnh báo", data: sortedClasses.map(i => i.warnings) }],
+			chart: { type: "bar", height: 600, toolbar: { show: true } },
+			plotOptions: {
+				bar: { borderRadius: 4, horizontal: true, barHeight: "70%", distributed: true, dataLabels: { position: "top" } }
+			},
+			colors: ["#556EE6","#34C38F","#F1B44C","#F46A6A","#9b59b6","#34495e","#16a085","#27ae60","#2980b9","#8e44ad","#2c3e50","#f39c12","#d35400"],
+			dataLabels: {
+				enabled: true,
+				textAnchor: "start",
+				style: { colors: ["#333"], fontSize: "12px" },
+				offsetX: 10,
+				formatter: val => val
+			},
+			xaxis: { categories: sortedClasses.map(i => i.class_code), labels: { style: { colors: "#787878" } } },
+			yaxis: { labels: { style: { colors: "#787878" } } },
+			legend: { show: false }
+		}).render();
+
+		// ── 4. Load bảng sinh viên bị cảnh báo ───────────────────
+		loadWarningList();
+	});
+
+	// ================================================================
+	//  LOAD BẢNG CẢNH BÁO TỪ API
+	// ================================================================
+	async function loadWarningList() {
+		const token = localStorage.getItem("token");
+		const tbody = document.querySelector("#example-1 tbody");
+		if (!tbody) return;
+
+		// Hiện loading
+		tbody.innerHTML = "<tr><td colspan='7' class='text-center py-3'>" +
+			"<div class='spinner-border spinner-border-sm text-primary me-2'></div>Đang tải...</td></tr>";
+
+		try {
+			const res = await fetch(BASE_URL + "/api/warnings", {
+				method: "GET",
+				headers: {
+					"Authorization": "Bearer " + token,
+					"Accept": "application/json"
+				}
+			});
+
+			if (res.status === 401) {
+				tbody.innerHTML = "<tr><td colspan='7' class='text-center text-warning py-3'>Phiên đăng nhập hết hạn</td></tr>";
+				return;
+			}
+
+			if (!res.ok) {
+				const e = await res.json().catch(() => ({}));
+				tbody.innerHTML = "<tr><td colspan='7' class='text-center text-danger py-3'>" +
+					(e.detail || "Lỗi server: " + res.status) + "</td></tr>";
+				return;
+			}
+
+			const result = await res.json();
+
+			// Hỗ trợ nhiều dạng response
+			const students = Array.isArray(result)             ? result
+			               : Array.isArray(result.data)        ? result.data
+			               : Array.isArray(result.data?.items) ? result.data.items
+			               : [];
+
+			tbody.innerHTML = "";
+
+			if (!students.length) {
+				tbody.innerHTML = "<tr><td colspan='7' class='text-center text-muted py-3'>Không có sinh viên bị cảnh báo</td></tr>";
+				return;
+			}
+
+			students.forEach((s, i) => {
+				const tr = document.createElement("tr");
+				tr.innerHTML =
+					"<td>" + (i + 1) + "</td>" +
+					"<td>" + (s.full_name  || "") + "</td>" +
+					"<td><span class='text-primary font-w600'>" + (s.student_code || "") + "</span></td>" +
+					"<td>" + (s.class_name || s.class_code || "") + "</td>" +
+					"<td><span class='badge " + getWarningBadge(s.level) + "'>Mức " + (s.level || "?") + "</span></td>" +
+					"<td><span class='text-primary'>" + (s.status_text || "Đang xử lý") + "</span></td>";
+				tbody.appendChild(tr);
+			});
+
+		} catch (err) {
+			console.error("Lỗi loadWarningList:", err);
+			tbody.innerHTML = "<tr><td colspan='7' class='text-center text-danger py-3'>Không thể kết nối server</td></tr>";
+		}
+	}
+
+	// ================================================================
+	//  TIỆN ÍCH
+	// ================================================================
+	function getWarningBadge(level) {
+		if (level >= 3) return "bg-danger";
+		if (level === 2) return "bg-warning text-dark";
+		return "bg-info text-dark";
+	}
+</script>
+
+
+</body>
+
+</html>

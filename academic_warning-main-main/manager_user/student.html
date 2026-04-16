@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+  <meta name="keywords"
+    content="Dự đoán cảnh báo học vụ">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Education - GVVP</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" sizes="16x16">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="../assets/css/remixicon.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../assets/css/lib/bootstrap.min.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="../assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="../assets/css/lib/dataTables.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+<main >
+<div class="dashboard-main">
+    <div class="dashboard-main-body">
+      <div id="sidebar"></div>
+        <div class="breadcrumb d-flex flex-wrap align-items-center justify-content-between gap-3 mb-24">
+  <div class="">
+     <h6 class="fw-semibold mb-0">Tra cứu sinh viên </h6>
+      <a href="index.html" class="text-secondary-light hover-text-primary hover-underline">Trang chủ </a>
+     <a href="javascript:void(0)" class="text-secondary-light hover-text-primary hover-underline d-none"> /
+        Trang chủ</a>
+      <span class="text-secondary-light">/ Tra cứu theo sinh viên</span>
+  </div>
+</div>
+
+        <div class="mt-24">
+             <!-- Dashboard widgets start -->
+              
+                <!-- Dashboard widgets end -->
+            <div class="row gy-4" >
+                <div class="col-12">
+                    <div class="card radius-12 border-0 h-100">
+                        <div class="card-body p-24 d-flex gap-16 flex-sm-nowrap flex-wrap">
+                            <div
+                                class="radius-8 overflow-hidden position-relative z-1 py-32 px-20 text-center d-flex justify-content-center align-items-center flex-grow-1">
+                                <img src="../assets/images/bg/edit-profile-bg.png" alt="BG Image"
+                                    class="position-absolute start-0 top-0 w-100 h-100 z-n1">
+                                <div class="">
+                                    <span class="mb-12">
+                                        <img src="../assets/images/avatar/avata_user.png" alt="BG Image"
+                                            class="rounded-circle object-fit-cover">
+                                    </span>
+                                    <h6 class="text-white" id="studentName"></h6>
+                                    <span class="text-white text-lg d-block" id="studentCode"></span>
+                                    <span class="text-white text-lg d-block" id="studentClass"></span>
+                                    
+                                </div>
+                            </div>
+
+                            <div class="d-flex flex-column gap-20 flex-grow-1 justify-content-between">
+                                <div
+                                    class="radius-8 py-24 px-24 text-start d-flex align-items-center gap-12 bg-purple-100">
+                                    <span
+                                        class="w-48-px h-48-px d-inline-flex justify-content-center align-items-center rounded-circle border border-purple-300 bg-purple-200">
+                                        <img src="../assets/images/icons/teacher-widget-icon1.png" alt="User Icon">
+                                    </span>
+                                    <div class="">
+                                        <span class="text-secondary-light fw-medium d-block">Điểm TBCTL năm học</span>
+                                        <h5 class="text-primary-light" id="gpa"></h5>
+                                    </div>
+                                </div>
+                                <div
+                                    class="radius-8 py-24 px-24 text-start d-flex align-items-center gap-12 bg-success-100">
+                                    <span
+                                        class="w-48-px h-48-px d-inline-flex justify-content-center align-items-center rounded-circle border border-success-300 bg-success-200">
+                                        <img src="../assets/images/icons/teacher-widget-icon2.png" alt="User Icon">
+                                    </span>
+                                    <div class="">
+                                        <span class="text-secondary-light fw-medium d-block">Trạng thái</span>
+                                        <h5 class="text-primary-light" id="status"></h5>
+                                    </div>
+                                </div>
+                                <div
+                                    class="radius-8 py-24 px-24 text-start d-flex align-items-center gap-12 bg-primary-100">
+                                    <span
+                                        class="w-48-px h-48-px d-inline-flex justify-content-center align-items-center rounded-circle border border-primary-300 bg-primary-200">
+                                        <img src="../assets/images/icons/teacher-widget-icon3.png" alt="User Icon">
+                                    </span>
+                                    <div class="">
+                                        <span class="text-secondary-light fw-medium d-block">Tỷ lệ bị cảnh báo</span>
+                                        <h5 class="text-primary-light" id="warningRate"></h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+
+                <!-- User activity Start -->
+                <div class="col-12 col-lg-6">
+                    <div class="card radius-12 border-0 h-100">
+                        <div
+                            class="d-flex align-items-center flex-wrap gap-2 justify-content-between py-12 px-20 border-bottom border-neutral-200">
+                            <h6 class="mb-2 fw-bold text-lg">Chi tiết dự báo nguy cơ cảnh báo học vụ</h6>
+            
+                        </div>
+                        <div class="card-body py-24">
+                            <div class=" gap-20">
+                                <div class="text-center">
+                                    <div id="userOverviewDonutChart" class="apexcharts-tooltip-z-none"></div>
+                                </div>
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- User activity End -->
+                   <!-- User activity Start -->
+                <div class="col-12 col-lg-6">
+                    <div class="card radius-12 border-0 h-100">
+                        <div
+                            class="d-flex align-items-center flex-wrap gap-2 justify-content-between py-12 px-20 border-bottom border-neutral-200">
+                            <h6 class="mb-2 fw-bold text-lg">Sơ đồ theo dõi</h6>
+                           
+                        </div>
+                        <div class="card-body py-24">
+                            <div class=" gap-20">
+                                <div class="text-center">
+                                    <div id="userOverviewDonutChart" class="apexcharts-tooltip-z-none"></div>
+                                </div>
+                                <div class="d-flex gap-12 justify-content-around mt-24">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- User activity End -->
+                <!-- Leave Status start -->
+                <div id="semesterList"
+                    class="d-flex gap-16 overflow-x-auto pb-12">
+                </div>
+                <!-- Leave Status End -->
+        </div>
+        </div>
+    </div>
+ <div id="footer"></div>
+ <div id="scripts"></div>
+<script src="../assets/js/layout.js"></script>
+  </div>
+  <!-- Apex Chart js -->
+  <script src="../assets/js/lib/apexcharts.min.js"></script>
+<script>
+const params = new URLSearchParams(window.location.search);
+const mssv = params.get("student_code");
+
+// ================== MAIN ==================
+async function loadStudent() {
+    if (!mssv) {
+        alert("Thiếu MSSV");
+        return;
+    }
+
+    const token = localStorage.getItem("token");
+
+    if (!token) {
+        alert("Không có token");
+        return;
+    }
+
+    let warning = {};
+    let ml = {};
+    let studentInfo = {};
+
+    // ===== API ANALYSIS =====
+    try {
+        const res = await fetch(
+            `http://127.0.0.1:8000/api/warnings/analysis/${mssv}?model=random_forest`,
+            {
+                headers: { Authorization: "Bearer " + token }
+            }
+        );
+
+        const data = await res.json();
+
+        if (res.ok && data.data) {
+            warning = data.data.warning || {};
+            ml = data.data.ml_prediction || {};
+        }
+
+    } catch (err) {
+        console.warn("Lỗi API analysis:", err);
+    }
+
+    // ===== API STUDENTS =====
+    try {
+        const res = await fetch(
+            "http://127.0.0.1:8000/api/faculty-manager/students?skip=0&limit=1000",
+            {
+                headers: { Authorization: "Bearer " + token }
+            }
+        );
+
+        const data = await res.json();
+        const students = data?.data || [];
+
+        studentInfo = students.find(s =>
+            String(s.student_code || s.studentCode || s.code).trim() === String(mssv).trim()
+        );
+
+    } catch (err) {
+        console.warn("Lỗi API students:", err);
+    }
+
+    // ===== RENDER =====
+    renderData(warning, ml, studentInfo);
+    renderSemesters(warning?.warnings || []);
+    renderYearChart(warning?.warnings || []);
+}
+
+// ================== RENDER DATA ==================
+function renderData(warning, ml, studentInfo) {
+
+    document.getElementById("studentName").innerText =
+        warning.full_name || studentInfo?.full_name || "Không có";
+
+    document.getElementById("studentCode").innerText =
+        "MSSV: " + (mssv || studentInfo?.student_code || "Không có");
+
+    document.getElementById("studentClass").innerText =
+        warning.class_code || studentInfo?.class_code || "Không có";
+
+    document.getElementById("gpa").innerText =
+        warning.cumulative_gpa ?? "0";
+
+    const warningsCount = (warning?.warnings || []).length;
+    const riskScore = Number(ml?.risk_score) || 0;
+
+    let statusText = "Không rõ";
+    let warningRateText = (riskScore * 100).toFixed(2) + "%";
+
+    // ===== TÍNH TRẠNG THÁI =====
+    if (warningsCount >= 2) {
+        statusText = "Thôi học";
+        warningRateText = "Không có";
+    }
+    else if (warningsCount >= 1) {
+        statusText = "Cảnh báo";
+    }
+    else {
+        if (ml?.risk_level === "high") {
+            statusText = "Nguy cơ bị cảnh báo";
+        } else if (ml?.risk_level === "low") {
+            statusText = "An toàn";
+        } else {
+            statusText = translateStatus(ml?.risk_level);
+        }
+    }
+
+    // ===== HIỂN THỊ =====
+    document.getElementById("status").innerText = statusText;
+    document.getElementById("warningRate").innerText = warningRateText;
+
+    // ===== ẨN / HIỆN CARD ML =====
+    const mlCard = document.querySelectorAll(".card")[1];
+
+    if (statusText === "Thôi học") {
+        if (mlCard) mlCard.style.display = "none";
+    } else {
+        if (mlCard) mlCard.style.display = "block";
+    }
+
+    // ===== CHỈ RENDER 1 LẦN =====
+    if (statusText !== "Thôi học") {
+        renderMLDetail(ml);
+    }
+}
+
+// ================== SEMESTERS ==================
+function renderSemesters(warnings) {
+    const container = document.getElementById("semesterList");
+    container.innerHTML = "";
+
+    if (!warnings || warnings.length === 0) return;
+
+    warnings.forEach(item => {
+        const semester = item.semester_name + "_" + item.academic_year;
+
+        const html = `
+        <div class="p-16 radius-12 bg-white shadow-sm min-w-250-px">
+            <h6 class="fw-semibold mb-8">${semester}</h6>
+
+            <div class="text-sm text-secondary-light d-flex flex-column gap-4">
+                <span>🎓 GPA HK: <b>${item.semester_gpa ?? 0}</b></span>
+                <span>📈 GPA Tích lũy: <b>${item.cumulative_gpa ?? 0}</b></span>
+                <span>📚 Môn: ${item.total_subjects ?? 0}</span>
+                <span>❌ Rớt: ${item.total_failed ?? 0}</span>
+                <span>⚠️ Tỷ lệ rớt: ${((item.fail_ratio || 0) * 100).toFixed(2)}%</span>
+            </div>
+
+            <div class="mt-12 text-center">
+                <span class="bg-warning-100 text-warning-600 px-12 py-4 radius-4 text-sm fw-medium">
+                    Cảnh báo
+                </span>
+            </div>
+        </div>
+        `;
+
+        container.insertAdjacentHTML("beforeend", html);
+    });
+}
+
+// ================== ML DETAIL ==================
+function renderMLDetail(ml) {
+    const cardBody = document.querySelectorAll(".card-body.py-24")[0];
+
+    if (!cardBody) return;
+
+    // tránh render trùng
+    if (cardBody.querySelector(".ml-detail")) return;
+
+    const html = `
+        <div class="mt-24 p-16 radius-12 bg-light border ml-detail">
+            <h6 class="fw-semibold mb-12">📊 Chi tiết dự báo</h6>
+            <div class="text-sm d-flex flex-column gap-8">
+                <div><b>📈 Xu hướng:</b> ${ml?.trend || "Không có"}</div>
+                <div><b>💬 Nhận định:</b> ${ml?.prediction_message || "Không có"}</div>
+                <div><b>📝 Tóm tắt:</b> ${ml?.summary_vi || "Không có"}</div>
+                <div><b>🎯 Khuyến nghị:</b> ${ml?.recommendations || "Không có"}</div>
+            </div>
+        </div>
+    `;
+
+    cardBody.insertAdjacentHTML("beforeend", html);
+}
+
+// ================== CHART ==================
+function renderYearChart(warnings) {
+
+    let risk = warnings?.length || 0;
+    let safe = risk === 0 ? 1 : 0;
+
+    let series = [risk, safe];
+    let labels = ["Có nguy cơ", "Không có nguy cơ"];
+
+    const chartEl = document.querySelectorAll("#userOverviewDonutChart")[1];
+    if (!chartEl) return;
+
+    chartEl.innerHTML = "";
+
+    const options = {
+        series: series,
+        chart: {
+            type: 'donut',
+            height: 250
+        },
+        labels: labels,
+        legend: { position: 'bottom' },
+        dataLabels: {
+            formatter: val => val.toFixed(1) + "%"
+        },
+        colors: ["#FF6B6B", "#4CAF50"]
+    };
+
+    new ApexCharts(chartEl, options).render();
+}
+
+// ================== TRANSLATE ==================
+function translateStatus(status) {
+    if (status === "low") return "An toàn";
+    if (status === "medium") return "Cảnh báo nhẹ";
+    if (status === "high") return "Nguy cơ cao";
+    if (status === "warning") return "Cảnh báo";
+    return "Không rõ";
+}
+
+
+
+document.addEventListener("DOMContentLoaded", loadStudent);
+</script>
+</body>
+
+
+<!-- Mirrored from wowtheme7.com/tf/edudash/demo/index-2.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 04 Mar 2026 14:26:58 GMT -->
+</html>

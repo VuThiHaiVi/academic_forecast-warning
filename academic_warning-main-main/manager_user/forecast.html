@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+  <meta name="keywords"
+    content="Dự đoán cảnh báo học vụ">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Education - GVVP</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" sizes="16x16">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="../assets/css/remixicon.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../assets/css/lib/bootstrap.min.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="../assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="../assets/css/lib/dataTables.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main >
+<div class="dashboard-main">
+  <div class="dashboard-main-body">
+    <div id="sidebar"></div>
+    <div class="breadcrumb d-flex flex-wrap align-items-center justify-content-between gap-3 mb-24">
+  <div class="">
+    <h6 class="fw-semibold mb-0">Tỷ lệ dự báo</h6>
+   <div class="">
+      <a href="index.html" class="text-secondary-light hover-text-primary hover-underline">Thống kê </a>
+      <a href="javascript:void(0)" class="text-secondary-light hover-text-primary hover-underline d-none"> /
+        Thống kê</a>
+      <span class="text-secondary-light">/ Dự báo</span>
+    </div>
+  </div>
+</div>
+
+    <div class="mt-24">
+      <div class="row gy-4">
+        <div class="col-xxl-8">
+          <div class="row gy-4">
+            <div class="col-xxl-4 col-sm-6">
+              <div class="card shadow-1 radius-8 gradient-bg-end-1 h-100">
+                <div class="card-body p-20">
+                  <div class="d-flex flex-wrap align-items-center gap-3 mb-16">
+                    <div
+                      class="w-44-px h-44-px bg-warning-600 rounded-circle d-flex justify-content-center align-items-center">
+                      <img src="../assets/images/icons/dashboard-icon1.png" alt="Icon">
+                    </div>
+                    <p class="fw-medium text-primary-light mb-1">Kế toán</p>
+                  </div>
+                  <h6 class="mb-0">11</h6>
+                  <p class="fw-medium text-sm text-primary-light mt-12 mb-0 d-flex align-items-center gap-2">
+                    <span class="d-inline-flex align-items-center gap-1 text-primary-600 text-sm fw-semibold">
+                      10%
+                      <iconify-icon icon="bxs:up-arrow" class="text-xs"></iconify-icon>
+                    </span>
+                    +0.001%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xxl-4 col-sm-6">
+              <div class="card shadow-1 radius-8 gradient-bg-end-2 h-100">
+                <div class="card-body p-20">
+                  <div class="d-flex flex-wrap align-items-center gap-3 mb-16">
+                    <div
+                      class="w-44-px h-44-px bg-blue-600 rounded-circle d-flex justify-content-center align-items-center">
+                      <img src="../assets/images/icons/dashboard-icon2.png" alt="Icon">
+                    </div>
+                    <p class="fw-medium text-primary-light mb-1">Tài chính - Ngân hàng</p>
+                  </div>
+                  <h6 class="mb-0">2</h6>
+                  <p class="fw-medium text-sm text-primary-light mt-12 mb-0 d-flex align-items-center gap-2">
+                    <span class="d-inline-flex align-items-center gap-1 text-primary-600 text-sm fw-semibold">
+                      3%
+                      <iconify-icon icon="bxs:up-arrow" class="text-xs"></iconify-icon>
+                    </span>
+                    +0.001%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xxl-4 col-sm-6">
+              <div class="card shadow-1 radius-8 gradient-bg-end-3 h-100">
+                <div class="card-body p-20">
+                  <div class="d-flex flex-wrap align-items-center gap-3 mb-16">
+                    <div
+                      class="w-44-px h-44-px bg-purple-600 rounded-circle d-flex justify-content-center align-items-center">
+                      <img src="../assets/images/icons/dashboard-icon3.png" alt="Icon">
+                    </div>
+                    <p class="fw-medium text-primary-light mb-1">Quản trị kinh doanh</p>
+                  </div>
+                  <h6 class="mb-0">7</h6>
+                  <p class="fw-medium text-sm text-primary-light mt-12 mb-0 d-flex align-items-center gap-2">
+                    <span class="d-inline-flex align-items-center gap-1 text-primary-600 text-sm fw-semibold">
+                      5%
+                      <iconify-icon icon="bxs:up-arrow" class="text-xs"></iconify-icon>
+                    </span>
+                    +0.001%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xxl-4 col-sm-6">
+              <div class="card shadow-1 radius-8 gradient-bg-end-4 h-100">
+                <div class="card-body p-20">
+                  <div class="d-flex flex-wrap align-items-center gap-3 mb-16">
+                    <div
+                      class="w-44-px h-44-px bg-primary-600 rounded-circle d-flex justify-content-center align-items-center">
+                      <img src="../assets/images/icons/dashboard-icon4.png" alt="Icon">
+                    </div>
+                    <p class="fw-medium text-primary-light mb-1">Du lịch lữ hành</p>
+                  </div>
+                  <h6 class="mb-0">21</h6>
+                  <p class="fw-medium text-sm text-primary-light mt-12 mb-0 d-flex align-items-center gap-2">
+                    <span class="d-inline-flex align-items-center gap-1 text-primary-600 text-sm fw-semibold">
+                      10%
+                      <iconify-icon icon="bxs:up-arrow" class="text-xs"></iconify-icon>
+                    </span>
+                    +0.001%
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+       
+        <div class="col-xxl-4 col-lg-6">
+          <div class="card h-100">
+            <div class="card-body p-0">
+              <div
+                class="d-flex flex-wrap align-items-center justify-content-between px-20 py-16 border-bottom border-neutral-200">
+                <h6 class="text-lg mb-0">User Overview</h6>
+                <div class="dropdown">
+                  <button type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <iconify-icon icon="entypo:dots-three-vertical" class="icon text-secondary-light"></iconify-icon>
+                  </button>
+                  <ul class="dropdown-menu p-12 border bg-base shadow">
+                    <li>
+                      <button type="button"
+                        class="dropdown-item px-16 py-8 rounded text-secondary-light bg-hover-neutral-200 text-hover-neutral-900 d-flex align-items-center gap-10"
+                        data-bs-toggle="modal" data-bs-target="#exampleModalView">
+                        <iconify-icon icon="hugeicons:view" class="icon text-lg line-height-1"></iconify-icon>
+                        View
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button"
+                        class="dropdown-item px-16 py-8 rounded text-secondary-light bg-hover-neutral-200 text-hover-neutral-900 d-flex align-items-center gap-10"
+                        data-bs-toggle="modal" data-bs-target="#exampleModalEdit">
+                        <iconify-icon icon="lucide:edit" class="icon text-lg line-height-1"></iconify-icon>
+                        Edit
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button"
+                        class="delete-item dropdown-item px-16 py-8 rounded text-secondary-light bg-hover-danger-100 text-hover-danger-600 d-flex align-items-center gap-10"
+                        data-bs-toggle="modal" data-bs-target="#exampleModalDelete">
+                        <iconify-icon icon="fluent:delete-24-regular" class="icon text-lg line-height-1"></iconify-icon>
+                        Delete
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="p-20">
+                <div>
+                  <div class="mt-40 mb-24 pe-110 position-relative max-w-288-px mx-auto">
+                    <div
+                      class="w-170-px h-170-px rounded-circle z-1 position-relative d-inline-flex justify-content-center align-items-center">
+                      <img src="../assets/images/icons/radial-bg1.png" alt="Image"
+                        class="position-absolute top-0 start-0 z-n1 w-100 h-100 object-fit-cover">
+                      <h5 class="text-white"> 60% </h5>
+                    </div>
+                    <div
+                      class="w-144-px h-144-px rounded-circle z-1 position-relative d-inline-flex justify-content-center align-items-center position-absolute top-0 end-0 mt--36">
+                      <img src="../assets/images/icons/radial-bg2.png" alt="Image"
+                        class="position-absolute top-0 start-0 z-n1 w-100 h-100 object-fit-cover">
+                      <h5 class="text-white"> 30% </h5>
+                    </div>
+                    <div
+                      class="w-110-px h-110-px rounded-circle z-1 position-relative d-inline-flex justify-content-center align-items-center position-absolute bottom-0 start-50 translate-middle-x ms-48">
+                      <img src="../assets/images/icons/radial-bg3.png" alt="Image"
+                        class="position-absolute top-0 start-0 z-n1 w-100 h-100 object-fit-cover">
+                      <h5 class="text-white"> 10% </h5>
+                    </div>
+                  </div>
+
+                  <div class="d-flex align-items-center flex-wrap gap-24 justify-content-evenly">
+                    <div class="d-flex flex-column align-items-start">
+                      <div class="d-flex align-items-center gap-2">
+                        <span class="w-12-px h-12-px rounded-pill bg-success-600"></span>
+                        <span class="text-secondary-light text-sm fw-normal">Student</span>
+                      </div>
+                      <h6 class="text-primary-light fw-semibold mb-0 mt-4 text-lg">750</h6>
+                    </div>
+                    <div class="d-flex flex-column align-items-start">
+                      <div class="d-flex align-items-center gap-2">
+                        <span class="w-12-px h-12-px rounded-pill bg-warning-600"></span>
+                        <span class="text-secondary-light text-sm fw-normal">Teacher</span>
+                      </div>
+                      <h6 class="text-primary-light fw-semibold mb-0 mt-4 text-lg">56</h6>
+                    </div>
+                    <div class="d-flex flex-column align-items-start">
+                      <div class="d-flex align-items-center gap-2">
+                        <span class="w-12-px h-12-px rounded-pill bg-blue-600"></span>
+                        <span class="text-secondary-light text-sm fw-normal">Staffs </span>
+                      </div>
+                      <h6 class="text-primary-light fw-semibold mb-0 mt-4 text-lg">15</h6>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xxl-8 col-lg-6">
+          <div class="card h-100">
+            <div class="card-body p-0">
+              <div
+                class="d-flex flex-wrap align-items-center justify-content-between px-20 py-16 border-bottom border-neutral-200">
+                <h6 class="text-lg mb-0">Income Vs Expense </h6>
+                <div class="dropdown">
+                  <button type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <iconify-icon icon="entypo:dots-three-vertical" class="icon text-secondary-light"></iconify-icon>
+                  </button>
+                  <ul class="dropdown-menu p-12 border bg-base shadow">
+                    <li>
+                      <button type="button"
+                        class="dropdown-item px-16 py-8 rounded text-secondary-light bg-hover-neutral-200 text-hover-neutral-900 d-flex align-items-center gap-10"
+                        data-bs-toggle="modal" data-bs-target="#exampleModalView">
+                        <iconify-icon icon="hugeicons:view" class="icon text-lg line-height-1"></iconify-icon>
+                        View
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button"
+                        class="dropdown-item px-16 py-8 rounded text-secondary-light bg-hover-neutral-200 text-hover-neutral-900 d-flex align-items-center gap-10"
+                        data-bs-toggle="modal" data-bs-target="#exampleModalEdit">
+                        <iconify-icon icon="lucide:edit" class="icon text-lg line-height-1"></iconify-icon>
+                        Edit
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button"
+                        class="delete-item dropdown-item px-16 py-8 rounded text-secondary-light bg-hover-danger-100 text-hover-danger-600 d-flex align-items-center gap-10"
+                        data-bs-toggle="modal" data-bs-target="#exampleModalDelete">
+                        <iconify-icon icon="fluent:delete-24-regular" class="icon text-lg line-height-1"></iconify-icon>
+                        Delete
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="p-20">
+                <ul class="d-flex flex-wrap align-items-center justify-content-center mb-16 gap-3">
+                  <li class="d-flex align-items-center gap-8">
+                    <span class="w-12-px h-12-px rounded-circle bg-primary-600"></span>
+                    <span class="text-secondary-light text-sm fw-semibold">
+                      An toàn:
+                      <span class="text-primary-light fw-bold">500</span>
+                    </span>
+                  </li>
+                  <li class="d-flex align-items-center gap-8">
+                    <span class="w-12-px h-12-px rounded-circle bg-warning-600"></span>
+                    <span class="text-secondary-light text-sm font-semibold">
+                      Dự kiến bị cảnh báo:
+                      <span class="text-primary-light fw-bold">3</span>
+                    </span>
+                  </li>
+                </ul>
+                <div id="incomeExpense" class="apexcharts-tooltip-style-1"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+       
+      </div>
+    </div>
+  </div>
+<div id="footer"></div>
+ <div id="scripts"></div>
+<script src="../assets/js/layout.js"></script>
+</div>
+
+  <!-- Apex Chart js -->
+  <script src="../assets/js/lib/apexcharts.min.js"></script>
+<script>
+
+
+  // ===================== Income Vs Expense Start =============================== 
+ function createChartThree(chartId, color1, color2) {
+
+  const el = document.querySelector(`#${chartId}`);
+  if (!el) {
+    console.log("Không tìm thấy:", chartId);
+    return;
+  }
+
+  var options = {
+    series: [
+      {
+        name: 'Income',
+        data: [48, 35, 55, 32]
+      },
+      {
+        name: 'Expense',
+        data: [12, 20, 15, 26]
+      }
+    ],
+
+    chart: {
+      type: 'area',
+      height: 260,
+      width: '100%',
+      toolbar: { show: false },
+
+      // fix resize
+      redrawOnWindowResize: true,
+      redrawOnParentResize: true
+    },
+
+    legend: { show: false },
+
+    dataLabels: { enabled: false },
+
+    stroke: {
+      curve: 'stepline',
+      width: 2,
+      colors: [color1, color2]
+    },
+
+    colors: [color1, color2],
+
+    grid: {
+      borderColor: '#D1D5DB',
+      padding: {
+        right: 25   // 🔥 fix mất cột
+      }
+    },
+
+    markers: {
+      size: 0,
+      hover: { size: 6 }
+    },
+
+    xaxis: {
+      categories: [
+        'Kế toán',
+        'Tài chính ngân hàng',
+        'Quản trị kinh doanh',
+        'Du lịch lữ hành'
+      ],
+      labels: {
+        style: {
+          fontSize: "14px"
+        }
+      }
+    },
+
+    yaxis: {
+      labels: {
+        formatter: (val) => val + "sv"
+      }
+    },
+
+    fill: {
+      type: "gradient",
+      gradient: {
+        opacityFrom: 0.4,
+        opacityTo: 0.05
+      }
+    }
+  };
+
+  const chart = new ApexCharts(el, options);
+  chart.render();
+
+  // 🔥 force render lại (fix lỗi layout)
+  setTimeout(() => {
+    chart.updateOptions({});
+  }, 300);
+
+  // 🔥 theo dõi resize
+  new ResizeObserver(() => {
+    chart.updateOptions({});
+  }).observe(el);
+}
+
+
+// gọi khi DOM sẵn sàng
+document.addEventListener("DOMContentLoaded", () => {
+  createChartThree('incomeExpense', '#16a34a', '#FF9F29');
+});
+  // ===================== Income Vs Expense End =============================== 
+
+
+</script>
+
+</body>
+
+
+
+</html>

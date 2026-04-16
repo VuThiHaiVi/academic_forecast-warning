@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+  <meta name="keywords"
+    content="Dự đoán cảnh báo học vụ">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Education - GVVP</title>
+  <link rel="icon" type="image/png" href="../../assets/images/logo-icon.png" sizes="16x16">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="../assets/css/remixicon.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../assets/css/lib/bootstrap.min.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="../assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="../assets/css/lib/dataTables.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main class="dashboard-main">
+    <div class="dashboard-main-body">
+     <div class="navbar-header shadow-1">
+    <div class="row align-items-center justify-content-between">
+    <div class="col-auto">
+      <div class="d-flex flex-wrap align-items-center gap-4">
+        <button type="button" class="sidebar-mobile-toggle" aria-label="Sidebar Mobile Toggler Button">
+          <iconify-icon icon="heroicons:bars-3-solid" class="icon"></iconify-icon>
+        </button>
+        <form class="navbar-search">
+          <input type="text" class="bg-transparent" name="search" placeholder="Tìm kiếm">
+          <iconify-icon icon="ion:search-outline" class="icon"></iconify-icon>
+        </form>
+      </div>
+    </div>
+    <div class="col-auto">
+      <div class="d-flex flex-wrap align-items-center gap-3">
+        <button type="button" data-theme-toggle
+          class="w-40-px h-40-px bg-neutral-200 rounded-circle d-flex justify-content-center align-items-center" aria-label="Dark & Light Mode Button"></button>
+        <div class="dropdown d-inline-block">
+          <button
+            class="has-indicator w-40-px h-40-px bg-neutral-200 rounded-circle d-flex justify-content-center align-items-center"
+            type="button" data-bs-toggle="dropdown" aria-label="Language Change Button">
+            <img src="../assets/images/logo-giao-duc-4.jpg" alt="image" class="w-24 h-24 object-fit-cover rounded-circle">
+          </button>
+        </div><!-- Language dropdown end -->
+      </div>
+    </div>
+  </div>
+    </div>
+    <aside class="sidebar">
+      <button type="button" class="sidebar-close-btn">
+          <iconify-icon icon="radix-icons:cross-2"></iconify-icon>
+      </button>
+      <div class="">
+          <div class="sidebar-logo d-flex align-items-center justify-content-between">
+            <a href="index.html" class="">
+                <img src="../assets/images/logo.png" alt="site logo" class="light-logo">
+                <img  src="../assets/images/logo_dark.png" alt="site logo" class="dark-logo">
+                <img src="../assets/images/logo-icon.png" alt="site logo" class="logo-icon">
+            </a>
+            <button type="button" class="text-xxl d-xl-flex d-none line-height-1 sidebar-toggle text-neutral-500"
+                aria-label="Collapse Sidebar">
+                <i class="ri-contract-left-line"></i>
+            </button>
+          </div>
+     </div>
+    <!-- User Info start -->
+      <div class="mx-16 py-12">
+          <div class="dropdown profile-dropdown">
+            <button type="button"
+                class="profile-dropdown__button d-flex align-items-center justify-content-between p-10 w-100 overflow-hidden bg-neutral-50 radius-12 "
+                data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">
+                <span class="d-flex align-items-start gap-10">
+                <img id="avatarSidebar" src="../assets/images/avatar/avata_user.png"
+                    class="w-40-px h-40-px rounded-circle object-fit-cover">
+                <span class="profile-dropdown__contents">
+                    <span class="h6 mb-0 text-md d-block text-primary-light">Xin Chào</span>
+                    <span class="text-secondary-light text-sm mb-0 d-block">Phụ huynh/Sinh viên</span>
+                </span>
+                </span>
+                <span class="profile-dropdown__icon pe-8 text-xl d-flex line-height-1">
+                <i class="ri-arrow-right-s-line"></i>
+                </span>
+            </button>
+            <div class="sidebar-menu-area">
+                <ul class="sidebar-menu" id="sidebar-menu">
+                <li>
+                    <a href="admin-message.html">
+                    <i class="ri-message-2-line"></i>
+                    <span>Yêu cầu hỗ trợ</span>
+                    </a>
+                </li>  
+                </ul>
+            </div>
+         </div>
+    </div>
+    <!-- User Info end -->
+    
+    </aside>
+    <div class="body-overlay"></div>
+    <div class="overlay bg-black bg-opacity-50 w-100 h-100 position-fixed z-9 visibility-hidden opacity-0 duration-300">
+    </div>
+    <div class="radius-8 overflow-hidden position-relative z-1 py-32 px-20 text-center d-flex justify-content-center align-items-center flex-grow-1">
+                                <img src="../assets/images/bg/edit-profile-bg2.png" alt="BG Image"
+                                    class="position-absolute start-0 top-0 w-100 h-100 z-n1">
+                                <div class="">
+                                    <span class="mb-12">
+                                        <img src="../assets/images/avatar/avata_user.png" alt="BG Image"
+                                            class="rounded-circle object-fit-cover">
+                                    </span>
+                                    <h6 class="text-white">Nguyễn Văn A</h6>
+                                    <span class="text-white text-lg d-block">MSSV: 112278</span>
+                                    <span class="text-white text-lg d-block">Lớp: 23GHYU</span>
+                                    <span class="text-white text-lg d-block">Ngành: Kế toán</span>
+                                    <span class="text-white text-lg d-block">Trạng thái: Đang học</span>
+                                </div>
+    </div>
+    <div class="marquee_sos">
+        <div class="marquee-content">
+            <span>Sinh viên có khả năng bị cảnh báo học vụ, vui lòng liên hệ Khoa chuyên ngành để biết thêm chi tiết. Holine: 0987844578</span>
+            <span>Sinh viên có khả năng bị cảnh báo học vụ, vui lòng liên hệ Khoa chuyên ngành để biết thêm chi tiết. Holine: 0987844578</span>
+            <span>Sinh viên có khả năng bị cảnh báo học vụ, vui lòng liên hệ Khoa chuyên ngành để biết thêm chi tiết. Holine: 0987844578</span>
+            <span>Sinh viên có khả năng bị cảnh báo học vụ, vui lòng liên hệ Khoa chuyên ngành để biết thêm chi tiết. Holine: 0987844578</span>
+        </div>
+    </div>
+  </div>
+ <footer class="d-footer">
+      <div class="">
+        <p class="mb-0 text-center"> &copy; <span class="current-year"></span> Được làm bởi Nhóm GVVP - Trường Đại học công nghệ Đồng Nai</p>
+      </div>
+</footer>
+  <!-- jQuery library js -->
+  <script src="../assets/js/lib/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap js -->
+  <script src="../assets/js/lib/bootstrap.bundle.min.js"></script>
+
+  <!-- Iconify Font js -->
+  <script src="../assets/js/lib/iconify-icon.min.js"></script>
+ 
+  <!-- jQuery UI js -->
+  <script src="../assets/js/lib/jquery-ui.min.js"></script>
+  
+  <!-- main js -->
+  <script src="../assets/js/app.js"></script>
+
+</main>
+
+
+</body>
+</html>

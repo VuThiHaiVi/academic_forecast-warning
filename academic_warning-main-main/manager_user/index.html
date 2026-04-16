@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+  <meta name="keywords"
+    content="Dự đoán cảnh báo học vụ">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Education - GVVP</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" sizes="16x16">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="../assets/css/remixicon.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../assets/css/lib/bootstrap.min.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="../assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="../assets/css/lib/dataTables.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+<main >
+<div class="dashboard-main">
+  <div class="dashboard-main-body">
+    <div id="sidebar"></div>
+<div class="welcome-container">
+  <div class="welcome-card">
+    <h1 class="title">
+      <img src="../assets/images/logo-icon.png" class="book-icon">
+      Chào mừng bạn đến với hệ thống
+    </h1>
+    <p>
+      Khám phá những điều chưa biết và hỗ trợ sinh viên của bạn một cách hiệu quả hơn.
+    </p>
+
+    <div class="welcome-actions">
+      <a href= "forecast-list.html" ><button class="btn-primary">🚀 Bắt đầu ngay</button></a>
+       <a onclick="logout()"  ><button class="btn-secondary">📚 Rời khỏi</button></a>
+    </div>
+    <div class="bubbles">
+       <span></span><span></span><span></span><span></span>
+       <span></span><span></span><span></span><span></span>
+       <span></span><span></span><span></span><span></span>
+      </div>
+  </div>
+</div>
+  <div id="footer"></div>
+  <div id="scripts"></div>
+  <script src="../assets/js/layout.js"></script>
+</div>
+<script>
+async function checkAdmin() {
+    const token = localStorage.getItem("token");
+
+    if (!token) {
+        alert("Chưa đăng nhập!");
+        window.location.href = "login.html";
+        return;
+    }
+
+    try {
+        const res = await fetch("http://127.0.0.1:8000/api/auth/me", {
+            method: "GET",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        });
+
+        if (!res.ok) {
+            throw new Error("Token không hợp lệ");
+        }
+
+        const user = await res.json();
+
+        console.log("User:", user);
+
+        
+        if (user.data.role !== "admin") {
+            alert("Bạn không có quyền admin!");
+            window.location.href = "login.html";
+        }
+
+    } catch (err) {
+        console.error(err);
+        alert("Phiên đăng nhập hết hạn!");
+        window.location.href = "login.html";
+    }
+}
+</script>
+</body>
+

@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+  <meta name="keywords"
+    content="Dự đoán cảnh báo học vụ">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Education - GVVP</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" sizes="16x16">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="../assets/css/remixicon.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../assets/css/lib/bootstrap.min.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="../assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="../assets/css/lib/dataTables.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main >
+<div class="dashboard-main">
+  <div class="dashboard-main-body">
+     <div id="sidebar"></div>
+    <div class="breadcrumb d-flex flex-wrap align-items-center justify-content-between gap-3 mb-24">
+  <div class="">
+    <h6 class="fw-semibold mb-0">Tỷ lệ thôi học</h6>
+    <div class="">
+      <a href="index.html" class="text-secondary-light hover-text-primary hover-underline">Thống kê </a>
+      <a href="javascript:void(0)" class="text-secondary-light hover-text-primary hover-underline d-none"> /
+        Thống kê</a>
+      <span class="text-secondary-light">/ Thôi học</span>
+    </div>
+  </div>
+</div>
+
+   <div class="mt-24">
+  <div class="row gy-4 align-items-start">
+
+    <!-- LEFT -->
+    <div class="col-xxl-8">
+      <div class="row gy-4" id="dropoutCards">
+        <!-- JS sẽ render card ở đây -->
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="col-xxl-4 d-flex">
+      <div class="card w-100 shadow-1 radius-8">
+
+        <!-- HEADER -->
+        <div class="d-flex align-items-center justify-content-between px-20 py-16 border-bottom">
+          <h6 class="text-lg mb-0">Thống kê tổng quát</h6>
+        </div>
+
+        <!-- BODY -->
+        <div class="p-20">
+
+          <!-- BAR -->
+          <div id="summaryBar" class="d-flex gap-6 mb-20"></div>
+
+          <!-- LIST -->
+          <div id="summaryList" class="d-flex flex-column gap-16"></div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+    </div>
+  </div>
+
+ <div id="footer"></div>
+</div>
+  <!-- Apex Chart js -->
+<script src="../assets/js/lib/apexcharts.min.js"></script>
+<div id="scripts"></div>
+<script src="../assets/js/lib/jquery-3.7.1.min.js"></script>
+ <script src="../assets/js/layout.js"></script>
+<script>
+ let allStudents = [];
+
+// ================= LOAD DATA =================
+async function loadDropoutStats() {
+    try {
+        const res = await fetch("http://127.0.0.1:8000/api/faculty-manager/students?skip=0&limit=1000", {
+            headers: { Authorization: "Bearer " + localStorage.getItem("token") }
+        });
+
+        const data = await res.json();
+        allStudents = data.data || [];
+
+        const stats = calculateDropoutByMajor(allStudents);
+
+        renderCards(stats);
+        renderSummary(stats);
+
+    } catch (err) {
+        console.error("Lỗi load:", err);
+    }
+}
+function calculateDropoutByMajor(students) {
+    const result = {};
+
+    // 👉 B1: lấy tất cả ngành (set = 0)
+    students.forEach(s => {
+        const major = s.major || "Không xác định";
+        if (!result[major]) result[major] = 0;
+    });
+
+    // 👉 B2: đếm thôi học
+    students.forEach(s => {
+        if (s.cumulative_gpa === 0) {
+            const major = s.major || "Không xác định";
+            result[major]++;
+        }
+    });
+
+    return result;
+}
+function renderCards(stats) {
+    const container = document.getElementById("dropoutCards");
+    container.innerHTML = "";
+
+    const colors = [
+        "gradient-bg-end-1",
+        "gradient-bg-end-2",
+        "gradient-bg-end-3",
+        "gradient-bg-end-4"
+    ];
+
+    const iconColors = [
+        "bg-warning-600",
+        "bg-blue-600",
+        "bg-purple-600",
+        "bg-primary-600"
+    ];
+
+    let i = 0;
+
+    Object.entries(stats).forEach(([major, count]) => {
+        container.innerHTML += `
+        <div class="col-xxl-4 col-sm-6">
+          <div class="card shadow-1 radius-8 ${colors[i % 4]} h-100 hover-card">
+            
+            <div class="card-body p-20">
+
+              <!-- HEADER -->
+              <div class="d-flex align-items-center gap-3 mb-12">
+                <div class="w-44-px h-44-px ${iconColors[i % 4]} rounded-circle d-flex justify-content-center align-items-center">
+                  <img src="../assets/images/icons/dashboard-icon${(i % 4) + 1}.png" width="20">
+                </div>
+                <p class="fw-semibold mb-0">${major}</p>
+              </div>
+
+              <!-- VALUE -->
+              <h3 class="fw-bold mb-4">${count}</h3>
+
+              <!-- DESC -->
+              <span class="text-sm text-secondary-light">Sinh viên thôi học</span>
+
+            </div>
+
+          </div>
+        </div>
+        `;
+        i++;
+    });
+}
+function renderSummary(stats) {
+    const total = Object.values(stats).reduce((a, b) => a + b, 0);
+
+    const bar = document.getElementById("summaryBar");
+    const list = document.getElementById("summaryList");
+
+    bar.innerHTML = "";
+    list.innerHTML = "";
+
+    const colors = ["bg-primary-600", "bg-warning-600", "bg-purple-600", "bg-success-600"];
+
+    let i = 0;
+
+    Object.entries(stats).forEach(([major, count]) => {
+        const percent = total > 0 ? ((count / total) * 100).toFixed(0) : 0;
+
+        // thanh ngang
+        bar.innerHTML += `
+            <div class="${colors[i % 4]} rounded" style="height: 20px; width: ${percent}%"></div>
+        `;
+
+        // list
+        list.innerHTML += `
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-2">
+                <span class="w-12-px h-12-px radius-2 ${colors[i % 4]}"></span>
+                <span>${major}</span>
+            </div>
+            <span class="fw-semibold">${percent}% (${count})</span>
+        </div>
+        `;
+
+        i++;
+    });
+}
+$(document).ready(function () {
+    loadDropoutStats();
+});
+</script>
+
+</body>
+
+
+<!-- Mirrored from wowtheme7.com/tf/edudash/demo/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 04 Mar 2026 14:26:46 GMT -->
+</html>

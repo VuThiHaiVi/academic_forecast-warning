@@ -1,0 +1,1137 @@
+"id","student_code","last_name","first_name","gender","date_of_birth","class_id","status","enrollment_year","created_at"
+"fff46721-f0bb-487b-b2fe-d6b54fb251dc","151800131","Nguyễn Hoàng","Long","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"ffacda62-7965-4b7a-9932-eca658168253","151901445","Bùi Thị Ngọc","Dung","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"ff1eb200-85d3-4324-bc07-9cb46b91e4d5","141800511","Lê Duy","Nam","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"ff0cf1d0-74e1-47cd-a3ac-190fd774f003","141801449","Trương Gia","Khang","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"ff0bd000-120b-471c-ad6e-83a1dc5f9115","151801697","Nguyễn","Huỳnh","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"feef0365-ba8d-4e4f-af73-1e75812adc08","121801645","Lê Quang","Phú","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"fe867a64-f1d5-40d4-b879-bf56769a07b5","151900600","Nguyễn Thị Thùy","Trang","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"fd39cc93-c44a-442d-8b37-a47737220f2b","121800056","Nguyễn Bùi","Hoàng","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"fd064dc3-812d-4335-881f-23ecfc3849e1","151901849","Huỳnh Nhật","Anh","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"fcdf503f-32d2-4032-9dd0-996880125006","141800736","Nguyễn Văn","Khánh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"fcdb997e-f5a9-45aa-8176-37a0f0a096fc","131900016","Trần Thị","Nhi","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"fccbb0bc-6748-49cc-ad57-cd9810b88e8d","151901369","Cao Hoàng","Sang","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"fcb32cfa-8e24-4f27-a588-e6e64d90b088","141800674","Lê Hoàng","Sang","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"fc1a09ed-800e-497a-90a5-b06e3158be74","151801544","Đinh Công","Hiếu","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"fc0c265c-26c6-41d0-961f-42532fae895b","121800652","Huỳnh Lý Gia","Thuận","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"fb966e9d-7cbb-4146-ab28-40fe40a5ad7b","131901108","Lê Nguyễn Minh","Trân","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"fb0aba74-d848-4e83-a366-c64b9c5a950f","151901459","Ngô Thụy Trà","Mi","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"fabb6751-39cb-4981-8873-33b6fbfb06ea","151900859","Vũ Thị Hồng","Phúc","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"fa65c0fa-7320-4c23-9127-e8044b1a1161","151800554","Ngô Tấn","Thiện","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"f9ea7612-934c-461d-948f-d9ffd5065294","131900613","Phan Ngọc Quỳnh","Hương","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"f9a670c5-9115-4e9c-97f7-4916bea79ff1","141801424","Loan Thanh","Hiếu","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"f914211f-ddcd-437a-a011-e422f79ecd61","151800736","Nguyễn Văn","Khánh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"f835de3a-7185-4483-96ae-250f83da7bf8","121802010","Nguyễn Thị Ngọc","Bích","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"f826ea4e-9fe3-4122-9102-52d45078b85b","121800065","Phạm Thị Ngọc","Oanh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"f81c2e30-1164-42ec-b59b-f9cf1c3dc01b","121800538","Nguyễn Hữu","Đức","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"f73e0d26-ff0f-4827-b7cf-1716e7e4bcec","121802102","Trịnh Ngọc","Dũng","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"f6e399ec-418b-437f-92bb-7afc3358cdd7","121802012","Nguyễn Duy","Trọng","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"f67a8e59-257e-45bf-b0a6-fc2a9946ebff","141800262","Nguyễn Hữu","Công","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"f5aed7e8-03f0-4b23-a879-ab4b6c389752","151801584","Nguyễn Thị Thu","Thảo","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"f5ac8e1c-f555-4211-9ccc-a6de6d18d383","131700310","Nguyễn Kiên","Trung","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"f598c6e0-40a6-4a8d-9817-bdb1c09e09aa","121801032","Võ Quốc","Khánh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"f594d006-e7fa-42b9-8aa0-5ade63e42e71","151900634","Nguyễn Phương","Vy","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"f5651acd-c855-4207-b138-975e103b923d","151900085","Nguyễn Ngọc Bảo","Thi","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"f56122e6-5c1e-4160-8267-4076129a44f4","151801541","Nguyễn Mai Đăng","Trình","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"f53deffc-3326-4e36-b0e1-2b6d1b65ab9f","151900350","Trần Quang Ngọc","Thọ","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"f509dca2-53b5-42a7-b42a-261497a9ba53","151800698","Lê Anh","Tuấn","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"f4de27ce-1a04-48cd-8595-af1e2f906d04","151800795","Phạm Phan","Phúc","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"f467e22b-a57d-40a2-9ef4-d15726450555","121800537","Trần Hữu","Phát","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"f44b8c2b-2d94-47af-a6df-e573923cd13a","141800282","Nguyễn Thanh","Quang","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"f4463da7-c98a-47d5-9ec7-505b6d19606c","121801938","Nguyễn Văn","Minh","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"f3e994e6-b519-42d0-95f2-c8e67aa8e676","151800351","Nguyễn Ngọc Duy","Khang","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"f3c573a1-85b2-4be9-a827-f1965d417649","121800885","Huỳnh Hữu","Lộc","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"f3acfc17-1850-4e8d-8054-2a4cca59b9ac","121800030","Nguyễn Minh","Hiếu","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"f388c6c2-7c71-4992-a762-b293b6af4c50","121800206","Tôn Vũ","Luân","male",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"f3724585-7055-47f7-8a22-84174f2d6583","131900399","Nguyễn Thị Mai","Linh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"f3709197-6412-494a-93e9-5cd2575575bc","151801549","Trương Gia","Khang","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"f313c37f-eb97-48ca-b24f-458d377dee22","141801484","Nguyễn Thị Thu","Thảo","female",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"f2f883ca-1b53-485b-8c69-cabdf3b12280","151801322","Phạm Phú","Thìn","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"f2c83b56-e4fb-42a2-8fa1-f693d64b618a","151901542","Mai Tấn","Phát","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"f2bae197-f517-4c07-9517-eb6f43a8efde","151800269","Lâm Nguyễn Thanh","Chương","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"f2950972-8e19-4e29-830c-261afe60c7bd","151900676","Nguyễn Thị Hồng","Vân","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"f2877fc9-4c1d-4083-a73b-60379b087bf7","141801402","Trịnh Anh","Tú","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"f279d01a-1037-4257-88c4-d8ea5bcfa5d5","121801174","Nguyễn Phát","Đạt","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"f23121e1-f70b-46ac-9b9a-7e55f6447751","151900831","Nguyễn Ngọc Bảo","Hân","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"f2109860-9094-4370-927f-1dbf2baa341b","121801217","Lý Văn","Khải","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"f1f414a4-4625-43b7-91d0-d9892e98058f","141801708","Nguyễn Tấn","Lợi","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"f1a966eb-5fc9-4b67-81bc-b45d7aca66c0","121800574","Nguyễn Bùi Minh","Trí","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"f157ab2b-74b7-4b71-8839-e47241cdd32e","141800563","Nguyễn Bá","Phương","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"f128af08-d119-4228-8ed8-f8afb007b519","151901629","Ngô Thị Thu","Hằng","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"f1207c03-ab85-4518-bfa0-13862d1494a3","151901401","Đỗ Thị Thu","Thủy","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"f091a45b-7ffb-4560-adc3-144910090983","151901619","Hồ Thị Minh","Huyền","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"f00c7ebc-7cbe-4004-ba73-8b986a75f26a","151800511","Lê Duy","Nam","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"ef8fd15b-0c60-4a0c-9c1b-6fa1bcba1b7b","131901304","Nguyễn Thị Tuyết","Nhung","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"ef6a58e1-9f87-4a5b-b7f6-491324827034","151901016","Ngô Minh","Phúc","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"ef5b28fa-d36c-4a0d-861e-351e202aa6af","121800456","Nguyễn Hữu","Hoàng","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"ef345b98-2f7d-4353-acca-974214f16616","151802020","Vũ Hoàng","Thiên","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"ef2b3f87-d484-45ae-818b-25e776b98954","141801441","Nguyễn Mai Đăng","Trình","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"eeeabb32-f713-4972-916d-6b6906ba3159","121801271","Phạm Trọng Thái","Bảo","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"eed25463-e312-470f-98e4-f26bdb430f31","151800760","Ngô Xuân","Nam","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"ee80beb4-1ea6-42f0-9f6a-30bb291f216f","141801416","Dương Vũ","Long","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"ee707626-d450-41a3-b4d0-af6c83f21ee0","141800046","Nguyễn Thanh","Tâm","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"ee014121-d2f5-41ba-8976-4a7660d7c9f7","141801360","Mai Tuấn","Vũ","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"edd710be-a346-42e4-b7da-e87d0fe9ad4f","141800111","Nguyễn Đình","Luật","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"edd34598-13dc-4eac-a078-311636157d91","151800825","Phan Khắc Minh","Đức","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"ed9952d7-5318-496a-8cf0-43bf4b13c284","131901272","Trịnh Trần Ngọc","Minh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"ed548e19-545f-492f-bf44-f20db75d5de2","141800597","Mai Nguyễn Diễm","Hồng","female",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"ed4ca528-4e18-4516-be27-14e9ab043e3a","141801175","Huỳnh Thanh","Khoa","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"ed1b992c-2c5d-41a3-88c8-26e3ce2874eb","151900026","Bùi Thị Lan","Phương","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"ecccb67e-9c21-4681-aaec-d165077ac3db","131901167","Đoàn Ngọc","Lành","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"ecbed971-545b-4593-861c-1442f0c7ce70","151801575","Lê Minh","Tuấn","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"ec4c4c51-5ea8-4899-ac3f-e2749f10d313","151800962","Nguyễn Tuấn","Đạt","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"ebfdaf72-d55b-46e9-9307-27630966b92a","141801458","Lềnh Hấm","Long","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"ebadbb9e-b682-4d26-addd-eca36f79c786","141800177","Lê Huỳnh","Khang","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"eb6e9cdf-d60f-4740-91fe-2e56d1cfd4e4","131900376","Lê Thị Thanh","Thảo","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"eb1fe0cf-09ed-4cc4-afb4-95df8a7bbaee","121800684","Đinh Quốc","Khải","male",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"eac2a095-72a3-4cc4-8d2a-c730f37969ca","151801593","Nguyễn Văn","Thành","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"eac1fa42-1de6-4b92-805f-4baaa77718e1","151800747","Mầu Tiến","Quân","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"ea9c942a-b173-41d6-b95e-d9cbb2637567","151800259","Nguyễn Thế","Ngọc","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"ea58593b-c6c7-4e86-9b2a-dbc4da0bf9eb","121801891","Đinh Thanh","Hòan","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"ea55eea7-d33b-40ce-81aa-711b6136e8bd","141800131","Nguyễn Hoàng","Long","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"ea1dcc9e-4a1e-40b2-83a7-3eac1f09a25b","141800178","Trần Nguyên","Hãn","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"e9f7c178-7191-4ea1-bde9-58466f753ee1","151800995","Nguyễn Hồng","Phúc","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"e9c05cac-6a8c-4f67-9e8f-a56bc64c504d","151900361","Phạm Công","Hải","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"e93cfb97-01ff-4d05-ba2e-fbaf71acffe2","151900660","Trần Anh","Thầu","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"e8d598f1-2c07-4c59-8db1-6d8f993d853a","121800742","Nguyễn Hải","Thủy","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"e8d4742c-e4ee-428b-bfdf-4b83e7e948af","151801150","Nguyễn Trần Quý","Định","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"e8ccb73e-465c-4248-8c5d-9d5c05be8201","151901443","Nguyễn Thị Hương","Trang","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"e8a56e88-7926-41ce-8947-11b90763a0df","121801347","Hoàng Vũ","Quân","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"e856bc83-44b5-4b5e-acba-3f32964d6b68","151901494","Trần Tâm","Nhi","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"e84e8ed4-6d7b-4ae5-ac36-2ce6f10ad9a8","121802020","Vũ Hoàng","Thiên","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"e838ad77-9c86-4d4b-9445-94b76aa99916","151801961","Nguyễn Đức","Thuận","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"e7d51796-226a-40bc-a169-4cbcc564b54d","151900125","Ngô Kiều Tố","Trinh","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"e7d31e76-424a-439e-b16f-f662d22e1136","151801021","Nguyễn Ngọc","Đức","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"e7bcf0b2-7e98-4475-8254-8d5c0a69c2e8","121800103","Trần Duy","Tường","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"e784b196-7e95-4180-8b56-039cd8e3c106","151800537","Trần Hữu","Phát","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"e76e5467-aa73-4674-a3a1-3d93a8d8de0b","121800658","Nguyễn Tăng Thúy","Hiền","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"e6d3e34e-6c07-402a-9087-a07f654e1160","151900547","Nguyễn Gia","Huy","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"e6aded9f-b1ec-4d0f-9daf-c7d8cbab76e8","151901715","Nguyễn Hoàng Cao","Nguyên","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"e678e97e-acc4-4502-b318-dae36c1b977d","121800032","Lê Phi","Trường","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"e55f33cd-129b-4fec-af95-e5f313a6a0b6","141801476","Trịnh Thị Thảo","Vy","female",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"e4e66189-eb17-46ec-aacd-dc85960eb333","121801707","Trương Trí","Nhân","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"e4ab02b6-0f1f-45a0-8d57-232f4f6d3ac9","151901460","Đỗ Trần Đông","Nghi","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"e4700452-ae9e-4ba0-ba26-d9848d4e8066","151800941","Chử Đức Huỳnh","Long","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"e4320d5b-5151-41cd-a833-3a12d67417df","121801828","Phạm Văn","Hiệp","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"e3ec5233-dba4-41be-9e93-63226dad9c74","151900409","Thân Minh","Quang","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"e3ad4658-741a-4052-a53e-05b0d0bb7ba8","121801583","Ngô Minh","Khương","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"e352b9f6-4788-4d72-b304-235e759abb81","141800490","Nguyễn Tiến","Thành","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"e320667e-c0e5-4183-a009-f9f49aacd42a","141801695","Nguyễn Hào","Quang","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"e30755c4-f9cf-465e-859b-ebded138b854","151901407","Nguyễn Ngọc Bích","Thu","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"e3069fd8-d4a6-4bbe-942a-6a29cc6c3fa2","151801079","Nguyễn Trung","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"e2bd81b7-9789-408b-92ca-1259b485df42","131900510","Huỳnh Cao Phương","Nhi","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"e29a8b38-43bc-40ec-95ea-19b94deb60fc","121801202","Trịnh Anh","Tú","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"e2990649-49bb-4af7-891e-7ae8f5799925","131900594","Lê Ngọc","Linh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"e228bf03-30ec-4183-b67b-d7c7ac8242ec","121800287","Bùi Quốc","Thái","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"e1fd7978-6c39-4e6a-97f8-966440c44860","151900762","Trần Nguyễn Ngọc","Thuận","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"e1cebd9e-a2f8-44c2-a65c-8ff8b23697e1","131900540","Đa Thị Ái","Mỹ","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"e1cbe570-b74e-4e76-910e-18d6733bcb17","151801830","Doãn Văn","Long","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"e1c2c2b8-7408-41c3-a75d-fb050ca0e61e","151800234","Lê Mỹ","Uyên","female",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"e167021d-7c0d-41cd-a7f3-3dfd9520c006","121800581","Trần Ngô Hoàng","Vũ","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"e129e6f6-7acc-4b60-86bb-4430c7978174","131901177","Nguyễn Thị","Hương","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"e0e1ac21-a423-43c2-9f64-f509525cb7c8","151901817","Nguyễn Bùi Uyên","Du","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"e0d753d5-fa6e-4c09-a062-b994e515a352","151802087","Nguyễn Hồng","Hải","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"e0a74357-4a55-4510-ae72-622b279ce2e6","121800374","Huỳnh Phan Kim","Quí","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"e0a38b3e-84d6-4aa8-9cbf-41a0f6b4c6a7","151800515","Phạm Hoàng Thảo","Nhi","female",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"e07759b7-1862-48d7-a3af-ffe8ceea987e","151901709","Đỗ Thị Kim","Ngân","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"e067fe8d-704c-4808-a9dc-abd3927cf404","121801818","Lê Trọng","Phúc","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"e054b38a-cff7-4c19-b30f-63e8fec855e8","121800745","Phan Lê Li","Na","female",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"e047d075-7875-4484-8cd2-fc31a7d191a9","151800050","Trương Quốc","Khánh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"e03654d6-1d99-4a60-9a68-93fa8398d6c5","141800739","Lê Hoàng Sơn","Thảo","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"e000e84a-cea7-4533-b512-d9ead5512726","151801032","Võ Quốc","Khánh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"dfa889ec-27e1-4b35-a558-8f63d7dbf957","151900124","Nguyễn Thị","Duyên","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"df1c55ee-9280-4a31-8cf8-81c022cab8ae","151901049","Đặng Thị Ngọc","Huyền","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"deea414b-00b3-4e06-85bd-afc3de79eeb0","151900188","Bùi Tuấn","Minh","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"dec806dc-9c94-41a2-a28b-86fc7dd02b7c","151901686","Trần Nguyễn Ngọc","Oanh","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"de5a20dc-dd0b-4684-8e36-1548fd585037","131901248","Đặng Dương Phương","Thảo","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"de487d2d-81d0-402b-9c0d-cb66266a05e5","121801735","Bùi Ngọc","Quang","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"de3acfc1-2a6a-49a3-83d0-abeba8ec1bf7","151900694","Chu Thị Mai","Lan","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"de2500ad-d224-4aba-b1fe-7c1e6e710f38","151900034","Vũ Ngọc Kim","Ngân","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"de0de371-1d4e-43f9-ab6f-3e9a6a6f914f","141800654","Huỳnh Văn","Lộc","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"de0ddae9-577f-42af-90f8-77e631de5b72","121800484","Trần Lê Yến","Nhi","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"ddc1522f-2e2a-4ba0-94d3-e5a14e10d750","121801253","Nguyễn Minh","Tuyến","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"dd6e6453-24c8-4593-a76d-d98cb4f86974","121800747","Mầu Tiến","Quân","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"dd594173-1995-4118-b49c-0bf7bccb9cdc","151901813","Nguyễn Xuân","Liên","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"dd410e39-bdd7-4eef-a6f0-b1c48d8d989c","151901410","Lê Gia","An","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"dce9ea69-7394-436c-a4cb-8d85c3378510","121800048","Nguyễn Ngọc Tố","Nga","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"dc498532-a343-4921-8786-2c3f8629e035","141800676","Nguyễn Thành","Đạt","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"dc1dbf97-9c3f-4f16-a100-3abb1b4d423d","121801793","Huỳnh Sơn","Hải","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"daaa223a-d1a7-4f6e-acdd-e76045c6c01d","151900878","Lê Thị Mỹ","Luân","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"da59b8ec-0c13-4645-8f4a-05737555ac7a","151900393","Nguyễn Thị Quỳnh","Ly","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"da16f367-2cef-4172-b8f4-9dfbb78cbc8a","151901713","Vũ Thị Thanh","Thanh","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"d9fc428c-5d60-4e21-b19b-7cd8ddb439fb","151901325","Trần Thị","Huyền","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"d9ef0209-564b-4de6-8d0f-b6a3db084dc7","121801550","Lại Tuấn","Trí","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d9e26597-6b2a-4007-8270-2468d04638ec","151901839","Nguyễn Hoàng","Thanh","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"d9db8f4e-a69c-4f04-9511-e8da13b55536","141801079","Nguyễn Trung","Hiếu","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"d98359c4-d9b1-4d25-b8d4-d553443ea99f","151800660","Trịnh Hồ","Thăng","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"d96603ba-a0c4-4ad5-b60c-86ad07289def","141800719","Nguyễn Quốc","Thịnh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"d961f489-ae05-4dc4-8aea-8598e04d147b","151801657","Lê Hữu","Nam","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d9035747-3d0f-46e3-8a9c-8c9c4b876f86","151901227","Trần Bích","Ngọc","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"d8fa0355-c37e-4bda-aedb-a068ab082ffc","141800760","Ngô Xuân","Nam","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"d8f9b8d1-21e3-433a-bb96-200c2439e96f","121801322","Phạm Phú","Thìn","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"d8c01c76-d2fd-4e23-9afd-37bff4ea7e75","151901316","Trần Yến","Nhi","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"d86143c1-197b-4fac-ad62-dd2e9b8304be","151901439","Nguyễn Thị Thủy","Tiên","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"d7c1b495-4ec1-4e9b-b3bc-26cfc506b8a2","141801378","Phạm Huỳnh","Đức","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"d77c4cc6-7d2c-4b35-a0b6-32099273b184","141800005","Khuất Vũ Long","Nhân","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"d75c1454-5f49-49ac-8bd3-a5531163025a","141800885","Huỳnh Hữu","Lộc","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"d748e43c-4603-4886-a7b6-00e367f45611","151801561","Trần Thế","Minh","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d6cdf332-b1db-49c5-b97b-4a7f052081cb","151900196","Đặng Thị Hồng","Dung","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"d664008b-7d19-4c41-a965-3d5db02a072d","121801349","Phạm Nguyễn Linh","Nhi","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"d651e5fa-1b35-4363-9b89-90a9bf96bcfc","151901799","Phạm Thị Kim","Duyên","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"d64cfb8f-be70-4e54-921a-db522b88e93d","121801536","Nguyễn Văn","Nghĩa","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d64c1272-f41f-4729-9b33-00529b1ffd12","121800190","Nguyễn Võ Bích","Trâm","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"d64841c8-b955-43e7-b971-c88c0e3b2143","151901009","Đặng Thị","Ánh","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"d63220a9-78bc-489a-b7c1-d3033a77fc89","151901189","Nguyễn Phương","Thảo","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"d57963fd-ef4b-420a-bfee-aff155bf604d","121800535","Nguyễn Vân An","Bình","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"d56183cf-c0a2-4266-92d6-107419ccda0c","151901487","Nguyễn Trung","Hiếu","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"d5401470-d14b-4e4e-a1e3-cda561af2d78","151900464","Võ Nguyễn Phương","Quỳnh","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"d4ce5382-e38b-4673-a0be-5aaed9be0157","151801581","Phan Vĩnh","Linh","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d4c8db8f-8fdc-4cc8-a42d-b849d72fd50e","121800115","Bùi Xuân","Phong","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"d465315e-0a77-49e0-8811-cd5fc10b4464","151900645","Trần Thị Quỳnh","Như","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"d4320d5b-5508-49d2-bdf4-c5e29c89b02f","151900406","Nguyễn Phương","Nhi","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"d3e0af0e-f3ac-4873-a0b3-b773637073f7","151901354","Đỗ Thành","Phú","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"d37215d8-c64b-4928-a5aa-b05dfb7d0e7e","131901467","Trương Gia","Hưng","male",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"d3362546-67bc-4235-a7bc-c27c1a2d372f","121802018","Nông Đức","Thiện","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"d2f940de-83fd-4cd3-911c-528d194d9e40","131900774","Nguyễn Đoàn Quang","Huy","male",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"d2f827f1-8be9-416d-9930-a24cb474f910","121801639","Trần Minh","Tiến","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d2f18130-ef21-45f7-b50f-8833b6a7a28f","151801773","Đặng Kiếm","Hùng","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"d2ad9097-3df1-4fe0-99a6-745528f4f79d","121800659","Lý Nhân","Duy","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"d27dbe54-6b13-4ec1-864f-b383d63db709","121801584","Nguyễn Thị Thu","Thảo","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d236e5fc-7237-472a-bab4-756e98e0f194","121800792","Nguyễn Hoàng Quốc","Khanh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"d218bf05-ea4e-4918-9861-f604a9f848aa","121800303","Đặng Thị Yến","Thanh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"d20ace6f-0934-438b-8e0e-6df7488f72c9","151900070","Bùi Ngọc","Thanh","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"d19f17fb-e15f-4a1f-ab04-890cd93a3006","151900785","Nguyễn Thị Ngọc","Anh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"d135a3a1-0d7d-4847-8a26-8e120b0931f7","141800308","Phạm Quốc","Đại","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"d0e43215-34dc-435d-a392-2f64e9ab64a1","121802049","Cao Thị Mỹ","Trinh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"d0aa706d-fb31-4fd4-b065-3f8af1504af8","141800487","Dương Văn","Thịnh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"d0a7b70c-ff52-4a34-bfaf-a6447ee13868","151801557","Phạm Minh","Trung","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d09621fc-f086-4225-9330-44c28183887d","151901174","Thái Hồng","Đức","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"d0267985-a1d6-4739-8047-522dc1a39641","121801618","Cao Hải","Long","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"d00674c4-1065-46b0-82fe-80efccda6503","141800507","Lê Văn","Lợi","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"cfe2c69d-27f9-44d6-84fc-2923c781280f","131900378","Lê Thị Diễm","Hồng","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"cfd26bb9-0764-4f10-ac5b-6d9976e6f777","121802130","Đinh Công","Thi","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"cfad666d-babf-438d-b35e-ecfeaa4289dd","121801972","Nguyễn Chí","Lâm","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"cf9ee64e-5614-45f6-a85d-a953d4fab561","121802087","Nguyễn Hồng","Hải","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"cf74a386-8374-4e4e-8b39-fa1e7a2d7d8d","121801970","Trần Đại","Học","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"cf025f82-e13b-4f4a-bf03-8dea42c29841","121800608","Vũ Hoàng Quốc","Tiến","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"ce3bad8d-fc66-41f2-9448-98a290f1e7f2","121801257","Phạm Minh","Trung","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"cdf97a0b-5ee5-4fef-abf5-4d0c0563a865","141802061","Lê Vũ Ngọc","Kha","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"cd7c4c6b-9131-444e-8471-768981cb27da","151801891","Đinh Thanh","Hòan","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"cd396b00-54ea-49b3-b998-bb5973d50512","151901707","Trần Ngọc Tường","Vy","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"cd235b92-73c0-42a2-967d-30f7d87dd4b1","141801102","Nguyễn Đức Minh","Hiếu","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"cd21e33b-c4dd-4c8d-bb40-067a00b8ce40","151800167","Bùi Lê Tuấn","Anh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"ccfa7f39-fc10-4539-b117-67a6682ee94a","121801201","Trần Đức","Nam","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"ccf92d67-a620-4e4e-a610-1828c7243554","121801541","Nguyễn Mai Đăng","Trình","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"cc8bcac6-3904-4cd3-a72f-7a9a6a78f761","131901738","Hà Thị Kiều","Duyên","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"cc48834a-1c09-4e20-b144-e4431e5600dd","151800659","Lý Nhân","Duy","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"cc3670f0-c392-413d-bd72-a08189313927","121801384","Nguyễn Thị Minh","Ngọc","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"cc0413c5-cc24-49f2-a0ad-f94379fb5fd7","151801910","Võ Đại","Long","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"cbba434f-11ea-4dc6-8fad-843c030d1232","151900941","Mã Thành","Đủ","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"cb82231a-0b7c-417d-a954-a1ed507b2540","151802103","Đỗ Văn","Hà","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"cb736eb7-9e75-41f4-8f86-089b4a397623","141800220","Trần Thành","Tâm","female",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"cad80546-8c41-4770-a4f8-f1a40ea6bd31","151801195","Nguyễn Bình","An","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"cab41188-8f5f-42eb-acda-1f55a6323efc","151801505","Nguyễn Minh","Hùng","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"ca7e3950-a166-4bbe-8e02-a21661cfe46b","141800466","Huỳnh Khánh","Huy","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"c9c8ea3b-15dd-481c-b1e2-8fe790f105e3","121802112","Lê Thị Thanh","Ngân","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"c89f0f82-db94-4e37-a1cb-91534a7cf3c5","121801120","Nguyễn Trần Quý","Định","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"c7c89f85-1c05-4d49-9ee0-c38fa01eaa36","131901470","Võ Thị Hoài","Thương","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"c7bb76ac-5bac-40c9-a283-4a182fc3f75b","151800574","Nguyễn Bùi Minh","Trí","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"c7b65827-1c70-493f-9e10-23a8e8e5a38f","151901855","Hoàng Đức","Quyền","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"c7912a8a-cb19-450e-84c9-64b4bca90431","141801461","Trần Thế","Minh","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"c774aba2-8c3e-47a2-a2d7-360b95192a53","121800329","Đoàn Ngọc","Thanh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"c762626d-aff2-45a7-b6a7-4a03eb65b3e9","131901262","Bùi Thị Minh","Châu","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"c70ff5a5-ef81-4ec2-be48-6d29ecd65641","121801512","Trần Thị Thanh","Huyền","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"c6fc5ba6-6a78-4d8c-baaf-32dc75c37a94","151901310","Ừng Vĩnh","Quý","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"c6b84630-8189-41fb-9712-01a0ba9871c9","151800507","Lê Văn","Lợi","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"c6a9d058-f595-4e85-aa56-eb62a7d3d12c","131701186","Nguyễn Thiên","Phước","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"c699be53-723a-4b13-b13f-151d3384ead9","141800259","Nguyễn Thế","Ngọc","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"c60ee869-50e0-485a-8e2f-43c027ca9b6d","141801483","Ngô Minh","Khương","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"c52d11d1-7aeb-47ae-afb4-9f8f392f95b2","121801577","Đỗ Quốc","Việt","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"c51a53c7-00fa-4e7b-a068-a7395084f5de","121802137","Phounpakone","Bingkeo","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"c45660ec-b536-4ec6-acfa-759c94a5705e","151800663","Nguyễn Minh","Nghĩa","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"c43c1786-b6a6-4cf0-8314-4ad405e2a4df","151900086","Trương Minh","Nguyên","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"c39746c0-3045-4eaa-8142-3bb914318c7a","131901075","Bùi Quang","Diện","male",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"c3858296-98a2-4dc6-a871-6b6a478a36df","151900888","Quách Gia","Bảo","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"c379ffce-b347-4429-aa28-1752787d27f2","131901373","Nguyễn Quốc","Dũng","male",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"c375bcbf-e171-4d4f-add2-d0c1199dbd72","141801451","Đoàn Nguyễn Anh","Tuấn","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"c3599491-7862-49b9-af33-8dab228fec9f","151900067","Nguyễn Chí","Bảo","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"c3161ac5-fea2-4303-b982-51e14679a2fe","141800747","Mầu Tiến","Quân","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"c31165b1-2e8b-4f83-a807-2c065d01315e","151901307","Phạm Hoàng Gia","Bảo","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"c29f54e3-b592-485b-a3ba-e2ec2f0fb7a1","121801859","Lê Thị Hải","Yến","female",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"c2903f7d-cc8a-4866-9ce2-e79e445cb6d5","151901349","Nguyễn Ngọc Công","Danh","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"c289649c-fa8f-4eb8-9f7a-ee0a4ce6cd39","141801958","Huỳnh Gia","Huy","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"c25fc669-b9de-4ecd-9eb6-ca3ff14df852","151801516","Dương Vũ","Long","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"c23adcf8-d110-42f1-8f75-4f79677fb86e","151900177","Trần Trúc","Liên","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"c2297c9e-05d0-4edc-900c-004405f097d9","121801844","Trần Minh","Nhật","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"c15773c4-d155-4aa9-a31e-745e1ba04302","141801406","Trần Vũ Hùng","Tráng","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"c1554350-0cdc-4524-8fa8-90f3eac6185b","141802137","Phounpakone","Bingkeo","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"c14fd7db-904b-405f-80af-7924e88acf78","131901386","Nguyễn Thị Phương","Linh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"c13b261b-1b2a-4f9d-b75d-8c84ab4d1145","151900871","Võ Thị Hồng","Ân","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"c11c9b73-cf15-4ad8-8715-9bec08f21890","151801618","Cao Hải","Long","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"c0e8d29a-5a54-41bb-b876-59094cedea37","151900355","Nguyễn Hoàng Thiên","Kim","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"c0db23a7-4d2f-4894-b367-c0f8398e942c","151900017","Đặng Thị","Tuyết","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"c0da59cd-77ab-4e2c-b1f5-ef33e5f69fbc","141801417","Lý Văn","Khải","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"c0d465cc-7264-4c0a-a8e1-b75b265a8b65","121801276","Trịnh Thị Thảo","Vy","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"c0903c84-ab52-4423-a695-f511da0811b7","151800046","Nguyễn Thanh","Tâm","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"c064a387-c7d5-4206-957e-4f53582c2750","141800962","Nguyễn Tuấn","Đạt","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"c00e863b-4899-4c8b-baae-0700c8eb3131","131900505","Hoàng Thị Quỳnh","Mai","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"c00be883-1fc3-45cf-983e-c0ddf87d4e3a","141801814","Đỗ Quang","Linh","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"bfb66112-3188-4a71-9926-9cddee234205","151900792","Nguyễn Thị Thảo","Ngọc","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"bfa5765f-fff8-49d9-aa9a-0a202c2b3d4a","151901170","Nguyễn Ngọc Kim","Khuyên","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"bf036dfc-1fda-42a1-8bca-93422ea6a023","121801261","Trần Thế","Minh","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"befe9a97-3b45-45eb-84be-58d2330690c7","121801832","Trần Công","Hiếu","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"bedf12ce-08b4-4d11-9d1c-49e6c173aee3","141802102","Trịnh Ngọc","Dũng","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"bece8dba-80d8-4da7-a48f-2cc5c49e439e","141801428","Huỳnh Thị Thanh","Tâm","female",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"bec51fc5-f176-473a-9f46-7becc07524a0","121801240","Phan Huỳnh","Phúc","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"be99a6b0-d279-4171-a5d5-ce996ff9e14a","141800351","Nguyễn Ngọc Duy","Khang","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"be7d4a06-329d-4b31-a9f1-9f49dc332d25","151801655","Nguyễn Tiến","Anh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"be216aad-da4e-4d9d-9f0e-d2226b372357","141801464","Nguyễn Đức","Huy","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"be1260b6-1b73-442f-956f-98f19f72634c","151900942","Nguyễn Duy","Trường","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"bd7a380e-9725-4dd7-ab6c-623e379788ae","141800346","Lương Minh","Phúc","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"bd6f9a6f-18ac-4d4a-afc8-fdc70dc8c445","141801916","Nguyễn Tiến","Đạt","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"bd6e0b24-30a6-4b93-8aca-633e6448c922","121800177","Lê Huỳnh","Khang","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"bd4f5c2c-2a6a-4f44-baea-f7cbb6ac1fe0","151801344","Vũ Hoàng","Việt","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"bd07653f-56c2-4abb-9c11-c9f60ce80c7e","151801703","Huỳnh Tuấn","Phong","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"bcfec485-a7cf-408c-8f5c-439d6fe8c3d0","141801431","Nguyễn Thị Thùy","Linh","female",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"bc5c5d78-68cb-4413-8f6c-2c928e82e751","131901473","Trần Phương","Linh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"bc04d825-65dc-4533-bd18-0013fb896b74","121800674","Lê Hoàng","Sang","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"bbe8d726-fd53-4e43-99a0-d30a80d2c11f","121800512","Phạm Hoàng Thảo","Nhi","female",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"bbb2db9b-47bd-4c83-9c06-b5837bee0292","131901326","Phạm Thị Lan","Anh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"bb67a477-0c1d-4a85-ab57-9c68713883fb","131901682","Trần Thanh Bảo","Vy","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"bb36894b-5c55-41b2-871f-4b1a2e847739","121801278","Hoàng Thị Thu","Trang","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"bb2f66dd-3afc-4c2a-8167-19c176499641","151900365","Nguyễn Ngọc Bảo","Trân","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"bb03e9da-11ee-4f65-918a-f86fce4d14ba","141801844","Trần Minh","Nhật","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"baf1a510-7f7f-42eb-8af6-eac4af889c87","151901358","Đỗ Tấn","Lộc","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"ba9a3492-b39c-431f-9487-1d26daa53cdd","151901221","Huỳnh Thị Ngọc","Thắm","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"ba4336e6-0f57-493a-b9f5-bcd3f1ddf8c9","151901001","Nguyễn Đỗ Như","Phương","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"ba182371-6411-4602-bf16-e117d49d7ee6","141800698","Lê Anh","Tuấn","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"ba14696e-704f-4223-be59-6b27dd0298ff","121800059","Phạm Hoàng","Long","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"b99f43a4-d081-45d6-b294-10400323f163","151801102","Nguyễn Đức Minh","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"b97c184a-90b7-4d05-b202-f124b29d63cd","151900744","Nguyễn Thanh","Phúc","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"b9079481-1710-4d67-b09b-faf6b28a28a3","151801888","Phan Lê Thanh","Trung","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"b9038e40-d67f-406d-839d-61b52cbd3d36","121801506","Trần Vũ Hùng","Tráng","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"b8dd56c6-0022-44f2-a089-3d2f77075b5c","141800649","Tô Hồng","Phong","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"b8bf1c1a-cf2e-435e-ad0f-94ba74b6afb6","142000056","Nguyễn Bùi","An","male",NULL,"241d77e2-0fe1-4554-a666-f6e8133c9dc7","studying",2018,NULL
+"b8a27005-be57-45e8-97f1-3438d944fdd5","151901427","Phạm Phương","Uyên","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"b87e0eaa-98bd-4440-9eb7-89543cf78551","151800035","Lâm Tấn","Tài","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"b856bc24-bb00-42e2-987f-9579a053d68a","121801708","Nguyễn Tấn","Lợi","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"b7f7a867-e07f-4112-aaec-0704ecec3582","121800962","Nguyễn Tuấn","Đạt","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"b7d37887-a634-400f-acb5-7c97f2500162","151800859","Huỳnh Thế","Sang","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"b7b071e3-5ba8-4b42-b28a-8976a141276a","131900706","Trần Minh Phương","Linh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"b7ad3468-62d7-429a-8922-7dd0c0c5614d","151801958","Huỳnh Gia","Huy","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"b7aa8200-1dbb-4ae5-8e84-872aff304d6a","131901313","Trương Thị Mỹ","Duyên","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"b79181ba-2213-4a96-920d-5498f46f6966","141801830","Doãn Văn","Long","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"b759b75e-fde2-4c32-b521-c01a9911afc7","141800032","Lê Phi","Trường","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"b6064593-a930-4272-a3d3-a39b530df8e8","121801238","Hà Minh","Tuấn","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"b5f69d24-c50c-4014-9f0e-390bc21f5937","121800234","Lê Mỹ","Uyên","female",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"b56ff7f8-2b07-4b87-a784-7b53a461b237","151800834","Trần Văn Tiến","Anh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"b56324d3-939a-411e-9480-8b2e500bfd84","151800308","Phạm Quốc","Đại","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"b5600f30-2213-4292-a891-3aeb27793b39","131901206","Nguyễn Thanh","Vy","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"b536ea13-0d3b-4bb6-ab84-7911f458de6e","151901830","Nguyễn Thị Hồng","Tuyến","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"b4df4d94-a5c9-4f9e-adb8-d61baaf5f6ac","131900524","Đoàn Nguyễn Như Quỳnh","Mai","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"b4cd0d70-d98e-4258-9706-c95fe01d3461","151901165","Phạm Thị Mai","Trang","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"b489e5ec-d677-4a3e-adc9-5535955b1b26","151800187","Nguyễn Minh","Trí","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"b45bfbd0-e30f-4af8-a78e-ca08fad3258a","151801524","Loan Thanh","Hiếu","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"b41adacd-c19f-450f-8a6f-36648b92dbee","151901633","Châu Nguyên Thảo","Dân","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"b3e3252b-6a03-40a7-923f-8c1014c4a424","121801991","Lê Văn","Thảo","male",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"b341a7ae-5cd4-4d2c-99ba-2579cf1c3a39","151800597","Mai Nguyễn Diễm","Hồng","female",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"b2a8b65a-4b3a-4870-89e6-5a2559dac5f9","121800398","Nguyễn Quốc","Hiệp","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"b25fb622-ed50-4fcb-9335-7c39290bfb6b","121800112","Nguyễn Xuân","Thỉnh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"b20a5a6f-786b-49c4-bcda-86bec7e0e980","151800535","Nguyễn Vân An","Bình","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"b1e4ec42-cb6f-4b1d-ba49-4a8edba26d5d","141801825","Nguyễn Đức","Long","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"b1c62baf-078d-4b36-9378-87468a5b9020","151900155","Lê Hoàng","Phúc","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"b1bb488d-3ec7-4b1e-86e8-e304064442e8","151901312","Hoàng Thị Thúy","Mai","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"b1aa5df9-a331-49ec-b150-b482b8cf2f48","151901067","Trần Quang","Huy","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"b18c467d-6a6a-47b0-b7cb-db7d92c2e7d4","141800465","Đỗ Đặng Quang","Thịnh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"b1618322-2669-44bc-b655-27eaabcac8cf","141801433","Trương Ngọc","Vũ","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"b11eec11-8ef9-4d64-bdfc-4474454f7777","121800466","Huỳnh Khánh","Huy","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"b0ceda26-b7e8-4655-94da-b9c237c8a319","151900247","Ngô Thị Anh","Thư","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"b0a1039d-8c81-473c-99bd-5d1b31f51595","121801200","Lê Văn","Luân","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"b09e99f4-a0fa-4255-8620-c30f18084023","151800608","Vũ Hoàng Quốc","Tiến","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"afe4476b-9d6d-4b82-b6eb-cafce33f5b2e","141802136","Le Vann","Ngaing","female",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"afa36796-0071-4286-9ec4-90a4188f4e32","141800221","Lê Anh","Tuấn","male",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"af668e3c-d64d-47a0-84ec-c426aefc7bc5","151900738","Trần Thị Thúy","Phượng","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"af561445-31df-42f8-a6ac-bafd3a3d49f2","141800537","Trần Hữu","Phát","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"aeedd611-91f1-4dc3-a207-c6806eab3a78","151901651","Nguyễn Thị Thúy","Kiều","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"aee9bb94-90b3-447d-8d13-82ed3651252d","141801414","Nguyễn Thị","Nhung","female",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"ae73d6bd-77fc-48fc-a9b4-74aadc09717f","141802036","Trần Văn","Hưng","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"ae14349a-49f2-4232-9ace-a59f96dc5286","121800308","Phạm Quốc","Đại","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"ae066938-19c3-4b16-8397-2524fead07ae","151900618","Nguyễn Thị Thùy","Trang","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"ade43ffc-a2a7-4e00-b7d3-71d37389d20a","121800326","Nồng Quốc","Khánh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"add3e260-7be5-4ab7-9ac2-23bac0a614ba","121801697","Nguyễn","Huỳnh","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"adb7761e-10a0-482c-a13b-11994b359cca","121801224","Loan Thanh","Hiếu","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"ad89cb18-0ca5-48af-bbd1-942c1802944b","141801479","Nguyễn Hoàng Phương","Duy","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"ad81aeae-59c3-4436-93ad-54155cbdbcb8","151800879","Lưu Minh","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"ad7aa6ab-9f0c-46da-9661-5bdb2421fff0","151901420","Nguyễn Trung","Hiếu","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"ad27c329-9f82-4387-acb5-4f53afa0b140","141801938","Nguyễn Văn","Minh","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"acf3922f-2250-47c6-8707-599da7842bf6","121800649","Tô Hồng","Phong","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"accea208-743b-41cf-9da7-e37c9cbe1bb9","151901483","Lê Thị","Trang","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"ac322280-22f0-4d52-ad64-451905270b72","141801418","Thái Hoàng","An","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"ac0d6d9c-79c4-4aa6-9032-6dd6290c3e8b","121800796","Neáng Kim","Chi","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"ac0bdea5-51a9-4d67-9fe9-2b8685abc158","151900488","Trần Thị Yến","Vy","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"abdbd30c-1279-4143-a9c6-063a49876246","141802094","Đỗ Trịnh Hoàng","Nam","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"ab37adbd-a864-4aee-bd09-12bdb9f3e353","121800262","Nguyễn Hữu","Công","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"ab15f77b-52c9-4748-b4f2-b357f1f237a0","121800722","Trần Thị Thanh","Thảo","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"aaf9baa2-2b65-4a32-b7c1-e3f6bdb2f988","141800995","Nguyễn Hồng","Phúc","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"aaef6e0d-c905-4043-b307-6bf20709e374","121800859","Huỳnh Thế","Sang","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"aaeb680c-e461-4fcc-b6e2-ebfa7864dbdb","151900832","Võ Minh","Tuyết","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"aac067f0-4c39-4d8f-aa16-6497803bdd0c","151801538","Hà Minh","Tuấn","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"aa60a6f0-28c4-48df-a918-4eee7bfcb65a","141800593","Trần Hồng","Nhật","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"aa4f9572-4090-4cf1-9108-f8b3702bd89b","151800851","Bùi Hà Đại","Lĩnh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"a9dfb953-71d0-45a6-8e48-92091f9d206c","151800542","Quách Văn","Linh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"a9ab593d-2bd5-4a4c-879f-6979e00dc589","141800737","Trần Vũ Đăng","Khoa","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"a97b5311-31ce-4e8c-9bdb-cc10d00f5e08","141800292","Nguyễn Ánh","Dương","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"a9533e8e-7b50-45a0-af80-961b0241e9d2","151901300","Nguyễn Thanh","Minh","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"a8e3fd9f-ef63-4958-84b2-426c4afacf54","141801735","Bùi Ngọc","Quang","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"a8dd8e12-1fdf-4d44-9ea8-a74ee55ec20b","151901231","Trần Yến","Nhi","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"a8ca04a1-78bb-4c9f-ba54-82672336860e","141801374","Bùi Tá Hoàng","Sĩ","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"a8b041b5-309f-4cdb-8c35-f9fe0c7aa6fc","151800328","Trần Thanh","Huy","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"a89ec6c3-b872-42d3-90e6-295ac9645204","141801322","Phạm Phú","Thìn","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"a8624028-605b-40e6-9dc5-6191613e4e64","151800864","Lại Minh","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"a85cc541-1c1f-491f-b0c6-8f04aed181f8","151900098","Nguyễn Hồng Minh","Nhật","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"a850779b-d6da-4849-aa40-a991ca955192","151901440","Hoàng Việt","Anh","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"a833c77c-b227-40fe-a20a-0605ccb440f9","121800128","Nguyễn Yến","Vân","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"a81e4d25-d0bd-4b07-adab-1914844d2584","151901197","Phạm Lê Ánh","Nhi","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"a766facd-1019-4cb6-8d49-04f510e0770a","121800239","Lê Hoàng","Hải","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"a70d07c9-d03e-40b9-ac8f-ba42aa514888","141801910","Võ Đại","Long","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"a6fe360d-f4a2-49a3-b1f3-88ef62a3ac6e","151900497","Nguyễn Vũ Lan","Dung","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"a6f56a65-e3d7-4b8b-a154-19e9547004e9","121800834","Trần Văn Tiến","Anh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"a66cf712-707c-4fb3-b7cc-5c272bf6612a","151900544","Nguyễn Thị Bảo","Trang","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"a657ed6d-8bda-4c9d-83a8-4c1945ad8ba7","121800487","Dương Văn","Thịnh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"a5f18a1a-b943-43fb-ad9c-43e42b4cac5f","151900415","Hoàng Thanh","Thúy","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"a5e603b4-89fe-43c2-8eaf-ee93f9fae57d","151801972","Nguyễn Chí","Lâm","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"a5e470f6-67fc-431a-9f5a-bf8a3e3b3320","151800737","Trần Vũ Đăng","Khoa","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"a5dd0cac-5109-4f2d-a69d-3c88d68831ee","141801014","Phùng Sương","Kiệt","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"a5aed778-13dd-4f08-aa94-727d2017ecc6","121800292","Nguyễn Ánh","Dương","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"a58d87a5-db8a-4eb3-b852-cbd7a9491693","121800490","Nguyễn Tiến","Thành","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"a5518f6d-7218-4d3b-9604-83d9730a6b47","121801936","Vũ Nhật","Hà","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"a52c6d16-96db-4899-9562-d6f3eda5226f","151800652","Huỳnh Lý Gia","Thuận","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"a4f48e6f-79ce-4260-9973-e8bb18a35f4d","141801195","Nguyễn Bình","An","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"a4cdf949-0722-4303-b4a5-6017afdb5720","121801279","Nguyễn Hoàng Phương","Duy","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"a49633fe-9dd8-41ae-ae1b-8e28c499492c","141800456","Nguyễn Hữu","Hoàng","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"a48aaab0-a822-4c7b-a913-58a0d83f3831","151801515","Nguyễn Thị","Nhung","female",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"a43f8e29-6c18-4b38-b9ca-37e7b02f3da0","141800241","Nguyễn Bảo Ngọc","Thương","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"a4339371-1c6d-4a87-98ae-21e87493aa13","121801830","Doãn Văn","Long","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"a41348b1-ad6c-46f2-ba1b-7b581e3bebb1","151900368","Trần Thủy Hồng","Nhung","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"a3fce115-bb7f-4cf1-a979-b3fd4f5353fb","121801657","Lê Hữu","Nam","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"a3a7e470-d436-4ad1-8f0e-a7a59bf54928","121801812","Đỗ Quang","Linh","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"a38bdce4-f7fc-46a6-9e07-af0c8550ab69","121800720","Lý Diệp","Huỳnh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"a3449f2c-e7e7-4daf-9377-5fd34d495748","121802079","Lê Phạm Công","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"a2686e4d-eaf2-469a-8ee1-05da1f59fe1f","131900948","Trương Thị","Hà","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"a243dd00-875f-4e9e-86ce-6fc1fcc270b9","121801185","Quách Phú","Thành","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"a218c87b-ddc1-49c8-beb3-dada57472073","151901038","Lê Mỹ Hoài","Hảo","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"a1767da6-46d7-423c-9778-d76bf0fe1751","141801907","Lê Trọng","Kỳ","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"a1676465-1056-4bec-b434-458e68fc11d5","151801583","Ngô Minh","Khương","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"a15e4169-05b9-481d-bd99-dd7682500e7a","121800005","Khuất Vũ Long","Nhân","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"a14c28e7-f58b-4d7a-8180-5d28d3af9098","131900806","Nguyễn Thị Quỳnh","Như","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"a119169e-814d-4c2b-a5f4-b18103b4b545","121800035","Lâm Tấn","Tài","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"a0b0b25d-83d0-49da-aa8d-4e60f836f45f","121801581","Phan Vĩnh","Linh","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"a0a54efe-8cb1-47a1-85bf-f0cc2009fecb","121801231","Nguyễn Thị Thùy","Linh","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"a088f79e-f5c8-47e1-b45b-8d06c58feb70","141801707","Trương Trí","Nhân","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"a054adb7-e56e-41af-8441-4c542fd2ba53","121801662","Nguyễn Văn","Thủ","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"9fc3cb7a-4357-41fb-8314-a077da354ded","141801697","Nguyễn","Huỳnh","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"9e8703b9-55f7-4dfe-8b73-aefe06e26d01","141801891","Đinh Thanh","Hòan","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"9e610b1a-6630-4be4-822a-91853abe6b5a","141800608","Vũ Hoàng Quốc","Tiến","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"9e392d4e-0780-4def-8c5a-368359799164","151901092","Đỗ Hoàng","An","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"9e320176-0e55-4db4-8e80-4429b9b99ed2","121801695","Nguyễn Hào","Quang","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"9e0d0fb4-1e0a-4da3-9a11-15c5f2e31893","141800652","Huỳnh Lý Gia","Thuận","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"9e0ab96c-53b5-4e8b-b81d-bba10e11e759","141800050","Trương Quốc","Khánh","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"9e049ce6-1ca4-4055-9037-420e762e5968","141800181","Phạm Trí","Tâm","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"9e039b7a-d75c-4072-9414-4f3273278813","121801378","Phạm Huỳnh","Đức","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"9d3cb6ad-a30e-4ed1-addc-f94a32e35a43","151800398","Nguyễn Quốc","Hiệp","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"9ce42d6b-3720-4e38-ad18-082240445ffe","151801695","Nguyễn Hào","Quang","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"9cad68cc-6baa-4262-a5c1-70285b6290eb","151901042","Trần Nguyễn Phương","Vy","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"9c8e341a-1d9f-4248-be90-e909c95ff6ab","121801910","Võ Đại","Long","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"9c66a550-0e78-4016-a481-e75b4ef64067","141800319","Trương Văn","Việt","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"9b17c16b-a6e2-4b99-8584-54bb51ae46a1","151901513","Nguyễn Thục Phương","Trinh","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"9b1517e5-1b73-4674-9509-5c08facf19eb","151800005","Khuất Vũ Long","Nhân","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"9b129c8e-a72e-4b50-95be-1f4095825c43","131900142","Nguyễn Hoàng Hương","Duyên","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"9b06cba8-fcbe-42d1-95ae-fc303899746b","151901466","Nguyễn Thị Mai","Hoa","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"9a3f45f8-4350-4ae3-b3b2-6c2ad105cb71","141800326","Nồng Quốc","Khánh","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"9a0666e2-58e8-4991-a344-01aff75326e8","141800659","Lý Nhân","Duy","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"99987d59-5b45-4a01-b574-14d964b33917","151900609","Bùi Ngọc","Sơn","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"99876078-c81c-46eb-8f6a-7a6bbe9b7c23","121801698","Nguyễn Thị Mỹ","Phượng","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"99823e9f-cb8d-4006-a5fc-4baa2aa4bb26","131900557","Hà Thị Hồng","Nhung","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"993ff7cf-7770-408e-b285-4c5a4c6487ff","151900852","Nguyễn Linh","Nhi","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"98fae6c5-a5eb-486f-ba25-5644b8bb3712","131900966","Nguyễn Thụy Thủy","Tiên","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"98ab2b98-3707-4b45-b2ff-8101b86f7de3","151802093","Lê Sỹ","Nam","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"98721983-5403-4af7-8485-ac78aa9de30d","121800085","Trần Đức","Trọng","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"98549a06-9d35-4ad2-846d-ce149993ae3a","151801551","Đoàn Nguyễn Anh","Tuấn","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"98207d84-cf17-44f8-a64e-4ec64e5d15fb","121801907","Lê Trọng","Kỳ","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"97d73afc-ab1e-444b-b533-bc2b07101c83","151900740","Phạm Mai","Anh","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"97569620-0150-4a28-b8d6-f499b3b97dc6","151801587","Nguyễn Minh","Thái","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"973ce605-6520-40be-a354-00c0e2bb27aa","131900165","Trần Nguyễn Minh","Tâm","male",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"96f9ffa6-ece3-479a-b7d1-00ed598eb014","131900397","Phạm Thị Thu","Diệu","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"96e1f597-857a-4cb2-bbfe-b0f188681ae3","151900658","Lê Minh","Thư","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"96c42976-9a1a-40c0-9d65-625f4083e00e","141801405","Nguyễn Minh","Hùng","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"967eda02-1e1f-4417-87f7-0a4930462f2f","151800719","Nguyễn Quốc","Thịnh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"9622e387-f0ec-4ce2-b402-8377f2be72b6","151800241","Nguyễn Bảo Ngọc","Thương","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"96105e5a-300e-4b32-83d7-11be8898318d","131901198","Trần Minh","Hảo","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"95a6f4e2-7577-4c06-99e5-1c833772ed27","121800864","Lại Minh","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"94c392a5-15b3-4808-8f46-9a8b5ef8799a","141801645","Lê Quang","Phú","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"94a959b0-0b7f-403f-bab8-c81ff0d0157c","121800507","Lê Văn","Lợi","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"94767f41-f1d2-4a0c-b021-2e52248ebbdf","121801122","Võ Thanh Hải","Hoàng","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"946897ff-e810-49be-91b9-e9071b52c474","141800061","Phan Khắc Anh","Duy","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"9432cada-ae64-4c7a-b7d2-9a15238a1195","121800284","Nguyễn Thị Kim","Anh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"940ea80e-eecf-4a9d-8ba8-b396da09fbd2","121800317","Dương Quốc","Thịnh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"93fc0e93-0a6b-499c-80a6-44e9ff9b7d83","151900002","Lê Bùi Văn","Dũng","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"93fa244b-53ce-4dad-b3df-775e5162514c","151900952","Phạm Thị Hoàng","Vy","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"93f9e011-d2bf-407c-b8cc-f1b564702ba1","131900065","Nguyễn Như","Ý","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"93f0d0f8-9b1d-4073-b454-899667be3429","151901117","Dương Văn","Khôi","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"93ac0e3b-7cbd-4703-8564-61f80595c815","141801961","Nguyễn Đức","Thuận","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"93512416-1f17-4e48-a36d-d1f32d6ff00f","151900905","Mai Thị Thanh","Tâm","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"933b69f1-2a86-4a6c-b28d-8f35d113238e","151900330","Nguyễn Thảo","Như","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"932496d3-5835-42af-900d-1047a2bcc478","151900805","Trần Vũ Yến","Nhi","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"92b40e2c-cad5-49b0-9151-700e10351a40","121801035","Lý Hữu","Đức","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"923968e1-51f4-4cf9-8573-16dc78fcb9f7","151800326","Nồng Quốc","Khánh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"92151727-ccd6-476a-919a-a40362ab4a6d","121800042","Nguyễn Trọng Thanh","Danh","male",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"91fe097f-511b-4d50-b172-858e9b1fb000","141802103","Đỗ Văn","Hà","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"91ac2983-ca6a-4fe7-bac9-ea65a3ecf8cf","151901297","Đặng Nguyễn Tường","Vy","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"919e47d8-834c-4bad-9727-e647c3ed62ea","151801074","Trần Duy","Trường","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"9187b084-548e-4abe-8a25-b2f76f2a2564","121801612","Phạm Thanh","Tùng","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"9147e81d-9926-4ce6-a848-1e47697ee98f","141801481","Phan Vĩnh","Linh","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"913b5d07-2c9c-4204-bf52-020c18006e7a","151800239","Lê Hoàng","Hải","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"90b8b94c-2fcc-42bd-afb4-0dceee65db97","141801005","Đỗ Minh","Thắng","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"90835c1b-a262-418b-8395-3cc046a39463","151800287","Bùi Quốc","Thái","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"90636b25-5c06-41ee-83f9-0ecb7afc8ba8","151900543","Nguyễn Thị","Loan","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"904b3d38-cd85-49e1-b123-89ddcb11653a","151801818","Lê Trọng","Phúc","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"9011c073-db8d-4740-be2d-c9ef1e56a192","151901273","Phạm Gia","Đạt","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"900d50cf-b6b9-469e-a5c5-6abd1dda2603","121800489","Bùi Thùy Xuân","Vi","female",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"8fd97e69-cd35-421a-900b-7de749a88088","131900788","Đào Thị Thu","Hà","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"8f2594f4-de89-4225-84d4-e0061cb97706","141801140","Nguyễn Trần Quý","Định","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"8f24b65f-6d29-48ad-8f17-9f730b3f45b0","151900745","Bùi Quốc","Tuấn","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"8f18588a-9f57-4d3c-84f4-e89b71d8d59d","121800241","Nguyễn Bảo Ngọc","Thương","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"8ed56dea-c491-4ce7-a212-ac126936c036","151901171","Nguyễn Vân","Thùy","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"8e8597d9-7e12-4942-9a23-15807ad82cdc","151800563","Nguyễn Bá","Phương","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"8e605460-3e2f-4b1f-a91e-d0ebc928ed47","121801528","Huỳnh Thị Thanh","Tâm","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"8df59763-3f97-48a2-8c9b-cf8a90f47593","121800760","Ngô Xuân","Nam","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"8d91398b-6a22-4d43-a5a3-946e31af9dfa","151901416","Trang Lê Duy","Quang","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"8c8a75e4-374b-409a-8b38-83bb0b4a4884","121800798","Đặng Văn","Toàn","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"8c75212d-6424-48d4-81c3-c5e960bd8e7e","121801980","Bùi Trung","Kiên","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"8c28c857-f2be-4b8c-adb9-1eaeb25dc675","141800287","Bùi Quốc","Thái","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"8bd98565-799f-47fd-bd36-23dc70d04667","151901202","Bùi Việt","Mỹ","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"8bc824c8-2e09-4e4e-b84d-4786ffb16ada","151801781","Lê Quốc","Toàn","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"8b9c3f18-c3f7-4f3c-be52-915e17b79e2b","141801657","Lê Hữu","Nam","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"8b929c85-31ba-4d97-a9d8-9b74a2473d48","151900287","Trần Nguyễn Anh","Vy","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"8b7dc888-e05b-48cd-8b23-e5d3c5451723","141800030","Nguyễn Minh","Hiếu","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"8b422349-c9ed-4bc2-ab44-2dea09c2cb4e","151800262","Nguyễn Hữu","Công","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"8b34e1f8-d16b-406c-847a-0b94f80f79e5","151900474","Phạm Minh","Thư","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"8b113c1b-840b-48b1-8c22-43b3758dade8","121801158","Phạm Hoàng Tú","Anh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"8ab83569-5af0-4c61-9e67-6ae3d517ddf4","151900039","Phạm Dương Cẩm","Thu","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"8a7186cb-b41e-45c6-99f9-05c286b5f2d2","121800708","Đàm Minh","Khánh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"8a20449e-5a01-44e4-af2c-7543f76167d6","121801079","Nguyễn Trung","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"89c558f8-a27a-4170-9425-c719560f330b","141801828","Phạm Văn","Hiệp","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"899a42be-5b0a-4fce-b502-6f1772952855","151801936","Vũ Nhật","Hà","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"8955c680-f614-4736-b34d-3dce99b76c46","121801205","Nguyễn Minh","Hùng","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"88f3a84c-bb89-4998-ac63-4bde93976626","151800346","Lương Minh","Phúc","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"88e42638-3afe-431d-b01d-6393f2b34e40","141801379","Phùng Huỳnh Đăng","Khoa","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"88c3b6c5-f5d5-401d-b67c-1134e0fc65d0","121800563","Nguyễn Bá","Phương","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"886a4a75-495f-492a-89fd-962662b57380","121802036","Trần Văn","Hưng","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"8856edd5-26f8-466c-a28c-5e2d276cae9a","151801916","Nguyễn Tiến","Đạt","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"88257c82-4602-42b5-b4be-e6310ed97bd5","141800795","Phạm Phan","Phúc","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"8817d48f-3d8b-4c18-8a0d-ce66a917eb74","121801655","Nguyễn Tiến","Anh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"8801fd17-5e9e-400e-9f1b-1f4806e4f0fb","131901800","Huỳnh Thị Nhung","Gấm","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"87bac0ba-cfb9-4d96-b48f-dc37c4253975","141802060","Nguyễn Anh","Tài","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"879e3927-68cf-430c-ab33-b43101fc58a6","141800187","Nguyễn Minh","Trí","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"8784aa66-e526-43e8-aba0-879023c19dc3","121800319","Trương Văn","Việt","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"86caaddd-612c-48c1-b5c5-abfedb636274","151900083","Nguyễn Ngọc","Tuấn","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"86c634b2-54ab-4a6c-9387-234e7354a9fb","151800061","Phan Khắc Anh","Duy","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"86bd7d9c-15a1-4f26-b7af-945a2edbf270","151901493","Đỗ Ý","Nhi","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"864e3fb8-f04f-4a87-82be-dd2441df52c9","131901334","Vũ Thị Phương","Anh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"864b0647-0b61-4fc9-ae5d-9df86907697b","141801453","Nguyễn Minh","Tuyến","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"85cec770-75d4-4a90-ad02-92c6aa77477c","131900556","Tống Thị Kiều","Loan","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"85a716ea-5e03-4347-9efa-45ba69b8ba83","151901835","Lưu Thị Minh","Nguyệt","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"856b67e1-26ee-49e0-b7c5-6e44c4329909","121800542","Quách Văn","Linh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"853e8456-c088-402e-8f71-8a4f38e6e001","151801152","Võ Thanh Hải","Hoàng","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"84ed1fba-2256-4211-8a3b-6235b83fb500","141801859","Lê Thị Hải","Yến","female",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"8499a13c-c9b6-44b4-90c7-9951f53fa226","141800542","Quách Văn","Linh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"8479fa63-d338-4788-9f02-21a286b65fc5","151800885","Huỳnh Hữu","Lộc","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"845ee85c-9c39-442d-a02d-6dc88e21ed68","121801825","Nguyễn Đức","Long","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"8429f1e7-e33d-4f15-bb2a-a48ad7e94f19","151802036","Trần Văn","Hưng","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"842609f1-e413-478f-b72f-64db5ad4bab4","121802093","Lê Sỹ","Nam","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"84096a9a-9009-4bd2-b194-af2be65d2003","151900790","Nguyễn Thùy","Dung","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"83f25b1b-333a-4469-ab7a-a3d2f9a56770","131901357","Hoàng Thị","Liên","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"83e85504-c79e-45ed-9b75-79d5b4e73990","151901827","Nguyễn Ngọc Thùy","Trang","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"83ae43e5-4619-497b-ab40-09079fb439f9","151802075","Nguyễn Đức","Minh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"836fdf20-81db-44b5-b6db-00b5a173721e","141800834","Trần Văn Tiến","Anh","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"835d845e-de51-446a-9f59-d7684b230f4f","121800803","Lê Thị Phương","Ngân","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"830ac174-6955-4b86-86b8-26e1439c7dd7","141802093","Lê Sỹ","Nam","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"8213579f-4d89-4978-abf1-fad44f35846f","151901264","Lê Thị Quỳnh","Như","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"8172d878-361c-4856-9416-eeb8ed2bea4d","141800328","Trần Thanh","Huy","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"81625861-ae0b-44d9-80d4-7ee15c90cd06","151800743","Nguyễn Ngọc","Tin","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"8149a3d0-b2d1-4721-abc2-fa34d9d1af18","121800259","Nguyễn Thế","Ngọc","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"801a9978-baed-4579-a6ba-8c972a967efb","141801471","Phạm Trọng Thái","Bảo","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"7f754f8e-8d5c-4378-8171-6ed47c4dffb7","141802079","Lê Phạm Công","Hiếu","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"7f5006d0-df13-4645-a70e-b5cf49b82b15","131901344","Phan Thị Diễm","Sương","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"7f36e8b9-03b9-4ca7-b82f-73dd752ae312","131901387","Phạm Thị Phương","Thảo","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"7f028079-172d-4c92-a9c6-4adcb4ff0528","121800690","Trương Đức","Huy","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"7ed1c4b9-beae-49d2-b7f2-3bc0fd1207db","121800351","Nguyễn Ngọc Duy","Khang","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"7e66a649-93af-469f-99bc-4a95cf5dee4d","121801379","Phùng Huỳnh Đăng","Khoa","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"7dc50997-bada-4046-97cd-42231f050e48","151901323","Nguyễn Trí","Văn","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"7d42e8c5-0127-4d16-89e4-10c9990b03cd","151901377","Vũ Hoài Tú","Uyên","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"7d3b2c1c-ad96-426c-a00f-cb69703fdb87","151901426","Trương Minh","Thy","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"7cc253b6-1b18-4ce9-9f57-bbc338ff80b9","121800597","Mai Nguyễn Diễm","Hồng","female",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"7cab438c-adae-4855-983e-7599194cac6a","131901161","Nguyễn Công","Hùng","male",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"7c8119d0-1898-48aa-a839-4a2a956205da","151801563","Đặng Công","Tuyến","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"7c366e34-f03a-44f2-b942-5ce05e351571","151800538","Nguyễn Hữu","Đức","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"7c32bd4f-9c2a-4308-ae93-8be691fb402a","141800096","Nguyễn Thị Thu","Ngân","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"7b65c7df-4735-4330-9743-dc7ec343d8c0","131901785","Vương Thục","Bình","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"7b427968-4311-4041-bae7-190cd8514833","121801706","Vũ Quốc","Biên","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"7b4037db-0289-4289-9b60-4351b1045a3c","151900657","Lê Minh","Hiếu","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"7b1bfaa5-60d2-4c48-aa23-f1d4c9199148","151801130","Nguyễn Văn","Thanh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"7aa7c24d-80f8-49c2-b95a-665b27ba41b2","121800187","Nguyễn Minh","Trí","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"7a82e1c0-5023-4a10-88e7-e231e83052c6","151901204","Huỳnh Thị Mỹ","Duyên","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"7a552691-4b7c-48bf-8fae-c10142f81156","151901760","Phan Hồng","Quyên","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"7a48cb65-1852-47ae-9d3b-d81cdbebeadd","131901341","Trần Thị","Huyền","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"7a191edc-8667-4442-9678-611d4cbcbda7","141801818","Lê Trọng","Phúc","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"7a189569-4329-4fb6-b109-59fd082d4f1b","151801174","Nguyễn Phát","Đạt","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"793f21c1-7ee6-45cc-a716-44e71de4d256","141800492","Nguyễn Đức","Khánh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"792cdcad-0667-4f96-8086-6f1210b1381a","131901319","Lưu Triệu","Vy","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"78dea65b-4c7b-49a8-8e62-0b185b73a4c3","121801074","Trần Duy","Trường","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"77ea9f77-1a49-47bc-b809-1d419383428b","151801707","Trương Trí","Nhân","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"77c992ee-ab61-4728-9b56-1484f731d290","121800253","Nguyễn Khánh","Linh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"779c1794-e1f2-4772-aa5a-b4bb9ba14edc","131901761","Mai Nguyễn Phương","Ngân","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"77634e4e-ca37-47ab-b687-7237205b93be","121800879","Lưu Minh","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"7749805c-3f4a-4deb-8dc0-e1bc9339d029","121801538","Lê Thị K -","Thy","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"7728074e-025e-472c-ba9e-0d4e10d50b43","131900517","Bùi Lê Mỹ","Uyên","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"76ed0da3-158c-4b3a-a529-c61d4f372e1a","131900352","Lương Nhật","Quỳnh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"76e58ea8-2783-4209-b3a4-ce227305968f","151801378","Phạm Huỳnh","Đức","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"766152f3-520b-492d-86df-6ca42805afd2","131901721","Hoàng Gia","Phúc","male",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"760f95ab-28eb-4551-a472-ac54117d96b9","121801732","Lưu Ngọc Quang","Sáng","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"75d79dac-3f89-43db-abf4-62d013d96cb0","151800085","Trần Đức","Trọng","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"74dfb1ed-cbc5-4ec7-a328-6077609e4930","151901149","Phan Vũ Minh","Đạt","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"740e1137-b47e-47e5-b5ea-983f71fb3976","121801549","Trương Gia","Khang","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"7409a80c-06db-4a33-bdae-6489ba7ba61d","151800739","Lê Hoàng Sơn","Thảo","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"73ebd036-ba40-4049-a4ee-162d994a1453","141801362","Vương Minh","Hòa","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"73ad2aa1-dfc0-49d3-9722-321bba251078","141800792","Nguyễn Hoàng Quốc","Khanh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"7350b598-4c7f-443d-a0f3-e1529e9ef55c","121801899","Chu Trần Bảo","Trân","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"73026af6-fe4f-4e2d-83b1-aa34c3b01827","131900486","Nguyễn Tuyết","Anh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"72df33e6-5150-4e6b-8b5d-c6af90c6f1ed","151800593","Trần Hồng","Nhật","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"72957629-fcef-4286-b307-21d61f78bcb2","121800474","Quản Thị Cẩm","Tú","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"7293c8fd-ca19-425b-a86c-6de2ca26a902","141800869","Nguyễn","Dương","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"720add57-0de9-4568-ab9b-a1df19203117","121801130","Nguyễn Văn","Thanh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"71f99411-7432-40f1-b290-d25737755893","151901150","Cao Phương","Lan","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"71bb4ca3-4166-407d-92e7-4a2910f4df02","121800216","Chề Triệu","Vỹ","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"71b240f6-5a23-4cb9-951f-1a498d187f54","151901540","Lê Thị Thu","Thảo","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"716d6d7d-c1fa-4664-b491-681d440ea442","151901668","Vũ Hoàng Minh","Thư","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"7161dab9-9a5d-450e-9c67-c50987d866ad","151801035","Lý Hữu","Đức","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"714b9d27-99d3-4107-b599-985023a96c3a","121801275","Lê Minh","Tuấn","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"71312e6d-a22f-49ba-9bcd-32a1d31ed917","121800825","Phan Khắc Minh","Đức","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"70d9c593-0be1-4bcd-aad9-f1b19bdf0d9e","131901181","Trần Hoàng Lan","Vy","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"70d16dee-7887-4c3b-8528-a0dc33fcd23f","131900938","Đỗ Thị Diệu","Linh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"7026e498-94ee-448d-9fd0-21b94fb11a04","151801553","Nguyễn Minh","Tuyến","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"7025deb2-e3a7-4769-a80b-b0bd79e82a10","151801645","Lê Quang","Phú","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"701f97d9-b078-4d5c-8146-adf7d917587f","151901797","Phạm Thị Thu","Thảo","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"700e4556-bc51-498d-8484-33c7c213a705","121800739","Lê Hoàng Sơn","Thảo","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"6fe7ceda-4312-4fad-b379-704bb40244ec","151900934","Đặng Thị Kỳ","Duyên","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"6fb4fbbf-d32a-4609-a95c-edb01a2c12ac","151800654","Huỳnh Văn","Lộc","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"6f7e7e57-0c78-4133-a553-260268409a10","151901763","Lê Chấn","Đạt","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"6f3c909f-ea3b-403e-84ad-263621205fb2","151801347","Hoàng Vũ","Quân","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"6f275491-86c4-4428-9689-a554b0878461","131901398","Nguyễn Thị","Ngọc","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"6f08f6c4-0474-40b6-b717-e825bfa1792a","151800649","Tô Hồng","Phong","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"6efe711e-74c5-435b-b825-04737fd525b3","151802102","Trịnh Ngọc","Dũng","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"6e75328b-bd79-46b5-a77f-463cfacb40c8","121801218","Thái Hoàng","An","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"6e486846-339b-46f5-be46-89a29b7241a3","121801195","Nguyễn Bình","An","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"6e04c91f-7532-4bd6-90db-2eb8a64b642b","141801493","Nguyễn Văn","Thành","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"6d7294e9-b70a-493b-8fbf-c7f43a8cb3fc","151900353","Nguyễn Đức Phương","Nhi","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"6d33b098-34bf-439d-940d-135dbecaa5b9","151901550","Phạm Anh","Hùng","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"6cef9aef-f8f2-4dbb-921e-f3ac560e249c","151901848","Nguyễn Tuyết","Anh","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"6cda85c0-af31-4eb2-a6c7-18b3f1055a86","151900592","Nguyễn Hoàng","Phúc","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"6c8e1ee3-8ca2-4834-8f59-0edee8cf8029","141800334","Ao Thanh","Tuấn","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"6c65dd70-a97e-4533-8e05-2681f589a622","151801517","Lý Văn","Khải","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"6c037dc7-b0a9-4402-8d4d-5baf44fa7396","141801487","Nguyễn Minh","Thái","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"6bf5144f-62e1-499e-8948-93a9c70c7f46","151901271","Nguyễn Tấn","Long","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"6bdd893e-939d-4376-a2de-1127e90b59de","151900090","Lê Phùng Hồng","Nhung","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"6ba50696-06e9-432e-bbfa-aec4bb68b3a0","141800852","Huỳnh Luy","Khanh","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"6b96c469-2051-4dc0-b213-59ec483175f3","141800022","Nguyễn Đức","Trung","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"6b873860-fc50-4e60-90d6-730e9f98e02b","141800554","Ngô Tấn","Thiện","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"6b60b49c-a83f-4f52-acaa-9ad491bcdf47","141801632","Đào Thế","Anh","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"6b27c097-83b6-4603-b82c-aa98462f0d89","151900455","Phạm Hoàng Kiều","Anh","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"6aa2602e-13a4-4b44-9872-e88bbb1d4856","131900972","Lê Đức","Tài","male",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"6a72539a-0ae9-4ef4-b9fd-818bd159c214","141800851","Bùi Hà Đại","Lĩnh","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"6a6204fd-7157-4052-8854-be21f6466781","151901606","Cao Thị","Thoan","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"6a5ea6d2-72a6-4fc1-87d6-40e657aafb95","121801293","Nguyễn Văn","Thành","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"6a3d9d9c-8b21-479d-9d50-6ce26171ea9b","121802153","Trần Trung","Hậu","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"69e9ebc5-2794-48fd-ac4b-2529b32bdf10","141900056","Nguyễn Bùi","An","male",NULL,"241d77e2-0fe1-4554-a666-f6e8133c9dc7","studying",2018,NULL
+"69e6c15e-9a1c-4c2e-8abe-214845697a3a","121801989","Trần Thị Ngọc","Anh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"69c3a744-e5ac-4753-b8e2-5404fac2ed31","141802087","Nguyễn Hồng","Hải","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"69bd39b2-576a-4d3f-9326-27a9f796f768","151900168","Nguyễn Đình","Thuận","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"696a46ec-9626-41d5-bfb7-f6cbbccaeb4c","151901260","Đỗ Văn","Lâm","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"693e0acc-165e-4b6d-90f5-3f9715be5054","151901612","Nguyễn Đức","Thành","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"690bb4c0-0568-4c31-b4df-d29b63adb9e3","151802130","Đinh Công","Thi","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"68f8c006-2b5f-4251-9144-8b488769b368","151901330","Trần Thiện Phi","Long","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"68b0bfe4-21c7-434c-8403-cb6264194e7c","131900164","Nguyễn Viết","Huy","male",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"679e765a-f53e-4883-bf46-ee09aac108c9","121801127","Ngô Ngọc","Tiên","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"6777caaa-86d9-42bb-9011-467671e9fb12","141800149","Bùi Bảo","Khang","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"67367851-25fd-4fb6-a66f-0dafb498b3e9","141800318","Phan Văn","Việt","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"670f7558-89ae-414b-91ac-a2611353b70e","121800240","Lê Quan","Trường","male",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"670daed5-7673-47a9-9d53-4cd8e2f3e8a7","121800167","Bùi Lê Tuấn","Anh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"66a1121b-5a16-4588-ad57-881b9e0a7eb4","121801544","Đinh Công","Hiếu","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"6691aaf6-f78f-4dbe-af54-197a1c2a9f66","151801558","Lềnh Hấm","Long","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"666d2b0f-1ee3-47d7-867f-9c2973977545","141801457","Phạm Minh","Trung","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"66503ced-5830-428c-ad9e-b106cca96380","151901041","Nguyễn Thị","Hà","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"652be927-805f-4456-9ace-ee8843412511","151800695","Phạm Việt","Anh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"64d0b073-c2d6-4b3a-963a-eb465527ae07","121800346","Lương Minh","Phúc","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"64a2a4b7-005a-4196-a6cd-dc8e83c83cda","151901059","Ngô Vũ Quế","Anh","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"6470ada2-4e78-4e67-a1fa-2131bc31daf1","121801012","Phùng Sương","Kiệt","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"64213be4-0919-47bc-b9eb-2a644c8a6c7b","151800159","Bùi Bảo","Khang","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"63ea2a62-cf3a-4401-8ff9-4d42fd4cdccb","151900661","Nguyễn Bảo","Ngân","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"639a0737-bfda-49fa-bdd4-14835305c7ac","121800851","Bùi Hà Đại","Lĩnh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"630d64b8-b7cd-47d1-b6ac-d3406ff1a44b","141801450","Lại Tuấn","Trí","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"63093e53-1891-45cd-88a3-1730753ed4b4","151802015","Nguyễn Duy","Trọng","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"62da2719-9806-45a1-99c5-3abed7a85f50","151800032","Lê Phi","Trường","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"62b88a6e-2871-4f6f-8592-febc7e20629e","121802060","Nguyễn Anh","Tài","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"62964715-848e-49f3-9517-0ecf5460a799","131901249","Nguyễn Thanh","Thúy","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"626fe039-53c4-4acd-8f6a-4287f66ac5a7","141800514","Phạm Hoàng Thảo","Nhi","female",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"626dded6-c43a-4ffc-8897-4705ce8c45c4","121801132","Hoàng Thị","Phượng","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"6202f29c-7913-4740-bb85-cb33733385bf","121801516","Dương Vũ","Long","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"61dcf22f-b822-405b-9aae-d9d05a25c073","131901293","Phạm Thị","Hảo","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"619b306e-da57-4106-afd0-f279c00f8e4b","141802138","Vongphachanh","Phoutthasin","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"612a0f77-81eb-4cf3-bb7d-cd00e0e3e037","131901374","Phạm Tuyết","Nhi","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"610297a2-30ee-40ed-97c2-397c0f607e86","151901547","Đặng Trần Vân","Anh","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"6101458d-398e-4411-8f1c-8f2772f8123c","131901394","Trương Đặng Thủy","Tiên","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"60e77d7b-6594-407f-8a7c-725e4a9792b4","141801142","Võ Thanh Hải","Hoàng","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"60e11782-fa4f-4bfc-8f4a-a6b3d95f205a","131901111","Nguyễn Thị Quỳnh","Như","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"60c6d1a4-f565-4978-bae2-18c6f6784d99","121801958","Huỳnh Gia","Huy","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"60c040d7-2d16-4b73-89b4-e3aba2c8df1e","151901405","Đỗ Khánh","Huyền","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"60b609fd-c1c3-43c7-a042-971774f89497","151901147","Nguyễn Xuân","Huynh","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"608fcac1-ac03-4b9f-8bbd-3189ec5bd889","151901005","Phạm Nguyễn Bảo","Vy","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"605c3959-d89a-40d1-b8dc-5ae013572bfa","121800302","Đặng Thị Yến","Nhi","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"60370f64-cfc5-4e41-a307-e02ca07b063a","121801360","Mai Tuấn","Vũ","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"5fc76dd8-adc4-4901-ae69-8540dbd8beee","121802136","Le Vann","Ngaing","female",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"5fbccfda-b7f3-483d-bfc9-981a086496d5","151901002","Thái Anh","Tuấn","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"5f4a67c3-db1a-4645-af99-5d17d8651ad4","121801507","Lương Thị Thanh","Lượng","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"5f47764e-bddc-4002-b67d-ea7cbe111ab9","141800146","Phạm Vũ","Long","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"5f1d5a44-ac95-464a-8c23-39ea84eb462b","121801212","Nguyễn Thị","Nhung","female",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"5f098f75-7f01-4feb-aa9f-c166891488a2","121800264","Trương Gia","Bão","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"5ed890b6-90df-49b8-90e0-101cd08c9c23","121800050","Trương Quốc","Khánh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"5e67057a-e756-4f5f-877e-ca518042404c","151801519","Nguyễn Duy","Hiển","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"5e148adc-144d-4f14-a105-39ed47ac213b","141800743","Nguyễn Ngọc","Tin","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"5e02bba2-1619-48d0-909a-175cace3e051","151900110","Lưu Thị Tuyết","Nhi","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"5dcd24ff-74d6-4b6a-8266-0c7caba87b4a","151900080","Phạm Hải","Đăng","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"5dc3f67e-b4f2-41cb-820a-cd64325c83f8","121801551","Đoàn Nguyễn Anh","Tuấn","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"5da6ed47-bb97-424c-8f4d-a0a8d90f79cc","151800030","Nguyễn Minh","Hiếu","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"5d51077f-066d-499f-ac18-677bceaa87a9","151900553","Vũ Thiên","Ân","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"5d3820af-de57-4b7e-a28f-29277d9c9c71","151802061","Lê Vũ Ngọc","Kha","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"5cfaf1c9-f518-4eb5-b1d2-0856ee57e80f","121800328","Trần Thanh","Huy","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"5c9b377d-c05c-4ba2-a450-6911670ea9b8","141801440","Phan Huỳnh","Phúc","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"5c4a46e4-f47f-4b9f-879a-cbf8fe6c7cd7","151801828","Phạm Văn","Hiệp","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"5bd8a960-569f-4015-a609-1054678ce4da","131900736","Phạm Bích","Ngọc","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"5b965f19-2f34-4ad6-a013-25fb3a381f7f","121800676","Nguyễn Thành","Đạt","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"5b7f50ff-6646-4843-ab24-dfe3cbd2b144","121800775","Đặng Thế Hà","Tiên","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"5b39da30-3e32-446c-b011-4c9ea5c2627e","121801350","Nguyễn Thị Trà","My","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"5b2dc6d3-7f03-40d5-8e06-2c552baaf188","151802094","Đỗ Trịnh Hoàng","Nam","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"5ae128a2-2220-4ad4-a06d-3aacc73ab8e1","151901832","Võ Thị Kim","Châu","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"5ad4dc34-d0fe-4d5b-895a-189618111b70","141802055","Trìu Kín","Sin","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"5ac4bfc8-68a6-4fb4-befd-e61f3f396c6b","151901458","Mai Thị Thu","Hiền","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"5a788c8e-0a1f-48af-bee0-79586e65f465","141801980","Bùi Trung","Kiên","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"5a2d14a1-0d67-43a9-af65-0ce21a34a7af","151801579","Nguyễn Hoàng Phương","Duy","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"5a2b6b16-a4ea-478a-af88-ffa975b18927","151800490","Nguyễn Tiến","Thành","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"59d13fbf-81ab-470f-95b2-7a608c222fa8","151900954","Trần Thị","Hoàng","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"598e9994-1dc4-4ee9-aca3-7ccafd9e3f49","141800864","Lại Minh","Hiếu","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"59429fab-b886-4ed3-a460-c8cabb1cc8f8","121800737","Trần Vũ Đăng","Khoa","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"581f8954-a059-4dd6-9b0d-d12a9ee17afe","151800706","Huỳnh Văn","Thảo","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"57c788b0-93b0-4e44-8491-0ce16b8b6235","141801035","Lý Hữu","Đức","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"57c0c0c6-8f93-401b-a465-56ae7663958b","151800181","Phạm Trí","Tâm","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"575bde89-6ee9-4f34-aec2-7c27018a2d9a","131900519","Phạm Châu Bích","Ngọc","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"5747f096-20e2-406a-9a90-fe0026cffc1c","151901044","Nguyễn Hoàng","Hải","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"573705c7-503b-4550-ad35-efc053e0ed24","131901283","Dương Nguyễn","My","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"57288a04-aee2-4ff9-ac28-e227fff972dc","141801021","Nguyễn Ngọc","Đức","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"56bc5108-e7bb-42e2-a6e5-a8589b11ce3f","151901384","Ngô Thu","Hằng","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"568b68ad-b7fb-4667-92c0-8850d1bd5d3a","141800072","Nguyễn Trọng","Minh","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"56611730-9bfe-4127-a80c-a325625bb885","151802018","Nông Đức","Thiện","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"55d3d7b6-db27-4883-8cf9-b45c10fb666d","141802014","Nguyễn Duy","Trọng","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"55c58794-14ee-4d93-80e6-649a37fe4fe9","131900511","Phan Thị Tuyết","Nhi","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"55a505a9-91ee-45f0-beec-201c9e26d843","121801043","Trịnh Thị Minh","Thư","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"5595e702-e0b9-4382-b4ec-5677435a4348","141800673","Trần Văn","Thuận","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"558685f0-7e29-4a44-98f8-9db45629ac67","151901792","Nguyễn Đức","Duy","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"554e69d2-2a16-448e-8a78-55ad0f4a5b61","151800292","Nguyễn Ánh","Dương","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"554981f5-1e7d-438a-92d4-eb39c409e480","151801732","Lưu Ngọc Quang","Sáng","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"5502469f-2169-4308-8546-dffd464e3a70","151800466","Huỳnh Khánh","Huy","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"54f6f5e8-1fd4-4f62-8be9-c5e17a924918","151900567","Nguyễn Minh Mai","Anh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"5495de59-23ab-473f-825f-0d0ac15dafd0","121800282","Nguyễn Thanh","Quang","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"5453e9ce-fa3e-47f0-8251-d8896b7a98b7","141802130","Đinh Công","Thi","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"54349872-b097-4829-8428-38459ca83034","141800690","Trương Đức","Huy","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"54201e9b-1b7a-45d5-8f43-d08c2a69262e","151901795","Nguyễn Thị Thanh","Tâm","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"541ffa29-636e-41c3-b9c4-f5cd8d2de33f","151800869","Nguyễn","Dương","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"53d994bd-592b-467a-b577-7ac2c897ef7f","151900846","Huỳnh Minh","Ánh","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"539a8ecc-6345-4d8f-8bd7-8a593df3e884","121801236","Huỳnh Tấn","Tài","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"5342afd3-58c2-43ed-9202-5a66f8f1aac1","121800178","Trần Nguyên","Hãn","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"52f0eb59-3b8c-43bb-8ba8-c1c82d3ef275","151901343","Đỗ Thị Thanh","Trang","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"5207bb95-bdf0-4190-9350-39f2604207a0","151900735","Trần Thị Thùy","My","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"51b90d7f-a988-42f0-bf5d-0ff229bdcd53","151800103","Trần Duy","Tường","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"519ac605-9474-4dbd-bd4e-f5a27e1f9151","141800588","Trương Văn","Minh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"515a1808-efb6-4a83-a47e-44cc5a27090f","131900910","Trần Thị Thảo","Nguyên","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"514334b3-d954-4735-863d-5b0e13ddfa74","151800609","Nguyễn Thành","Công","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"5125b2d3-b6a0-489b-bbb0-4499747149ca","151901788","Trần Thị Mỹ","Trinh","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"51152945-9c56-4415-bf6c-b42f387f8316","151800489","Bùi Thùy Xuân","Vi","female",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"50fff9fb-53b8-4f30-8a2f-328adc1d4f0c","141800103","Trần Duy","Tường","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"50fce97e-ce96-4540-aafa-3f3b03d9f00f","151801609","Nguyễn Văn","Cần","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"504673ca-cb97-44bf-8600-465d02a7af5c","141801706","Vũ Quốc","Biên","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"503e0789-233d-42ad-a4c6-35dcf3a2b56c","151801832","Trần Công","Hiếu","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"4fdc217d-1d47-4b23-9a37-878a2b798939","151900146","Ngô Đức","Huy","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"4fabe7ab-fd27-40ac-92fd-36387f0b84c0","121800505","Nguyễn Thành","Trung","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"4efdd997-083a-4a8a-96ca-ebb5c1440927","141801032","Võ Quốc","Khánh","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"4df8f20f-86e8-4ca6-9d40-620456b54db5","151901457","Vũ Trần Trọng","Tín","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"4dd9190c-274c-4066-886c-b00e3335adc9","121801781","Lê Quốc","Toàn","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"4da9e562-d91c-4f2a-a26f-5872fe4e62b3","121800072","Nguyễn Trọng","Minh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"4d8c9971-cc85-4b61-9376-63a516921e7a","121800432","Phan Đức","Chính","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"4d83755b-18a5-4379-9985-f0c7b2f279a6","141802018","Nông Đức","Thiện","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"4ce3ae6e-b6e2-428f-87eb-b6d5dfe78a51","141801662","Nguyễn Văn","Thủ","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"4cd9cd6b-d21c-4e76-955d-19e406563221","141801344","Vũ Hoàng","Việt","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"4cd5d4d8-df9e-45bb-b944-e91eabc3ee2e","131900564","Bùi Nguyễn Ngọc","Thanh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"4cb88a64-26fb-448f-84ea-4fb59158920b","141801347","Hoàng Vũ","Quân","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"4cacee98-2115-40c0-86ac-4fe67949cd1a","151802079","Lê Phạm Công","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"4ca09919-fd72-4ad5-9907-32ccc97d980e","151801175","Huỳnh Thanh","Khoa","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"4c9e8dec-f383-42c1-b669-3933fa78cb60","131900058","Nguyễn Thị Kim","Tiến","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"4c3adbfd-e665-4aa4-ac01-34c48f935745","121801961","Nguyễn Đức","Thuận","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"4be82b8b-3b46-41e2-9334-e827d94e9e16","151901303","Bùi Quốc","Huy","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"4ba9d1ab-1f59-4938-9671-f2b634d76709","131900401","Trần Đỗ Linh","Huệ","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"4ba4e71d-7469-4f26-829c-72eb55cc0d6a","151900819","Vũ Thị Phụng","Hoài","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"4b749f3c-0bf0-4ec1-93d7-54e3fd64812b","151800465","Đỗ Đặng Quang","Thịnh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"4aebf45a-fbc9-432a-8fbb-dc62c9761487","151901270","Nguyễn Thị Phương","Thi","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"4add2daa-ab72-4734-87c6-8a529ff0dceb","151801379","Phùng Huỳnh Đăng","Khoa","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"4aacfb36-f726-4c48-ab09-11d6632dbaba","121801374","Bùi Tá Hoàng","Sĩ","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"4a892203-3108-4d85-8ab5-8bb2369bcda7","151900770","Lê Thị Ngọc","Lan","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"4a3c2d06-f611-4c81-a344-22cfee2f1954","151901422","Nguyễn Thái","Tài","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"4a3761ac-d9af-4d5a-bd1c-e5f35d9d4df4","121800663","Nguyễn Minh","Nghĩa","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"4a231121-aa46-4e16-960f-778ba79d3e42","131901240","Nguyễn Thị Thanh","Vân","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"4a0211e2-f581-42c2-a894-25d719d05174","151800115","Bùi Xuân","Phong","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"497c4403-9d1b-4870-82ce-f30f3f1a3e77","151801793","Huỳnh Sơn","Hải","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"496499f6-9486-490c-ad40-f562639aafd0","141800859","Huỳnh Thế","Sang","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"48ecaca4-41d8-4819-8c73-47f3b82a775f","151901691","Lê Thị Thu","Phương","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"48cef193-e4cf-47f6-9180-7d449a385e6e","141801655","Nguyễn Tiến","Anh","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"48a37250-3238-4b94-bb49-22c3924581bc","151801706","Vũ Quốc","Biên","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"48a20142-4623-4a6f-94eb-07b4d320b4a7","141801609","Nguyễn Văn","Cần","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"487d8f1a-ae61-49a9-a128-555e68b3846e","151900492","Hà Thị Quỳnh","Như","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"47be8fbd-76a6-4bab-834b-e9ecbc355653","151801550","Lại Tuấn","Trí","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"47843d33-abb6-40af-b7f1-fc8b9a94491f","151901020","Nguyễn Hoàng","Thành","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"4768d5f3-b254-4c1b-a2b1-31f9b8fb14fb","151901159","Nguyễn Thụy Thúy","Vy","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"4720f410-e46a-4226-84ac-e0d6b714776a","151900809","Đinh Phạm Băng","Châu","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"470f44fc-5e1d-4225-9ad3-8d0c804f4f79","151901637","Hoàng Lê","Trung","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"46dcee9a-c6e3-4af8-aaa2-ee1167c43cf3","141800234","Lê Mỹ","Uyên","female",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"4678bdfc-bdab-40ea-bb1b-44e8c5ea0937","151901266","Lưu Thị Thu","Trang","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"4658c0e6-a340-47a5-b554-d37e9cd18573","151901313","Cao Khôi","Nguyên","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"460a76a0-bdd8-4ae6-aece-81d7c26e8ca7","151801935","Nguyễn Mạnh","Huy","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"45d51e5a-5fa9-430b-8896-768954cf24ff","151900292","Đồng Minh","Hiếu","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"45c470de-9e7d-4a50-810d-5856eed53f4b","141800398","Nguyễn Quốc","Hiệp","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"45b4cc91-725b-4b8f-b881-a295ce91aa78","151900121","Phạm Nguyễn Hoài","An","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"45ae2911-8d4a-4055-a1a8-8ab442db5247","121800061","Phan Khắc Anh","Duy","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"45a11eda-7301-4e61-93a8-8faa8b540117","151901789","Nguyễn Thị Minh","Anh","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"4525fdea-2d27-47d8-a338-b1541170941e","151800690","Trương Đức","Huy","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"45217b5b-65a0-46d6-8a8c-2ce93e839dca","131900022","Lê Công","Minh","male",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"451878fb-2941-417c-9966-e55e87110777","141801477","Đỗ Quốc","Việt","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"4501fd5b-55f7-4311-bec5-c34a68c94195","151801362","Vương Minh","Hòa","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"44bfbfba-e42d-4643-b52d-be4554b2aad6","151801536","Nguyễn Văn","Nghĩa","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"44bc0140-bf76-4e90-ad8b-a32987e8a01c","121801935","Nguyễn Mạnh","Huy","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"449e9a17-82b3-4433-b266-41aeecf3d5fa","131900126","Lê Phạm Diễm","Phương","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"4487b15e-bf5d-444b-b784-bd41bd8d6b2a","141801970","Trần Đại","Học","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"44659068-ed2b-4442-84d6-4a285076f85e","141800706","Huỳnh Văn","Thảo","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"4445fcd4-742d-48f3-aed3-5bf3283e0c37","141801773","Đặng Kiếm","Hùng","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"44455b1d-b49d-4709-8798-ab97e91a97cb","151901537","Nguyễn Ngọc Bình","An","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"4404c481-2b48-41ed-b8b0-7d6f9966a05a","151901615","Lại Quang","Thái","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"43c9e821-200f-4d2d-9c63-89038095d4a3","131900578","Nguyễn Thị An","Nhi","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"438f2ef2-b73c-4f35-987e-631fd61cc876","151800581","Trần Ngô Hoàng","Vũ","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"433781e9-352d-4692-b8a1-40420431075f","121801941","Nguyễn Thị Thu","Duyên","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"42c60c3d-b9da-4cca-91d8-24046dbf3770","141801935","Nguyễn Mạnh","Huy","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"42747d65-ab0d-43cc-a6f0-758c8ada60b1","141801781","Lê Quốc","Toàn","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"42612003-ba20-4e76-8b83-9ed8a9bda6e6","121802061","Lê Vũ Ngọc","Kha","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"420f149b-c13a-4c0b-9995-8e01160e74e0","151800111","Nguyễn Đình","Luật","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"41da3b06-cf1f-4330-bdcc-f6408da52afe","151800334","Ao Thanh","Tuấn","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"419aa233-259e-4536-a34e-f5b3c048707f","151900443","Nguyễn Hồng","Lập","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"417e3e94-697e-4458-9f9a-86e68bffed0d","151800072","Nguyễn Trọng","Minh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"416660ae-486c-4896-8456-01449d4566b2","151901435","Lê Anh","Phương","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"41400cf0-6efa-4dfc-ab55-d20681e612c9","121801540","Nguyễn Mai Hoàng Minh","Nhật","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"40fdbebe-cb8e-4216-8ba8-5fac7f3874d7","151800059","Phạm Hoàng","Long","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"40973a6f-1590-4c49-a3d7-fec62ffd9529","131900987","Tô Thị Khánh","Linh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"4080fc61-a1e4-45ed-b5c8-99b5ea9134fe","151800172","Lý","Đại Lộc","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"407ded76-845c-4432-8ef6-e8f7b5cab17f","121800852","Huỳnh Luy","Khanh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"3fc3f03a-e58e-463f-bf36-6cc5e84a8f73","141801572","Vũ Xuân","Hạnh","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"3f77526c-9c06-4f1b-bcfd-762bd82a4e66","141800432","Phan Đức","Chính","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"3f5728db-5e17-46ac-9b40-7e121011079e","151900385","Trần Trung","Hiếu","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"3f3e2882-2264-47bb-b2ce-ee1a0e7d93fe","151901390","Trương Thị Thủy","Tiên","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"3f1f809b-421d-4a41-bc92-f91dae8d06f5","151901559","Nguyễn Thị Ngọc","Hiền","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"3f12df92-7278-4d85-b3df-8e578d234257","121801768","Lê Hữu","Nghĩa","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"3ec33bdd-fb37-4e2d-8f43-de2cca162c53","151801506","Trần Vũ Hùng","Tráng","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"3ea6e0ff-9b43-45f7-9ae7-f3480d9a7596","121800451","Nguyễn Thu","Hà","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"3e6d8648-347e-40d1-ba7f-80f5c6bfe462","141801639","Trần Minh","Tiến","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"3e5bc1a1-a87f-4362-bac9-aac84527a592","151801938","Nguyễn Văn","Minh","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"3e40c82d-e549-497b-a1db-6ec07eb60fd1","131900579","Phan Thị Trang","Linh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"3e12a15c-b5e1-47b9-8215-b9eeb0400ea3","141801832","Trần Công","Hiếu","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"3e0670c5-61e4-4c07-bcc3-febff746d30e","151801528","Huỳnh Thị Thanh","Tâm","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"3daaaf8b-2811-484a-9854-ae79f2a875d3","151800432","Phan Đức","Chính","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"3d7380b8-6848-44a9-959e-6cb22674829d","141800775","Đặng Thế Hà","Tiên","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"3cc1e3ea-452c-4f36-b1f2-488b1e680580","151900450","Nguyễn Trà","My","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"3c4bcc51-5961-46c1-b2c0-d22ba34acaa8","141800317","Dương Quốc","Thịnh","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"3c3ae173-38c6-4bc8-9061-8209d68b96b4","121800593","Trần Hồng","Nhật","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"3c000140-1dc8-496c-832f-0bf0cc02d093","121800795","Phạm Phan","Phúc","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"3b8d5cda-ddcd-4923-94ee-74434287650e","121800719","Nguyễn Quốc","Thịnh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"3b47acaa-5338-499b-ac82-4d4b5133dde1","151801501","Trần Đức","Nam","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"3b2cef9c-363e-4a47-8124-84d80424d90e","121801243","Lâm Gia","Huy","male",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"3aa79056-b861-4616-b258-1865ee2edf80","141800167","Bùi Lê Tuấn","Anh","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"3a8bf0a2-fd97-4c61-8214-e59d0a6d5606","121800511","Lê Duy","Nam","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"3a5ff664-6bbe-4ab4-ba7c-b8f17f680c4f","121801263","Đặng Công","Tuyến","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"3a361c56-fdd2-4dc2-b6c2-e56891e9a59c","121800360","Lê Thị Cẩm","Linh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"3a076420-8e50-44cc-9c97-f071ca2ccd7e","121801703","Huỳnh Tuấn","Phong","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"39d4532c-3159-48db-bb74-405b1a9d60dd","141800216","Chề Triệu","Vỹ","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"39a65083-c04a-4768-8e32-6c0586f86c34","141800172","Lý","Đại Lộc","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"3986249e-cf35-4dde-ba57-942b599e39d8","141800720","Lý Diệp","Huỳnh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"391f557b-ea74-4a55-9ed4-798f5b766c22","121801548","Nguyễn Thị Quý","Thìn","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"391f0617-7afd-4a87-bec2-c1aa627da2ff","121800765","Trương Thị Tường","Vy","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"391dcda0-637b-4345-953e-0e10ad55c6dc","151900238","Phạm Nguyễn Thiên","Xuân","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"38f2b06b-ec19-46cd-b1a2-7c9ac608c192","121800588","Trương Văn","Minh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"38858640-cfb8-4f5f-9d66-435944c785b5","121801337","Phạm Thị Hoài","Diễm","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"37b28098-6ecd-486a-b559-90463f6d59df","151800318","Phan Văn","Việt","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"374d630c-c81e-4df5-ba03-fdf7c2f6066f","151801502","Trịnh Anh","Tú","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"374acca3-5ae8-4772-9ea5-657a6cb07e3c","151801374","Bùi Tá Hoàng","Sĩ","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"35f571ab-af49-475d-885a-dc10c724f872","141800239","Lê Hoàng","Hải","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"35d2554d-c07e-4f6b-92c5-0145d18019a5","151900815","Nguyễn Nữ Hoài","Hương","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"35d23da7-3583-4075-9228-2c6690c4acf0","151900412","Trần Văn","Trường","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"35b7397f-afd8-41db-843f-d1a00d86a71d","121800995","Nguyễn Hồng","Phúc","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"35379eae-d66d-4841-8ea0-67af179db10a","141800489","Bùi Thùy Xuân","Vi","female",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"34bbd658-475e-45a0-8c0d-779a67d368b9","151901649","Trần Khánh","Tâm","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"3456f951-1109-4130-9239-f536c6e6a0d6","151901507","Bùi Ngọc Minh","Châu","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"343ec31a-ff5f-4632-8776-7e6013f7cacc","141800475","NguyễnTrí","Thức","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"339dedaa-e940-4287-bc04-40b96f22d86a","141801614","Phạm Thanh","Tùng","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"338e8656-d1d2-4b9c-876c-a51af78186b9","141800264","Trương Gia","Bão","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"3341f137-89c9-4441-8aa2-87261f8de864","151800852","Huỳnh Luy","Khanh","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"333f5100-f25f-488c-9a00-5635a6ba2990","121800126","Phạm Vũ","Long","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"333a9e3e-f4fc-483a-b51d-5f2dad098c9f","141801703","Huỳnh Tuấn","Phong","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"331b6557-dc3c-4ea5-9d14-6aa4263eda61","131900807","Nguyễn Thị Bích","Hạnh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"3305a2d3-7fd9-4b26-a725-1a5900e365cc","131900349","Phạm Vũ Quỳnh","Trâm","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"32b2da99-cf5f-4651-97d5-505e2272cd5d","151801540","Phan Huỳnh","Phúc","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"32543f87-9bf9-4b20-9fb5-7991769ca2e8","151800177","Lê Huỳnh","Khang","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"323b1075-c20f-4280-b3cd-07fc591a7ddb","151901790","Đào Duy","Hoàng","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"321d7f0e-b038-4e02-bb98-b6e958429d6a","121800423","Trần Ngọc","Hoàng","male",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"32010a31-40b1-4166-b84c-b23517d669dc","141800505","Nguyễn Thành","Trung","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"31dde435-4148-431b-94f0-231d378e04c8","151901616","Nguyễn Đức","Tài","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"31b193f2-13df-42d4-b2e2-138115b58b55","121801102","Nguyễn Đức Minh","Hiếu","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"30b6332f-e054-4b18-938e-b264a967d17f","151901003","Lê Thị Bích","Ngọc","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"30901e94-cc6e-4793-9195-e428d86094c4","121801233","Trương Ngọc","Vũ","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"30836e98-dcff-4c6f-8067-cd89f4dae812","151801518","Thái Hoàng","An","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"300c023b-48ba-48b2-b02e-d2de62731c06","151900192","Nguyễn Đăng Bảo","Ngọc","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"2fc4f996-3bbd-4215-babe-8d843f674f6f","151901664","Nguyễn Thị Thu","Thủy","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"2f87f3de-bf6a-4b36-b150-2b5dff729e5b","141800253","Nguyễn Khánh","Linh","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"2f722939-6384-4743-b886-49e40e8e12d7","121801021","Nguyễn Ngọc","Đức","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"2f6cf4ca-e5dc-413f-a8df-e846e6bc6b03","151801005","Đỗ Minh","Thắng","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"2f2e5e18-dd21-4fed-9801-060d851537f2","151802055","Trìu Kín","Sin","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"2f2b1ff2-34e3-451f-b8fc-a896d1d44c18","121800046","Nguyễn Thanh","Tâm","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"2ecef147-d1d6-4e3c-9950-fc028074af21","141801936","Vũ Nhật","Hà","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"2eae862f-e2b7-4894-adde-fe2cdb047174","131901399","Nguyễn Thị Yến","Nhi","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"2e4e3740-bac3-468e-8c41-73e5ca22c211","121802110","Nguyễn Thị Thanh","Tâm","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"2e49ee89-86b0-40c2-bf81-77591fac355c","141800745","Phan Lê Li","Na","female",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"2e46382a-dd10-4c2d-b401-2b38056e437d","131900858","Thạch Yến","Nhi","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"2e16484c-2642-4387-afd1-0d798ce124dd","151901805","Đào Gia","Như","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"2df64df8-d228-4ee5-a363-aac5d22cc777","121800492","Nguyễn Đức","Khánh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"2de2eabe-300b-4edc-a68c-1c641473088d","121801587","Nguyễn Minh","Thái","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"2de133ce-96b1-43c8-ae08-631a3420fa07","121800129","Bùi Bảo","Khang","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"2ddc0481-b042-44ce-a70c-4f53485dc993","151802137","Phounpakone","Bingkeo","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"2dbdf1d9-7568-435e-ba08-21f0ab840150","121801362","Vương Minh","Hòa","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"2da2b543-3fe0-45ab-bf93-c636bed08544","151800720","Lý Diệp","Huỳnh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"2d607736-8c42-43d4-b010-8e2e602698c9","151901776","Mai Quế","Anh","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"2d42a527-1fb7-4854-a614-dd387d052c50","151900895","Nguyễn Mai Hoàng","Oanh","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"2d0a2d6d-1741-4345-be32-4009a1e6ad66","151800022","Nguyễn Đức","Trung","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"2cf6f75a-46ca-4815-9133-1160570fd602","141800879","Lưu Minh","Hiếu","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"2ca3e2e0-2d90-4e49-aa43-f207efde4456","151901286","Nguyễn Hữu Bảo","Duy","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"2c308651-6be0-4412-ba8e-2934edb08e67","151801015","Phùng Sương","Kiệt","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"2c141345-e7b5-435f-b911-ae063d26deb0","121800660","Trịnh Hồ","Thăng","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"2c1060de-7263-4057-b477-650bf5b2e70f","151800253","Nguyễn Khánh","Linh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"2be03020-c5a9-463c-8b0a-0081a9ec113e","131900785","Nguyễn Thị Ngọc","Anh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"2ba476d8-b90e-439f-a1b0-adc667bc22bf","151801571","Phạm Trọng Thái","Bảo","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"2b8fcc7f-8fde-416a-a2eb-f994d0791a37","151800180","Đoàn Đức","Đạt","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"2b739c39-73a0-4487-8dd6-4af59d7b38ec","141800269","Lâm Nguyễn Thanh","Chương","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"2b3faf2e-7e05-4441-9264-fd2a6db4d21c","151900692","Lê Thị","Yên","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"2b34b498-40f3-46f6-aacf-31c54e1414cf","131901444","Nguyễn Hoàng Tú","Dung","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"2ae6ab4e-8db2-46b9-becb-07a6f89a229d","121801522","Thành Sanh","Nga","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"2a3e6282-9365-4db0-a94d-330fd8bf0def","151900117","Lê Hoàng Diễm","My","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"2a27773c-30dc-4783-aeee-91dd3ce0cead","151900771","Trần Thị Thiên","Ân","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"2a173a4d-502c-4bd9-a917-74ff55f5aeb0","151800178","Trần Nguyên","Hãn","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"29d2de88-c23d-431d-88c9-c25e7e05e1f8","141801463","Đặng Công","Tuyến","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"296de85b-7471-44e3-9bf5-c372b2d4a1ce","131901233","Trần Phạm Minh","Anh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"2965013c-6859-4827-8b60-1c7df3498666","131900329","Đinh Thị","Ánh","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"293c81a2-82c5-4920-9de3-6d4225aef327","121801175","Huỳnh Thanh","Khoa","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"2917a585-5427-4ef4-a898-6305b67ae9a9","151801662","Nguyễn Văn","Thủ","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"28b0fd35-5c97-4c0c-8bf7-8c88bd177346","121800475","NguyễnTrí","Thức","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"282d1443-d20a-41b9-ba08-583129eebbe3","121801888","Phan Lê Thanh","Trung","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"27c78e46-5fc4-498a-a0e9-9942c8befbc7","151801844","Trần Minh","Nhật","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"27a0f370-e905-48aa-8502-8f80c4b33b23","121800022","Nguyễn Đức","Trung","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"274e4aea-b924-4e1b-a411-cb9e2ee5f0b4","151900075","Phạm Văn","Huy","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"272d325f-234e-452f-ab4a-a3185a466c66","121801005","Đỗ Minh","Thắng","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"270742a7-c7e5-446c-b270-3b31a086b13c","151900864","Trần Đình Hương","Giang","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"26e50b55-3872-41a4-a8b1-4e3604d81bef","121801258","Lềnh Hấm","Long","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"26550dc1-deff-408f-aabb-1b52a61313f5","141801400","Lê Văn","Luân","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"258c5d8b-8740-46c8-9231-28f1430889e8","131900857","Trần Thị Thanh","Hiền","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"2582384b-64ca-408b-8f15-377bd6715075","151901011","Mai Thị Kim","Ngân","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"257d1fe3-1092-49d2-82eb-eccf09f239db","121800180","Đoàn Đức","Đạt","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"251f32c6-c908-451c-9b25-bcda75f1f282","121800698","Lê Anh","Tuấn","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"2515ebcd-3908-4ee3-86f6-fd45ae94a01f","151900936","Nguyễn Thị Thanh","Hằng","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"24f788f4-dfea-4395-bf6b-576875c831ba","151900728","Trần Quốc","Nghĩa","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"24c5a907-4dd5-4050-bc52-7224777df7c0","121800609","Nguyễn Thành","Công","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"249be9e7-6f08-4c1a-9166-18eeb8d2ca0f","121800743","Nguyễn Ngọc","Tin","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"247cc291-1cb5-461f-b270-3b6cb42ed737","151900551","Võ Thị Trâm","Anh","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"23cb4036-c3bc-4dfa-8efb-f1b91b80546b","131901724","Trương Ngô Xuân","Phương","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"239930d5-cbb2-4f09-a873-92cb5de94402","121801285","Nguyễn Thị Châu","Thanh","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"2347d58f-301a-48f0-a7c9-0f5acbf08683","151900205","Lê Thị Phương","Trinh","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"22ef876b-e082-47b0-88ff-f4fd3c31e582","151800317","Dương Quốc","Thịnh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"22e7e3cb-64d8-43d9-b2be-15c7c5d1668d","141801419","Nguyễn Duy","Hiển","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"22ddd5ea-5f28-41d6-94df-5f346c9c06d8","141801438","Hà Minh","Tuấn","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"22aeb75c-8ed0-489e-9c45-30714c875cbb","121800131","Nguyễn Hoàng","Long","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"2247d1b0-42bb-43fb-bcfb-246b2d937eca","151900791","Đoàn Nguyễn Thiên","Trâm","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"22230466-b16a-4841-a889-ff9c1f86cab6","151801815","Đỗ Quang","Linh","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"2213b152-1bca-476e-9425-5c06858df855","151800492","Nguyễn Đức","Khánh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"21a0eaf8-b472-42de-9048-eab43625e58b","151800056","Nguyễn Bùi","Hoàng","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"2159e582-7b30-49b2-b17a-5e332057eb0a","151901580","Nguyễn Vũ Quốc","Anh","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"21139cea-433c-478a-b723-c64f7ee4350f","151801859","Lê Thị Hải","Yến","female",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"210d6f52-d741-4f41-a855-051ec46a32f2","141801401","Trần Đức","Nam","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"20cac7f9-7cb3-46bc-976f-f833ab2361c4","151901350","Phạm Hoàng","Đạt","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"20aa0726-1a9f-4809-80cf-3ff535fbfc7e","151802138","Vongphachanh","Phoutthasin","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"2091f1ca-fa0e-4d4c-9fff-201ac02ac9ef","151800792","Nguyễn Hoàng Quốc","Khanh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"2037aa53-bf69-4fb3-96f7-b80668c0864c","151800487","Dương Văn","Thịnh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"202fc2e6-42c8-4638-9a14-7659bc529bcc","121800673","Trần Văn","Thuận","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"20025746-4e02-42ba-b382-48bab426e6fe","141801130","Nguyễn Văn","Thanh","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"1fa5669d-05cd-4b89-8f41-3817cbc5053b","121800269","Lâm Nguyễn Thanh","Chương","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"1f34b157-5f26-4e35-80e4-c46f32ac4251","131901331","Hà Thị Lan","Anh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"1f0d4d1a-de3c-4f21-8a65-eba101c431a5","131901118","Bùi Thị Mai","Vi","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"1eecccb2-7dcf-43b2-b7a3-bb7caa8633c6","141800695","Phạm Việt","Anh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"1ec9ed70-6f36-40ca-a8ae-c00664389696","151801615","Phạm Thanh","Tùng","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"1e5fdbc2-7125-481f-9667-8695bfd1a450","141800535","Nguyễn Vân An","Bình","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"1e495b29-fd03-48e7-bad8-d98c3e19f3b0","141801174","Nguyễn Phát","Đạt","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"1e43db1c-aee2-4de0-a454-0e0b311131d7","151801185","Quách Phú","Thành","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"1d8fc99a-e499-4306-af18-d685fc9a80f8","151900875","Phan Trương Nguyệt","Quế","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"1d792f51-7d48-4b99-9df2-c352f922acaf","151800708","Đàm Minh","Khánh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"1d38ae72-f92c-4bb8-a2eb-392475a6e324","121800594","Đinh Nguyễn Thanh","Tâm","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"1ccc5687-0ece-4467-b963-14f586203f38","141800825","Phan Khắc Minh","Đức","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"1cca18d2-9ea9-4498-94d0-d880ba129d8b","131901437","Nguyễn Mai Yến","Nhi","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"1c7fd57e-f272-45e1-aeee-e693255f93b8","141800059","Phạm Hoàng","Long","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"1c5b4501-6dd1-415f-8868-e4454ebcd0e9","151900084","Trương Ngọc","Thúy","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"1c5a3b75-e889-4fdc-a179-0b4b2e84b1a1","151900138","Nguyễn Ngọc","Yến","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"1c48c9d1-cadd-439e-9011-ccba526d44bd","141800574","Nguyễn Bùi Minh","Trí","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"1c3632c0-d055-4555-b625-1e09bef7767c","151900741","Đặng Nguyễn Thùy","Tiên","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"1be83f3d-5812-484e-ab1b-03d4f6e81f3e","131900881","Lê Thị Thanh","Hiền","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"1bcdcd9c-fd82-4def-b33f-32ab34603933","151901468","Lê Đoàn Ngọc","Mỹ","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"1bbff2db-4b26-40b1-990c-5b9e360fcc2a","121800695","Phạm Việt","Anh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"1b4adf26-7153-4de8-9cab-25c3a83cfdb4","151901164","Trần Thành","Tâm","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"1b39e554-e597-42aa-bd8d-87e3fc30f8c6","141801888","Phan Lê Thanh","Trung","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"1b10de31-976e-472d-9c5e-1d0f9758538c","151900253","Lê Thị Huyền","Thanh","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"1a260344-3948-4ded-a798-401b81176cf6","151901647","Nguyễn Cao Nhật","Minh","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"1a1c5154-1507-4ad9-9da4-93164ea86b29","151800798","Đặng Văn","Toàn","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"1a0b8299-bc32-449d-b728-72b956b54f23","141800609","Nguyễn Thành","Công","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"19f20018-c146-412c-b4cb-08a6621442c0","141801475","Lê Minh","Tuấn","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"1991d6e0-2d46-409f-b72c-d25944521485","141801185","Quách Phú","Thành","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"197a31c3-a40d-4f4f-b869-8047ace228b9","151901544","Phạm Thị Thùy","Trinh","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"194ae877-17bd-46b0-ad0e-f33dd142fea1","141800663","Nguyễn Minh","Nghĩa","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"1936a4e4-0eb6-4fca-b0a3-8370a19d7537","121800706","Huỳnh Văn","Thảo","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"192986ea-9580-4f4a-a6f6-9ac1c487dced","131900614","Văn Thị Huỳnh","Như","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"191c9b73-7e20-41c4-977c-5c35cabaf9f4","121800164","Lê Nguyễn Phương","Thủy","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"190e6f23-b14f-451d-839a-c304e057b1f0","151800319","Trương Văn","Việt","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"190d2ab2-9362-4487-9ed6-d48ee5d800ca","131901058","Phan Thị Tú","Trinh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"1867a3ba-42ac-4805-9d9c-4542597f1d17","141800180","Đoàn Đức","Đạt","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"1856787b-0770-4279-947d-7b4fbe300e9d","121801393","Phạm Thị","Phường","female",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"184f2be0-acf7-418b-98a8-d9d4f517ac43","151801825","Nguyễn Đức","Long","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"184e3f2f-4ff9-4d15-90f7-6d35024f587c","121800941","Chử Đức Huỳnh","Long","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"18344d50-d7e7-4ccc-a0d7-db9de769e95b","151800505","Nguyễn Thành","Trung","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"1831f763-f2de-4ab4-835f-b5e7b02e354b","121801609","Nguyễn Văn","Cần","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"17efa3c4-79c5-4fc9-a559-272509426832","151900326","Trần Hải","Long","male",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"17c5ba66-518d-43ae-978d-9ca8e3a92aa6","151801533","Trương Ngọc","Vũ","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"179d576b-793c-412d-9bb9-5ccf531cf631","151901124","Trần Minh","Việt","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"17858572-e2cf-41cc-97d3-a9259944f0e0","151900029","Nguyễn Ngọc Khánh","Linh","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"16d30e88-4fa1-47c5-97b5-b8872db0ec37","131901391","Bùi Ngọc Thúy","An","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"167ba291-8cb7-4561-a148-f06a864cde5f","151900367","Vũ Thụy Thúy","Vy","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"1662099d-6c63-4af5-aa73-ff7692cf0329","151802060","Nguyễn Anh","Tài","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"16462b72-b8ea-4d0b-bf0d-60f6f6b4d655","151801980","Bùi Trung","Kiên","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"15953a01-c175-4e8d-911c-eb17bd1f094e","141800581","Trần Ngô Hoàng","Vũ","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"156619e6-a387-4518-bc5b-d84267faac70","121800654","Huỳnh Văn","Lộc","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"154701b5-d2b3-4c3a-900f-efc2740dfc9b","141801768","Lê Hữu","Nghĩa","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"150b0ab6-3a18-4831-aea8-1de68ebb9d30","151901006","Nguyễn Thanh","Phong","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"15057d75-e152-4b64-8a90-1fbb93c947c0","141800941","Chử Đức Huỳnh","Long","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"1504131d-56f0-4166-9989-f5a70de2f31e","151800545","Mai Hoàng","Long","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"14e162db-fedd-48a9-8a6c-0b07b042d1cb","151900131","Trần Mạnh","Khương","male",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"14c79939-becb-4242-872c-77da1f14898b","141800035","Lâm Tấn","Tài","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"148dba70-ba8e-4b69-a31f-0a2b522a05a2","151900577","Nguyễn Trần Phương","Uyên","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"1438f489-2ed7-4989-9521-0bcdd4ee2400","131901683","Hoàng","Kim","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"1433f7c0-2e70-4134-8825-38936ac79d37","141800708","Đàm Minh","Khánh","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"1424034b-f8a3-4aa0-b149-d231f6e70d71","151801907","Lê Trọng","Kỳ","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"13ffa949-5114-48e6-9e3c-fcd1db7f90f5","131901376","Vũ Phạm Phương","Thảo","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"13ef2980-a4bb-4736-aeb3-8733ad143790","141801436","Nguyễn Văn","Nghĩa","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"13da1fdf-e989-4c00-a870-f6b6009525b4","151800282","Nguyễn Thanh","Quang","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"13b19ce0-7226-4c79-99f0-1ba74fa28223","131900978","Phan Thị Mỹ","Duyên","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"138f3fca-1193-4c75-9619-259f8d8feaee","121801564","Nguyễn Đức","Huy","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"136bede9-811c-4589-8c0d-2c5b193653de","151800264","Trương Gia","Bão","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"134f4259-27a9-44e3-a050-1dec9c107e53","151900424","Nguyễn Thị Ngọc","Bình","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"131d87b1-f695-49ff-9f63-51a3a7758d0c","121802103","Đỗ Văn","Hà","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"12ffc7cc-daa7-4007-b514-970a43b24534","121800545","Mai Hoàng","Long","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"12f064b0-7561-4058-91cb-4401c54190e8","141800114","Bùi Xuân","Phong","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"12c0c67b-e4cd-495b-a61f-6e40c1393c46","151801708","Nguyễn Tấn","Lợi","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"127fcd96-c1a0-4a40-8065-581c460e4b8d","141800660","Trịnh Hồ","Thăng","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"12234793-cbfb-46fb-ba68-5317cee9d623","131901192","Nguyễn Trần Lan","Anh","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"11fe7ded-d798-45ee-af41-d2bcf07f2fea","131901212","Lê Thị Thúy","An","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"119bf0a7-4695-4c84-b19b-aa4d2a02c25a","141801444","Đinh Công","Hiếu","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"1196b62f-dcba-4a53-9eaf-49053066a8be","121801344","Vũ Hoàng","Việt","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"10ae4e89-7926-414e-934d-6644257fbca3","121802055","Trìu Kín","Sin","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"10779604-58f4-4e9f-a463-063153208cc2","151801768","Lê Hữu","Nghĩa","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"10366822-f9d4-4d54-be73-05057958080c","131901060","Nguyễn Hà","Giang","female",NULL,"1bd22c45-ce86-4c30-8825-ffbcd32ff782","studying",2018,NULL
+"0fb6ef2a-377e-4d2b-b31c-6f03c5eda33f","151900795","Nguyễn Thảo","Trinh","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"0f7cee3c-536a-401a-b4fc-1a918aef4a42","141801618","Cao Hải","Long","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"0f16fddd-8f2c-4a72-a2f6-09e3cdc4cdcf","121800465","Đỗ Đặng Quang","Thịnh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"0e9392c4-5259-44c6-a6e3-d7a3ea1361cc","131900531","Lê Thị Hồng","Nhung","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"0e23085e-9f76-42c6-ace4-fc05ef990167","131900755","Đoàn Thị Hà","Vy","female",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"0df1327f-6f55-4663-aaff-ff8a2ee3ba42","121800181","Phạm Trí","Tâm","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"0d63f4e1-2329-49ee-853f-8f1f308d3811","141800545","Mai Hoàng","Long","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"0d292f20-59e3-480f-bce1-a5a15dafffe0","151800456","Nguyễn Hữu","Hoàng","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"0d02ce52-0cbc-4fa9-bc6c-6684380b209a","141802075","Nguyễn Đức","Minh","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"0cf840ff-8400-4ef7-873e-0a10451f50dc","151801564","Nguyễn Đức","Huy","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"0cd9f6ba-9fca-4b47-a959-ed51ab05e063","151901687","Nguyễn Thanh","Minh","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"0c1c6b97-66f4-45fd-ad49-bc9da508770b","151901289","Nguyễn Minh","Thiện","male",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"0bd582fc-4310-490e-9923-793aeeff0098","121800172","Lý","Đại Lộc","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"0b21a718-74c1-4620-b75f-9d9a16b2a172","151800220","Trần Thành","Tâm","female",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"0afaf977-a927-4cf7-80cb-66603e67bf65","151801735","Bùi Ngọc","Quang","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"0ad7455a-2e8f-44c5-9e32-ddddedc5ea53","121800736","Nguyễn Văn","Khánh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"0ab89839-b566-4c5f-a13f-56b2df5e3cd8","121800334","Ao Thanh","Tuấn","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"0a9b05dc-5a40-4803-8bd3-69900ece2281","151800676","Nguyễn Thành","Đạt","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"0a52545e-371c-44ae-a0bb-345bf94ddde4","121802075","Nguyễn Đức","Minh","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"0a4e3192-0f7f-4d45-b9ea-90dabc10bb3e","121800220","Trần Thành","Tâm","female",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"0a05ccfc-9273-44fc-ab3b-6b8b02cdf99c","151801970","Trần Đại","Học","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"09b421b9-4211-46d8-905c-4c41ea1c4ee2","141801074","Trần Duy","Trường","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"099f9c21-9703-46c5-987e-c995d89af7b7","141801793","Huỳnh Sơn","Hải","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"097c5cf1-68ba-40fd-bd09-e4a5d4ddac3e","151800775","Đặng Thế Hà","Tiên","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"0958dace-f28c-4e3d-b543-35163afd9cd4","121800318","Phan Văn","Việt","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"08fb5830-d22a-42c3-8c7d-ef26bfb88d65","141800056","Nguyễn Bùi","Hoàng","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"08717f36-db53-4d6a-9df8-cbec7c129140","151801360","Mai Tuấn","Vũ","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"085def24-1707-41af-9603-f128ca3b0547","151901244","Vũ Thị Khánh","Trang","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"083aa7fb-f586-47a6-9113-67490cb8ae41","151900562","Phạm Nguyễn Bảo","Thy","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"082008fe-d9b7-4f45-8f45-ff3756046268","121802094","Đỗ Trịnh Hoàng","Nam","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"081e9c96-6166-4fd1-8180-b484956f2b77","121801773","Đặng Kiếm","Hùng","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"07e0a50b-dcb1-406e-98cf-8564f44e886d","151801500","Lê Văn","Luân","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"07393c4f-8e3a-498a-b8de-d0c0ddd55e50","151801577","Đỗ Quốc","Việt","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"06ee503e-8767-40c9-a8c1-cb90bcef3628","151800216","Chề Triệu","Vỹ","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"0692e1ba-4cf8-4d8f-9da8-7e2735956929","151900663","Nguyễn Thành","Đạt","male",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"06373cde-59e8-47d9-8256-57049c4a4602","141800798","Đặng Văn","Toàn","male",NULL,"8151e606-dd0e-40a3-80a9-b55898eacafb","studying",2018,NULL
+"0609997f-ab5d-4a2a-bcb9-21e0c88a1f62","151802136","Le Vann","Ngaing","female",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"05cddf1a-5f4d-4b3a-8a44-509b996cd98a","121800111","Nguyễn Đình","Luật","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"0594590c-9c7e-4b88-bee8-224f32fe7202","151800475","NguyễnTrí","Thức","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"058832ce-e708-420a-8c39-050a65e96d15","151900719","Đào Thị Quỳnh","Trúc","female",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"051b77bc-f240-4ef0-9451-d64e1aabf761","121801219","Nguyễn Duy","Hiển","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"0501675a-7223-4390-b2d1-527bd7d54a8d","151800673","Trần Văn","Thuận","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL
+"04f104ad-c235-4c1b-9bbc-7f6716872246","151801531","Nguyễn Thị Thùy","Linh","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"04ee3efa-6e8c-4d8d-b200-7b1707d775cc","141801732","Lưu Ngọc Quang","Sáng","male",NULL,"8b9f582d-4064-459c-8ca6-363641085902","studying",2018,NULL
+"042a1a8d-953c-4ad7-8882-e65c48521cd5","151901516","Lê Hồ Ngọc","Yến","female",NULL,"3eb1fc24-5f5a-4721-8832-036476499ac3","studying",2018,NULL
+"0409cb50-9996-482a-9c63-2dcff5e83f65","151800588","Trương Văn","Minh","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"03fe98bb-d385-4ab5-a3f7-4a4f0cc6c073","121801916","Nguyễn Tiến","Đạt","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"03dc2da5-5df7-4fd8-98b0-66d1b372e68e","151900178","Nguyễn Anh","Đào","female",NULL,"1c548094-d603-4d5b-8bce-44a3f3b21cd1","studying",2018,NULL
+"0390a65e-59bb-40a6-8011-3940925b840a","121800554","Ngô Tấn","Thiện","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"03830f9c-45af-4617-84f4-2c22a4afa25e","151900617","Lê Thành","Phú","male",NULL,"06c1bf93-1358-429c-83dc-6539be8c53b0","studying",2018,NULL
+"03623828-899a-457e-840f-16b7d199d1bd","141800538","Nguyễn Hữu","Đức","male",NULL,"42b16b1e-18b2-434e-9fc9-3e6c779bbe12","studying",2018,NULL
+"031a726b-cf40-4ed7-ac0d-76c8df1310a8","141800085","Trần Đức","Trọng","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"02f6b050-1a26-44ad-acab-8aae20d735df","151801639","Trần Minh","Tiến","male",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"02ea18e6-9ca7-4831-8031-06a78e501b9f","121801166","Nguyễn Hoàng Minh","Tâm","male",NULL,"3983658d-333f-4be7-a9ac-e3798ad362e7","studying",2018,NULL
+"02da3b84-b1b5-4ce3-b113-03c5a76e2f9e","151800674","Lê Hoàng","Sang","male",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"02d4dabd-ed6c-4f52-9219-5bdf2b683356","151901298","Phạm Ngọc Cát","Phượng","female",NULL,"d2b02578-b699-438f-ad42-1e051d126342","studying",2018,NULL
+"02b0486e-b101-4df6-9ffe-3fc424414512","141802020","Vũ Hoàng","Thiên","male",NULL,"8b70004d-00cd-46c2-a8a3-239275b3db95","studying",2018,NULL
+"029e54ac-ab0e-47da-91b3-71fb1654d1fb","151900812","Lê Hoàng Mỹ","Uyên","female",NULL,"2461336c-1bd5-4b09-b003-3fce8cb8b6db","studying",2018,NULL
+"022efa44-4951-4197-bc1d-188f5f393b40","121800869","Nguyễn","Dương","male",NULL,"e789c7ec-6c55-4b81-ab71-3d43bc009662","studying",2018,NULL
+"01c20572-8c46-442c-b3cd-7902d6f3a6cc","131900170","Cháu Duy","Đức","male",NULL,"430fa2e8-6975-44e2-83ed-69bc0dd2c7e7","studying",2018,NULL
+"01bb6f5c-e9bf-44bd-9e06-119bdad79d4a","121802138","Vongphachanh","Phoutthasin","male",NULL,"af505ea7-3ff8-4fb9-92c4-896dc868df5c","studying",2018,NULL
+"00e974be-51c8-4228-9169-149ceea608bf","151801576","Trịnh Thị Thảo","Vy","female",NULL,"146cbd6d-edb2-4fc4-924d-22cae9a84bc4","studying",2018,NULL
+"00e14a4b-cc7e-4fc2-aa24-c82efb8a289f","141801972","Nguyễn Chí","Lâm","male",NULL,"dd998f8e-a412-47b9-ae40-d14153a7ba03","studying",2018,NULL
+"00a2fecb-774e-4c38-bd11-95590ee2f8b7","151800745","Phan Lê Li","Na","female",NULL,"e0971119-bf1d-4afb-b2e8-c9b1d101af72","studying",2018,NULL
+"006acfc3-a026-4ffc-a4e0-2906cac8a9f4","151800156","Phạm Vũ","Long","male",NULL,"50d87ec5-83e7-4b6d-a003-7f21264e16eb","studying",2018,NULL

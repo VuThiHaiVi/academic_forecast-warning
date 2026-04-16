@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+  <meta name="keywords"
+    content="Dự đoán cảnh báo học vụ">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Education - GVVP</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" sizes="16x16">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="../assets/css/remixicon.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../assets/css/lib/bootstrap.min.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="../assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="../assets/css/lib/dataTables.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main >
+<div class="dashboard-main">
+  <div class="dashboard-main-body">
+    <div id="sidebar"></div>
+    <div class="breadcrumb d-flex flex-wrap align-items-center justify-content-between gap-3 mb-24">
+  <div class="">
+    <h6 class="fw-semibold mb-0">Tỷ lệ cảnh báo</h6>
+   <div class="">
+      <a href="index.html" class="text-secondary-light hover-text-primary hover-underline">Thống kê </a>
+      <a href="javascript:void(0)" class="text-secondary-light hover-text-primary hover-underline d-none"> /
+        Thống kê</a>
+      <span class="text-secondary-light">/ Cảnh báo</span>
+    </div>
+  </div>
+</div>
+
+    <div class="mt-24">
+      <div class="row gy-4">
+        <div class="col-12">
+          <div class="row gy-4">
+            <div class="row gy-4" id="dropoutCards"></div>
+          </div>
+        </div>
+        
+        <div class="col-12">
+          <div class="row gy-4">
+            <div class="col-12">
+              <div class="row gy-4">
+                <div class="col-12">
+                  <div class="card h-100">
+                    <div class="card-body p-0">
+                      <div
+                        class="d-flex flex-wrap align-items-center justify-content-between px-20 py-16 border-bottom border-neutral-200">
+                        <h6 class="text-lg mb-0">Tỷ lệ tổng quan</h6>
+                      </div>
+                      <div class="p-20">
+                       <ul class="d-flex flex-wrap align-items-center justify-content-center mb-16 gap-3">
+                        <li class="d-flex align-items-center gap-8">
+                          <span class="w-12-px h-12-px radius-2 rotate-45-deg bg-primary-600"></span>
+                          <span class="text-secondary-light text-sm fw-semibold">
+                            Cảnh báo:
+                            <span id="summaryWarning" class="text-primary-light fw-bold">0</span>
+                          </span>
+                        </li>
+                        <li class="d-flex align-items-center gap-8">
+                          <span class="w-12-px h-12-px radius-2 rotate-45-deg bg-warning-600"></span>
+                          <span class="text-secondary-light text-sm font-semibold">
+                            An toàn:
+                            <span id="summaryNormal" class="text-primary-light fw-bold">0</span>
+                          </span>
+                        </li>
+                      </ul>
+                        <div id="revenueStatistic"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ <div id="footer"></div>
+ <div id="scripts"></div>
+<script src="../assets/js/layout.js"></script>
+</div>
+  <!-- Apex Chart js -->
+  <script src="../assets/js/lib/apexcharts.min.js"></script>
+<script>
+let chart = null;
+
+// ================= LOAD DATA =================
+async function loadWarningStats() {
+    try {
+        const token = localStorage.getItem("token");
+
+        if (!token) {
+            console.error("❌ Không có token");
+            return;
+        }
+
+        const [studentRes, warningRes] = await Promise.all([
+            fetch("http://127.0.0.1:8000/api/faculty-manager/students?skip=0&limit=1000", {
+                headers: { Authorization: "Bearer " + token }
+            }),
+            fetch("http://127.0.0.1:8000/api/faculty-manager/warnings", {
+                headers: { Authorization: "Bearer " + token }
+            })
+        ]);
+
+        const studentData = await studentRes.json();
+        const warningData = await warningRes.json();
+
+        const students = studentData.data || [];
+        const warnings = warningData.data || [];
+
+        console.log("Students:", students.length);
+        console.log("Warnings:", warnings.length);
+
+        const { stats, normalStats, summary } = calculateStats(students, warnings);
+
+        renderWarningCards(stats);
+        renderChart(stats, normalStats);
+        renderSummary(summary);
+    } catch (err) {
+        console.error("❌ Lỗi:", err);
+    }
+}
+function renderSummary(summary) {
+    document.getElementById("summaryWarning").innerText = summary.warning;
+    document.getElementById("summaryNormal").innerText = summary.normal;
+}
+// ================= CALCULATE =================
+function calculateStats(students, warnings) {
+
+    const warningSet = new Set(warnings.map(w => w.student_code));
+
+    const stats = {};        // cảnh báo
+    const normalStats = {};  // an toàn
+
+    let totalWarning = 0;
+    let totalNormal = 0;
+
+    students.forEach(s => {
+
+        // ❌ LOẠI SV GPA = 0
+        if (s.cumulative_gpa === 0) return;
+
+        const major = s.major || "Không xác định";
+
+        if (!stats[major]) stats[major] = 0;
+        if (!normalStats[major]) normalStats[major] = 0;
+
+        if (warningSet.has(s.student_code)) {
+            stats[major]++;
+            totalWarning++;
+        } else {
+            normalStats[major]++;
+            totalNormal++;
+        }
+    });
+
+    return {
+        stats,
+        normalStats,
+        summary: {
+            warning: totalWarning,
+            normal: totalNormal
+        }
+    };
+}
+// ================= CARDS =================
+function renderWarningCards(stats) {
+    const container = document.getElementById("dropoutCards");
+    container.innerHTML = "";
+
+    const colors = [
+        "gradient-bg-end-1",
+        "gradient-bg-end-2",
+        "gradient-bg-end-3",
+        "gradient-bg-end-4"
+    ];
+
+    let i = 0;
+
+    Object.entries(stats).forEach(([major, count]) => {
+        container.innerHTML += `
+        <div class="col-xxl-3 col-sm-6">
+          <div class="card shadow-1 radius-8 ${colors[i % 4]} h-100">
+            <div class="card-body p-20">
+
+              <div class="d-flex align-items-center gap-3 mb-12">
+                <div class="w-44-px h-44-px bg-primary-600 rounded-circle d-flex justify-content-center align-items-center">
+                  <i class="ri-alert-fill text-white"></i>
+                </div>
+                <p class="fw-semibold mb-0">${major}</p>
+              </div>
+
+              <h4 class="fw-bold">${count}</h4>
+              <span class="text-sm text-secondary-light">
+                Sinh viên bị cảnh báo
+              </span>
+
+            </div>
+          </div>
+        </div>
+        `;
+        i++;
+    });
+}
+
+// ================= CHART =================
+function renderChart(warningStats, normalStats) {
+
+    const majors = Object.keys(warningStats);
+
+    const warningValues = majors.map(m => warningStats[m] || 0);
+    const normalValues = majors.map(m => normalStats[m] || 0);
+
+    const options = {
+        series: [
+            {
+                name: 'An toàn',
+                data: normalValues   // 👉 dưới
+            },
+            {
+                name: 'Cảnh báo',
+                data: warningValues  // 👉 trên
+            }
+        ],
+        chart: {
+            type: 'bar',
+            height: 250,
+            stacked: true // 🔥 QUAN TRỌNG
+        },
+        colors: ["#3b82f6", "#FF7A2C"], // xanh dưới, cam trên
+        plotOptions: {
+            bar: {
+                columnWidth: "50%",
+                borderRadius: 4
+            }
+        },
+        xaxis: {
+            categories: majors
+        },
+        yaxis: {
+            labels: {
+                formatter: val => val + " sv"
+            }
+        },
+        legend: {
+            position: "top"
+        }
+    };
+
+    if (chart) chart.destroy();
+
+    chart = new ApexCharts(
+        document.querySelector("#revenueStatistic"),
+        options
+    );
+
+    chart.render();
+}
+
+// ================= START =================
+document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(() => {
+        loadWarningStats();
+    }, 500);
+});
+</script>
+</body>
+
+

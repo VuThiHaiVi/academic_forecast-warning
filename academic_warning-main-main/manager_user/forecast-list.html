@@ -1,0 +1,490 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+  <meta name="keywords"
+    content="Dự đoán cảnh báo học vụ">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Education - GVVP</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" sizes="16x16">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="../assets/css/remixicon.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../assets/css/lib/bootstrap.min.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="../assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="../assets/css/lib/dataTables.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+/* Hover */
+#dataTable tbody tr:hover {
+    background-color: #fed7aa !important;
+    cursor: pointer;
+}
+
+/* Click (selected) */
+#dataTable tbody tr.selected {
+    background-color: #fb923c !important;
+    color: #fff !important;
+}
+</style>
+</head>
+<body>
+<main >
+<div class="dashboard-main">
+    <div class="dashboard-main-body">
+         <div id="sidebar"></div>
+        <div class="breadcrumb d-flex flex-wrap align-items-center justify-content-between gap-3 mb-24">
+  <div class="">
+    <h1 class="fw-semibold mb-4 h6 text-primary-light">Tra cứu dự đoán cảnh báo học vụ</h1>
+    <div class="">
+      <a href="index.html" class="text-secondary-light hover-text-primary hover-underline">Trang chủ </a>
+      <a href="javascript:void(0)" class="text-secondary-light hover-text-primary hover-underline d-none"> /
+        Trang chủ</a>
+      <span class="text-secondary-light">/ Tra cứu theo danh sách</span>
+    </div>
+  </div>
+
+</div>
+
+        <div class="mt-24">
+            <div class="card h-100">
+                <div class="card-body p-0 dataTable-wrapper">
+
+                    <div
+                        class="d-flex align-items-center justify-content-between flex-wrap gap-16 px-20 py-12 border-bottom border-neutral-200">
+                        <div class="d-flex flex-wrap align-items-center gap-16">
+                            <div class="dropdown">
+                                <button type="button"
+                                    class="px-12 py-5-px border border-neutral-300 radius-8 d-flex align-items-center gap-20 "
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="d-flex align-items-center gap-1 text-secondary-light text-sm">
+                                        <i class="ri-file-upload-line text-md line-height-1"></i>
+                                        Tải xuống
+                                    </span>
+                                    <span class="">
+                                        <i class="ri-arrow-down-s-line"></i>
+                                    </span>
+                                </button>
+                                <ul class="dropdown-menu p-12 border bg-base shadow">
+                                    <li>
+                                        <button type="button"
+                                            class="dropdown-item px-16 py-8 rounded text-secondary-light bg-hover-neutral-200 text-hover-neutral-900 d-flex align-items-center gap-10"
+                                            data-bs-toggle="modal" data-bs-target="#exampleModalView">
+                                            <i class="ri-file-3-line"></i>
+                                            PDF
+                                        </button>
+                                    </li>
+                                    <li>
+                                        <button type="button"
+                                            class="dropdown-item"
+                                            onclick="exportExcel()">
+                                            <i class="ri-file-excel-line"></i>
+                                            Excel
+                                        </button>
+                                    </li>
+                                </ul>
+                            </div>
+                            <form class="navbar-search dt-search m-0">
+                                <input type="text" class="dt-input bg-transparent radius-4" aria-controls="dataTable"
+                                    name="search" placeholder="Tìm kiếm...">
+                                <iconify-icon icon="ion:search-outline" class="icon"></iconify-icon>
+                            </form>
+                            <div class="dropdown">
+                                <button type="button"
+                                    class="px-12 py-5-px border border-neutral-300 radius-8 d-flex align-items-center gap-20"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="d-flex align-items-center gap-1 text-secondary-light text-sm">
+                                        Lọc
+                                    </span>
+                                    <span class="">
+                                        <i class="ri-arrow-down-s-line"></i>
+                                    </span>
+                                </button>
+                                <div class="dropdown-menu border bg-base shadow dropdown-menu-lg p-0">
+                                    <div
+                                        class="d-flex align-items-center justify-content-between border-bottom py-8 px-16">
+                                        <span class="fw-semibold text-lg text-primary-light">Lọc theo</span>
+                                        <button type="button">
+                                            <i class="ri-close-large-line"></i>
+                                        </button>
+                                    </div>
+
+                                    <form action="#" id="filterForm" class="p-16 d-grid grid-cols-2 gap-16 data-table-page">
+                                        <div class="">
+                                            <label for="class"
+                                                class="text-sm fw-semibold text-primary-light d-inline-block mb-8">Khoa</label>
+                                           
+                                                <select id="faculty" class="form-control form-select" ></select>
+                                           
+                                        </div>
+                                        <div class="">
+                                            <label for="section"
+                                                class="text-sm fw-semibold text-primary-light d-inline-block mb-8">Ngành</label>
+                                            
+                                               <select id="major" class="form-control form-select"></select>
+                                            
+                                        </div>
+                                        <div class="">
+                                            <label for="gender"
+                                                class="text-sm fw-semibold text-primary-light d-inline-block mb-8">Khóa</label>
+                                            
+                                                 <select id="years" class="form-control form-select"></select>
+                                            
+                                        </div>
+                                        <div class="">
+                                            <label for="status"
+                                                class="text-sm fw-semibold text-primary-light d-inline-block mb-8">Tình trạng</label>
+                                            
+                                                <select id="status" class="form-control form-select"></select>
+                                           
+                                        </div>
+                                        <div class="">
+                                            <button type="reset"
+                                                class="btn btn-danger-200 text-danger-600 w-100">Làm mới</button>
+                                        </div>
+                                        <div class="">
+                                            <button type="submit" class="btn btn-primary-600 w-100">Áp dụng</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-8 text-secondary-light">
+                            <span class="">
+                                Số dòng/trang:
+                            </span>
+                            <div class="dt-length">
+                                <select name="dataTable_length" aria-controls="dataTable"
+                                    class="dt-input form-control form-select">
+                                    <option value="5">5</option>
+                                    <option value="10" selected>10</option>
+                                    <option value="25">25</option>
+                                    <option value="50">50</option>
+                                    <option value="100">100</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-0">
+                        <table class="table bordered-table mb-0 data-table" id="dataTable" data-page-length='10'>
+                            <thead>
+                                <tr>
+                                   <th scope="col" class="text-center">
+                                        <div class="form-check d-flex justify-content-center align-items-center gap-2 m-0">
+                                            <input id="checkAll" class="form-check-input m-0" type="checkbox">
+                                            <label class="form-check-label m-0">STT</label>
+                                        </div>
+                                    </th>
+                                    <th scope="col">MSSV</th>
+                                    <th scope="col">Họ đệm</th>
+                                    <th scope="col">Tên</th>
+                                    <th scope="col">Giới tính</th>
+                                    <th scope="col">Tên lớp</th>
+                                    <th scope="col">GPA</th>
+                                    <th scope="col">Ngành</th>
+                                    <th scope="col">Tình trạng</th>
+                                </tr>
+                            </thead>
+                            <tbody id="studentTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <div id="footer"></div>
+
+</div>
+<!-- jQuery library js -->
+  <script src="../assets/js/lib/jquery-3.7.1.min.js"></script>
+  <!-- Data Table js -->
+  <script src="../assets/js/lib/dataTables.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+ <div id="scripts"></div>
+ <script src="../assets/js/layout.js"></script>
+<script>
+let table;
+let allStudents = [];
+let renderTimeout;
+
+// ================== INIT ==================
+async function initPage() {
+    const token = localStorage.getItem("token");
+    if (!token) {
+        alert("Thiếu token!");
+        return;
+    }
+
+    await loadFilters();
+    await fetchStudents();
+}
+
+// ================== LOAD FILTER ==================
+async function loadFilters() {
+    try {
+        const res = await fetch(
+            "http://127.0.0.1:8000/api/faculty-manager/students/filter-options",
+            {
+                headers: { Authorization: "Bearer " + localStorage.getItem("token") }
+            }
+        );
+
+        const data = await res.json();
+        fillFilters(data.data);
+
+    } catch (err) {
+        console.error("Load filter lỗi:", err);
+    }
+}
+
+// ================== FETCH STUDENTS ==================
+async function fetchStudents() {
+    try {
+        const res = await fetch(
+            "http://127.0.0.1:8000/api/faculty-manager/students?skip=0&limit=1000",
+            {
+                headers: { Authorization: "Bearer " + localStorage.getItem("token") }
+            }
+        );
+
+        const data = await res.json();
+        const students = data.data?.items || [];
+
+        allStudents = students.map(s => ({
+            ...s,
+            warning: null,
+            ml_prediction: null,
+            _status: "safe"
+        }));
+
+        renderStudents(allStudents);
+
+        loadAnalysisForStudents(allStudents);
+
+    } catch (err) {
+        console.error("Fetch students lỗi:", err);
+    }
+}
+
+// ================== RENDER DELAY ==================
+function safeRender() {
+    clearTimeout(renderTimeout);
+    renderTimeout = setTimeout(() => {
+        renderStudents(allStudents);
+    }, 150);
+}
+
+// ================== STATUS ==================
+function computeStatus(s) {
+    const warnings = s.warning?.warnings || [];
+    const gpa = s.cumulative_gpa ?? null;
+    const risk = s.ml_prediction?.risk_level || "";
+
+    if (warnings.length >= 2 || gpa === 0) return "dropout";
+    if (warnings.length >= 1) return "warning";
+    if (risk === "high") return "risk";
+    return "safe";
+}
+
+function getStudentStatus(s) {
+    return s._status || "safe"; // ⚡ chỉ đọc cache
+}
+
+// ================== LOAD ML ==================
+async function loadAnalysisForStudents(students) {
+    const batchSize = 20;
+
+    const studentMap = new Map();
+    students.forEach(s => studentMap.set(s.student_code, s));
+
+    for (let i = 0; i < students.length; i += batchSize) {
+        const batch = students.slice(i, i + batchSize);
+
+        const results = await Promise.all(
+            batch.map(s =>
+                fetch(`http://127.0.0.1:8000/api/warnings/analysis/${s.student_code}?model=random_forest`, {
+                    headers: {
+                        Authorization: "Bearer " + localStorage.getItem("token")
+                    }
+                })
+                .then(res => res.json())
+                .then(data => ({
+                    code: s.student_code,
+                    warning: data.data?.warning || null,
+                    ml: data.data?.ml_prediction || null
+                }))
+                .catch(() => null)
+            )
+        );
+
+        results.forEach(r => {
+            if (!r) return;
+            const student = studentMap.get(r.code);
+            if (student) {
+                student.warning = r.warning;
+                student.ml_prediction = r.ml;
+                student._status = computeStatus(student);
+            }
+        });
+    }
+
+    safeRender();
+}
+
+// ================== FILTER ==================
+function fillFilters(data) {
+    fillSelect("faculty", data.faculties, "faculty_name");
+    fillSelect("major", data.majors, "major_name");
+    fillYears(data.enrollment_years);
+    fillStatus();
+}
+
+function fillSelect(id, list, key) {
+    const select = document.getElementById(id);
+    select.innerHTML = `<option value="">-- Tất cả --</option>`;
+
+    (list || []).forEach(item => {
+        const name = item[key] || item.name || item;
+        select.innerHTML += `<option value="${name}">${name}</option>`;
+    });
+}
+
+function fillYears(list) {
+    const select = document.getElementById("years");
+    select.innerHTML = `<option value="">-- Tất cả khóa --</option>`;
+    (list || []).forEach(y => {
+        select.innerHTML += `<option value="${y}">K${y}</option>`;
+    });
+}
+
+function fillStatus() {
+    const select = document.getElementById("status");
+    select.innerHTML = `
+        <option value="">-- Tất cả trạng thái --</option>
+        <option value="safe">An toàn</option>
+        <option value="warning">Cảnh báo</option>
+        <option value="risk">Sắp cảnh báo</option>
+        <option value="dropout">Thôi học</option>
+    `;
+}
+
+// ================== RENDER ==================
+function renderStudents(students, filters = {}) {
+
+    let filtered = students;
+
+    if (filters.major) {
+        filtered = filtered.filter(s => s.major === filters.major);
+    }
+
+    if (filters.status) {
+        filtered = filtered.filter(s => getStudentStatus(s) === filters.status);
+    }
+
+    const data = filtered.map((s, i) => {
+        const fullName = (s.full_name || "").split(" ");
+        const firstName = fullName.pop() || "";
+        const lastName = fullName.join(" ");
+        const status = getStudentStatus(s);
+
+        return [
+            i + 1,
+           `<span class="mssv" data-code="${s.student_code}">${s.student_code}</span>`,
+            lastName,
+            firstName,
+            translateGender(s.gender),
+            s.class_code || "",
+            s.cumulative_gpa != null ? Number(s.cumulative_gpa).toFixed(2) : "-",
+            s.major || "",
+            `<span class="${getStatusClass(status)}">${translateStatus(status)}</span>`
+        ];
+    });
+
+    if (!table) {
+        table = $('#dataTable').DataTable({
+            data: data,
+            pageLength: 10,
+            ordering: false,
+            deferRender: true
+        });
+
+        // 👉 CLICK
+        $('#dataTable tbody').on('click', 'tr', function () {
+            $('#dataTable tbody tr').removeClass('selected');
+            $(this).addClass('selected');
+        });
+
+        // DOUBLE CLICK
+       $('#dataTable tbody').on('dblclick', 'tr', function () {
+
+    const studentCode = $(this).find('.mssv').data('code');
+
+    console.log("MSSV click:", studentCode);
+
+    if (!studentCode) {
+        alert("Không lấy được MSSV");
+        return;
+    }
+
+    window.location.href = `student.html?student_code=${studentCode}`;
+});
+
+    } else {
+        table.clear().rows.add(data).draw(false);
+    }
+}
+
+// ================== UTIL ==================
+function translateGender(g) {
+    if (!g) return "";
+    g = g.toLowerCase();
+    if (g === "male") return "Nam";
+    if (g === "female") return "Nữ";
+    return g;
+}
+
+function translateStatus(s) {
+    if (s === "warning") return "Cảnh báo";
+    if (s === "risk") return "Sắp cảnh báo";
+    if (s === "dropout") return "Thôi học";
+    return "An toàn";
+}
+
+function getStatusClass(s) {
+    switch (s) {
+        case "warning": return "status-badge status-warning";
+        case "risk": return "status-badge bg-warning-200 text-warning-700";
+        case "dropout": return "status-badge bg-danger-200 text-danger-700";
+        default: return "status-badge status-safe";
+    }
+}
+
+// ================== FILTER ==================
+document.getElementById("filterForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    renderStudents(allStudents, {
+        major: document.getElementById("major").value,
+        status: document.getElementById("status").value
+    });
+});
+
+// ================== START ==================
+$(document).ready(function () {
+    initPage();
+});
+</script>
+</body>
+
+

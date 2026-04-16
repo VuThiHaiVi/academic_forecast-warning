@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="Phần mềm phân tích dữ liệu học tập và dự đoán cảnh báo học vụ">
+  <meta name="keywords"
+    content="Dự đoán cảnh báo học vụ">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Education - GVVP</title>
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" sizes="16x16">
+  <!-- remix icon font css  -->
+  <link rel="stylesheet" href="../assets/css/remixicon.css">
+  <!-- BootStrap css -->
+  <link rel="stylesheet" href="../assets/css/lib/bootstrap.min.css">
+  <!-- Apex Chart css -->
+  <link rel="stylesheet" href="../assets/css/lib/apexcharts.css">
+  <!-- Data Table css -->
+  <link rel="stylesheet" href="../assets/css/lib/dataTables.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main >
+<div class="dashboard-main">
+    <div class="dashboard-main-body">
+       <div id="sidebar"></div>
+        <div class="breadcrumb d-flex flex-wrap align-items-center justify-content-between gap-3 mb-24">
+            <div class="">
+                <h1 class="fw-semibold mb-4 h6 text-primary-light">Thông tin cá nhân </h1>
+                <div class="">
+                    <a href="setting.html" class="text-secondary-light hover-text-primary hover-underline "> 
+                        Cài đặt</a>
+                    <span class="text-secondary-light">/ Thông tin cá nhân</span>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card h-100 p-0 radius-12 overflow-hidden">
+            <div class="card-body">
+                <form action="#">
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="mb-20">
+                                <label for="name" class="form-label fw-semibold text-primary-light text-sm mb-8">
+                                    Họ tên <span class="text-danger-600">*</span></label>
+                                <input type="text" class="form-control radius-8" id="name"
+                                    placeholder="Họ và tên">
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="mb-20">
+                                <label for="email" class="form-label fw-semibold text-primary-light text-sm mb-8">Mật khẩu cũ
+                                    <span class="text-danger-600">*</span></label>
+                                <input type="email" class="form-control radius-8" id="email"
+                                    placeholder="Mật khẩu cũ">
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="mb-20">
+                                <label for="number" class="form-label fw-semibold text-primary-light text-sm mb-8">Số điện thoại</label>
+                                <input type="email" class="form-control radius-8" id="number"
+                                    placeholder="Số điện thoại">
+                            </div>
+                        </div>
+                   
+                        <div class="col-sm-6">
+                            <div class="mb-20">
+                                <label for="zip" class="form-label fw-semibold text-primary-light text-sm mb-8"> 
+                                    Mật khẩu mới <span class="text-danger-600">*</span></label>
+                                <input type="text" class="form-control radius-8" id="zip" placeholder="Mật khẩu mới">
+                            </div>
+                        </div>
+                        
+                        <div class="row gy-4">
+                            <div class="col-md-6">
+                                <label for="imageUpload"
+                                    class="form-label fw-semibold text-secondary-light text-md mb-8">Logo <span
+                                        class="text-secondary-light fw-normal">(140px X 140px)</span></label>
+                                <input type="file" class="form-control radius-8" id="imageUpload">
+                                <div class="avatar-upload mt-16">
+                                    <div class="avatar-preview style-two">
+                                        <div id="previewImage1"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 align-items-center justify-content-center">
+                                <button type="reset"
+                                class="border border-danger-600 bg-hover-danger-200 text-danger-600 text-md px-40 py-11 radius-8">
+                                Làm mới
+                                </button>
+                                <button type="submit"
+                                    class="btn btn-primary-600 border border-primary-600 text-md px-24 py-12 radius-8">
+                                    Lưu thay đổi
+                                </button>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer"></div>
+    <div id="scripts"></div>
+    <script src="../assets/js/layout.js"></script>
+</div>
+
+<script>
+    // ================== Image Upload Js Start ===========================
+    function readURL(input, previewElementId) {
+        if (input.files && input.files[0]) {
+            var reader = new FileReader();
+            reader.onload = function (e) {
+                $('#' + previewElementId).css('background-image', 'url(' + e.target.result + ')');
+                $('#' + previewElementId).hide();
+                $('#' + previewElementId).fadeIn(650);
+            }
+            reader.readAsDataURL(input.files[0]);
+        }
+    }
+
+    $("#imageUpload").change(function () {
+        readURL(this, 'previewImage1');
+    });
+
+    $("#imageUploadTwo").change(function () {
+        readURL(this, 'previewImage2');
+    });
+    function readURL(input, previewElementId) {
+    if (input.files && input.files[0]) {
+        var reader = new FileReader();
+
+        reader.onload = function (e) {
+
+            // 👉 Hiển thị preview
+            $('#' + previewElementId).css('background-image', 'url(' + e.target.result + ')');
+
+            // 👉 LƯU ảnh vào localStorage
+            localStorage.setItem('avatar', e.target.result);
+        }
+
+        reader.readAsDataURL(input.files[0]);
+    }
+}
+    // ================== Image Upload Js End ===========================
+</script>
+
+</body>
+
+
+<!-- Mirrored from wowtheme7.com/tf/edudash/demo/general.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 04 Mar 2026 14:26:54 GMT -->
+</html>
